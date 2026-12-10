@@ -1,0 +1,60 @@
+/* Layout dei modelli di attività. Colori solo tramite variabili di base.css */
+
+/* Abbinamento */
+.area-abbinamento { display: grid; gap: 1.5rem; grid-template-columns: 1fr; align-items: start; }
+@media (min-width: 800px) { .area-abbinamento { grid-template-columns: 3fr 2fr; } }
+@media (max-width: 799px) { .mazzo { order: -1; position: sticky; top: 0; z-index: 2; max-height: 40vh; overflow-y: auto; } }
+.bersagli { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.riga { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 8px; min-width: 0; align-items: center;
+  background: var(--superficie); border: 2px solid var(--bordo); border-radius: var(--raggio); padding: 8px 12px; }
+.stimolo { display: flex; align-items: center; min-height: 4rem; }
+.stimolo .figura svg, .posto .figura svg, .carta-gioco .figura svg { max-width: min(5.5rem, 100%); }
+.posto .figura, .carta-gioco .figura, .stimolo .figura { max-width: 100%; min-width: 0; }
+.posto { width: 100%; min-width: 0; min-height: 5rem; border: 3px dashed var(--bordo); color: var(--testo); background: var(--superficie-2); font-size: 1.4rem; }
+.posto.sopra { border-style: solid; border-color: var(--primario); outline: 3px solid var(--primario); }
+.posto.pieno { border-style: solid; border-color: var(--successo); background: var(--sfondo-successo); color: var(--testo); cursor: default; }
+.spunta { color: var(--successo); font-size: 1.4rem; }
+.mazzo { display: flex; flex-wrap: wrap; gap: 12px; align-content: flex-start; padding: 12px; border: 2px solid var(--bordo); border-radius: var(--raggio); background: var(--superficie-2); min-height: 6rem; }
+.carta-gioco { min-width: min(6rem, 100%); max-width: 100%; min-height: 5rem; padding: .5rem .8rem; color: var(--testo); background: var(--superficie); border-color: var(--bordo); border-width: 3px; touch-action: none; user-select: none; -webkit-user-select: none; font-size: 1.15rem; }
+.carta-gioco[aria-pressed="true"] { border-color: var(--primario); outline: 4px solid var(--primario); background: var(--superficie); color: var(--testo); }
+.carta-gioco[aria-pressed="true"]::before { content: "☝ "; }
+.carta-gioco.in-viaggio { opacity: .4; }
+.fantasma { position: fixed; z-index: 50; pointer-events: none; margin: 0; box-shadow: 0 8px 20px rgb(0 0 0 / .3); }
+.figura { display: inline-flex; flex-direction: column; align-items: center; gap: .25rem; }
+.posto .figura, .carta-gioco .figura { flex-direction: row; flex-wrap: wrap; justify-content: center; }
+.testo-figura { font-weight: 700; }
+.contatore { font-weight: 700; margin: .5rem 0; }
+
+/* Classe a turni */
+.riga-turni { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.turno { font-size: 1.3rem; font-weight: 700; margin: 0; padding: .3rem 1rem; border: 3px solid var(--primario); border-radius: 999px; }
+.carta-classe { background: var(--superficie); border: 2px solid var(--bordo); border-radius: var(--raggio); padding: 1rem 1.25rem; margin: 1rem 0; }
+.domanda { font-size: 2rem; min-height: 4rem; display: flex; align-items: center; }
+.domanda .figura svg { width: 9rem; }
+.domanda .emoji { font-size: min(4rem, 20vw); }
+.risposta { border-top: 2px dashed var(--bordo); margin-top: 1rem; padding-top: .75rem; font-size: 1.6rem; }
+.risposta .figura svg { width: 7rem; }
+.etichetta-risposta { margin: 0; font-size: 1rem; font-weight: 700; }
+.parola-riquadro { border: 3px solid var(--testo); border-radius: 8px; padding: 0 .25em; background: var(--evidenza); }
+.scrittura { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: .75rem 0; }
+.scrittura input { font-size: 1.3rem; width: 10ch; }
+
+/* Scheda */
+.esercizio { margin: 1rem 0; }
+.items { padding-left: 1.5rem; }
+.item { margin: .75rem 0; }
+.item input[type="text"] { width: 8ch; font-size: 1.2rem; }
+.esito { font-weight: 700; margin-left: .5rem; }
+.esito.giusto { color: var(--successo); }
+.esito.riprova { color: var(--riprova); }
+
+@media print {
+  .cerchio-disegno { display: inline-block; width: 28mm; height: 28mm; border: 1.5pt solid #000; border-radius: 50%; vertical-align: middle; margin-left: 10mm; }
+  .lista-posto .emoji { font-size: 22pt; }
+  .lista-posto li { margin: 0 0 8mm; font-size: 16pt; }
+  .lista-posto li > span:first-child { display: inline-flex; align-items: center; gap: 4mm; }
+  .lista-posto .figura { flex-direction: row; }
+  .carta .testo-figura { font-size: 14pt; }
+  .parola-riquadro { background: none; border: 1.5pt solid #000; }
+  .riga-stampa { margin: 0 0 6mm; }
+}

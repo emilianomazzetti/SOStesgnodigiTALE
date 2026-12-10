@@ -1,0 +1,201 @@
+{
+  "id": "calcoli-entro-100",
+  "titolo": "Addizioni e sottrazioni entro 100",
+  "descrizione": "Scheda di calcolo mentale con addizioni e sottrazioni senza cambio, in due livelli (entro 100 e entro 20). Si stampa o si compila a schermo.",
+  "ordine": "primaria",
+  "classi": [
+    "2ª"
+  ],
+  "disciplina": "Matematica",
+  "argomento": "Addizioni e sottrazioni senza cambio",
+  "tipo": "stampa",
+  "modello": "scheda",
+  "modalita": [
+    "individuale",
+    "classe"
+  ],
+  "durata_minuti": 20,
+  "dispositivi": [
+    "stampa",
+    "tablet",
+    "computer",
+    "LIM o monitor"
+  ],
+  "obiettivo": "Eseguire mentalmente semplici operazioni con i numeri naturali e verbalizzare le procedure di calcolo.",
+  "indicazioni_ref": {
+    "documento": "2012",
+    "file": "indicazioni/md/2012/primo-ciclo/matematica/primaria.md",
+    "pagina": 61,
+    "campo_o_disciplina": "Matematica",
+    "sezione": "Obiettivi di apprendimento al termine della classe terza della scuola primaria – Numeri"
+  },
+  "facilitazioni": [
+    "livello semplificato",
+    "sintesi vocale",
+    "nessun limite di tempo",
+    "stampabile"
+  ],
+  "parole_chiave": [
+    "addizioni",
+    "sottrazioni",
+    "calcolo mentale",
+    "operazioni",
+    "numeri entro 100"
+  ],
+  "data": "2026-12-10",
+  "stato": "bozza",
+  "fonte_idea": "Idea originale del progetto (nessun materiale esterno copiato).",
+  "scenari": [
+    {
+      "uso": "B",
+      "dispositivi": "LIM + schede stampate",
+      "svolgimento": "La classe lavora sulla scheda; ogni tanto un alunno va alla LIM, scrive il risultato e spiega a voce come ha calcolato. Gli altri controllano sulla propria scheda."
+    },
+    {
+      "uso": "A",
+      "dispositivi": "scheda stampata o tablet",
+      "svolgimento": "Con il docente di sostegno: livello semplificato, l'alunno verbalizza il calcolo («23 più 10 fa 33, più 4 fa 37»)."
+    },
+    {
+      "uso": "D",
+      "dispositivi": "tablet o computer",
+      "svolgimento": "L'alunno compila a schermo e usa «Controlla»: le risposte da rivedere sono segnate con ↻."
+    }
+  ],
+  "contenuto": {
+    "consegna": "Calcola a mente e scrivi il risultato.",
+    "livelli": [
+      {
+        "nome": "Base",
+        "esercizi": [
+          {
+            "consegna": "Calcola a mente.",
+            "tipo": "risposta",
+            "tastiera_numerica": true,
+            "items": [
+              {
+                "testo": "23 + 14 =",
+                "soluzione": "37"
+              },
+              {
+                "testo": "45 + 32 =",
+                "soluzione": "77"
+              },
+              {
+                "testo": "61 + 28 =",
+                "soluzione": "89"
+              },
+              {
+                "testo": "70 + 20 =",
+                "soluzione": "90"
+              },
+              {
+                "testo": "58 − 25 =",
+                "soluzione": "33"
+              },
+              {
+                "testo": "96 − 41 =",
+                "soluzione": "55"
+              },
+              {
+                "testo": "77 − 37 =",
+                "soluzione": "40"
+              },
+              {
+                "testo": "84 − 3 =",
+                "soluzione": "81"
+              }
+            ]
+          },
+          {
+            "consegna": "Quanto manca? Scrivi il numero.",
+            "tipo": "risposta",
+            "tastiera_numerica": true,
+            "items": [
+              {
+                "testo": "30 + ___ = 50  →",
+                "soluzione": "20"
+              },
+              {
+                "testo": "42 + ___ = 52  →",
+                "soluzione": "10"
+              },
+              {
+                "testo": "65 + ___ = 95  →",
+                "soluzione": "30"
+              }
+            ]
+          },
+          {
+            "consegna": "Leggi e scegli la risposta giusta.",
+            "tipo": "scelta",
+            "items": [
+              {
+                "testo": "Hai 25 figurine e ne ricevi altre 10. Quante figurine hai ora?",
+                "opzioni": [
+                  "15",
+                  "35",
+                  "30"
+                ],
+                "soluzione": "35"
+              },
+              {
+                "testo": "Sull'autobus ci sono 48 persone. Ne scendono 20. Quante persone restano?",
+                "opzioni": [
+                  "28",
+                  "68",
+                  "20"
+                ],
+                "soluzione": "28"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "nome": "Semplificato",
+        "esercizi": [
+          {
+            "consegna": "Calcola. Puoi usare le dita o la linea dei numeri.",
+            "tipo": "risposta",
+            "tastiera_numerica": true,
+            "items": [
+              {
+                "testo": "5 + 3 =",
+                "soluzione": "8"
+              },
+              {
+                "testo": "7 + 2 =",
+                "soluzione": "9"
+              },
+              {
+                "testo": "10 + 6 =",
+                "soluzione": "16"
+              },
+              {
+                "testo": "12 + 5 =",
+                "soluzione": "17"
+              },
+              {
+                "testo": "9 − 4 =",
+                "soluzione": "5"
+              },
+              {
+                "testo": "15 − 5 =",
+                "soluzione": "10"
+              },
+              {
+                "testo": "18 − 6 =",
+                "soluzione": "12"
+              },
+              {
+                "testo": "14 − 3 =",
+                "soluzione": "11"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

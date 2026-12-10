@@ -1,0 +1,149 @@
+{
+  "id": "parole-e-figure",
+  "titolo": "Leggo e abbino: parole e figure",
+  "descrizione": "L'alunno legge semplici parole in stampatello maiuscolo e le abbina alla figura corrispondente.",
+  "ordine": "primaria",
+  "classi": [
+    "1ª"
+  ],
+  "disciplina": "Italiano",
+  "argomento": "Lettura di parole bisillabe",
+  "tipo": "interattivo",
+  "modello": "abbinamento",
+  "modalita": [
+    "individuale",
+    "coppia",
+    "classe"
+  ],
+  "durata_minuti": 10,
+  "dispositivi": [
+    "tablet",
+    "LIM o monitor",
+    "computer",
+    "stampa"
+  ],
+  "obiettivo": "Scrittura. Scrivere con grafia manuale sia in stampatello sia in corsivo. Saper leggere i caratteri tipografici usati nei libri di testo e di lettura.",
+  "indicazioni_ref": {
+    "documento": "2025",
+    "file": "indicazioni/md/2025/primo-ciclo/italiano/primaria.md",
+    "pagina": 38,
+    "campo_o_disciplina": "Italiano",
+    "sezione": "Obiettivi specifici di apprendimento al termine della classe terza – Lingua e letteratura"
+  },
+  "facilitazioni": [
+    "immagini",
+    "tutto maiuscolo",
+    "tocca e tocca",
+    "nessun limite di tempo",
+    "stampabile"
+  ],
+  "parole_chiave": [
+    "lettura",
+    "parole",
+    "stampatello",
+    "sillabe",
+    "prime letture"
+  ],
+  "data": "2026-12-10",
+  "stato": "bozza",
+  "fonte_idea": "Idea originale del progetto (nessun materiale esterno copiato).",
+  "scenari": [
+    {
+      "uso": "A",
+      "dispositivi": "tablet",
+      "svolgimento": "L'alunno legge la parola a voce alta al docente prima di spostarla."
+    },
+    {
+      "uso": "B",
+      "dispositivi": "LIM + lavagnette o quaderni",
+      "svolgimento": "Un alunno alla LIM sposta una parola; gli altri al posto la scrivono in stampatello sul quaderno e disegnano la figura."
+    },
+    {
+      "uso": "D",
+      "dispositivi": "tablet o computer",
+      "svolgimento": "Gioco autonomo; poi la scheda stampata da completare a casa o in classe."
+    }
+  ],
+  "contenuto": {
+    "consegna": "Leggi la parola. Portala vicino alla figura giusta.",
+    "consegna_stampa": "Leggi e collega con una linea ogni figura alla sua parola.",
+    "pittogramma": "📖",
+    "leggi_al_tocco": false,
+    "schermate": [
+      {
+        "coppie": [
+          {
+            "a": {
+              "emoji": "🐱",
+              "alt": "gatto"
+            },
+            "b": {
+              "testo": "GATTO",
+              "alt": "gatto"
+            },
+            "voce": "gatto"
+          },
+          {
+            "a": {
+              "emoji": "☀️",
+              "alt": "sole"
+            },
+            "b": {
+              "testo": "SOLE",
+              "alt": "sole"
+            },
+            "voce": "sole"
+          },
+          {
+            "a": {
+              "emoji": "🍎",
+              "alt": "mela"
+            },
+            "b": {
+              "testo": "MELA",
+              "alt": "mela"
+            },
+            "voce": "mela"
+          }
+        ]
+      },
+      {
+        "coppie": [
+          {
+            "a": {
+              "emoji": "🏠",
+              "alt": "casa"
+            },
+            "b": {
+              "testo": "CASA",
+              "alt": "casa"
+            },
+            "voce": "casa"
+          },
+          {
+            "a": {
+              "emoji": "🍞",
+              "alt": "pane"
+            },
+            "b": {
+              "testo": "PANE",
+              "alt": "pane"
+            },
+            "voce": "pane"
+          },
+          {
+            "a": {
+              "emoji": "🌙",
+              "alt": "luna"
+            },
+            "b": {
+              "testo": "LUNA",
+              "alt": "luna"
+            },
+            "voce": "luna"
+          }
+        ]
+      }
+    ]
+  }
+}

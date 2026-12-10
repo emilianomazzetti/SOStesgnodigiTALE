@@ -1,0 +1,177 @@
+{
+  "id": "percentuali",
+  "titolo": "Le percentuali: calcolo e problemi",
+  "descrizione": "Scheda su percentuali: calcolo della percentuale di un numero e semplici problemi di sconti e aumenti. Due livelli; si stampa o si compila a schermo.",
+  "ordine": "secondaria",
+  "classi": [
+    "2ª"
+  ],
+  "disciplina": "Matematica",
+  "argomento": "Percentuali",
+  "tipo": "stampa",
+  "modello": "scheda",
+  "modalita": [
+    "individuale",
+    "coppia",
+    "classe"
+  ],
+  "durata_minuti": 30,
+  "dispositivi": [
+    "stampa",
+    "computer",
+    "tablet",
+    "LIM o monitor"
+  ],
+  "obiettivo": "Comprendere il significato di percentuale e saperla calcolare utilizzando strategie diverse.",
+  "indicazioni_ref": {
+    "documento": "2012",
+    "file": "indicazioni/md/2012/primo-ciclo/matematica/secondaria.md",
+    "pagina": 64,
+    "campo_o_disciplina": "Matematica",
+    "sezione": "Obiettivi di apprendimento al termine della classe terza della scuola secondaria di primo grado – Numeri"
+  },
+  "facilitazioni": [
+    "livello semplificato",
+    "sintesi vocale",
+    "nessun limite di tempo",
+    "stampabile"
+  ],
+  "parole_chiave": [
+    "percentuale",
+    "sconto",
+    "aumento",
+    "proporzioni",
+    "per cento"
+  ],
+  "data": "2026-12-10",
+  "stato": "bozza",
+  "fonte_idea": "Idea originale del progetto (nessun materiale esterno copiato).",
+  "scenari": [
+    {
+      "uso": "B",
+      "dispositivi": "LIM + schede stampate",
+      "svolgimento": "Il docente svolge alla LIM il primo esercizio mostrando due strategie (dividere per 100 oppure partire dal 10%); la classe prosegue sulla scheda."
+    },
+    {
+      "uso": "C",
+      "dispositivi": "scheda stampata",
+      "svolgimento": "A coppie: ciascuno risolve con una strategia diversa e poi si confrontano i risultati."
+    },
+    {
+      "uso": "A",
+      "dispositivi": "computer portatile",
+      "svolgimento": "Con il docente di sostegno: livello semplificato, partendo da 50% = metà e 10% = un decimo."
+    }
+  ],
+  "contenuto": {
+    "consegna": "Calcola le percentuali e risolvi i problemi. Ricorda: il 50% è la metà, il 10% è un decimo.",
+    "pittogramma": "％",
+    "livelli": [
+      {
+        "nome": "Base",
+        "esercizi": [
+          {
+            "consegna": "Calcola.",
+            "tipo": "risposta",
+            "tastiera_numerica": true,
+            "items": [
+              {
+                "testo": "10% di 250 =",
+                "soluzione": "25"
+              },
+              {
+                "testo": "25% di 80 =",
+                "soluzione": "20"
+              },
+              {
+                "testo": "50% di 46 =",
+                "soluzione": "23"
+              },
+              {
+                "testo": "20% di 150 =",
+                "soluzione": "30"
+              },
+              {
+                "testo": "5% di 200 =",
+                "soluzione": "10"
+              },
+              {
+                "testo": "75% di 40 =",
+                "soluzione": "30"
+              }
+            ]
+          },
+          {
+            "consegna": "Leggi il problema e scegli la risposta giusta.",
+            "tipo": "scelta",
+            "items": [
+              {
+                "testo": "Una felpa costa 40 €. Lo sconto è del 25%. Quanto costa dopo lo sconto?",
+                "opzioni": [
+                  "10 €",
+                  "30 €",
+                  "15 €"
+                ],
+                "soluzione": "30 €"
+              },
+              {
+                "testo": "In una classe di 20 alunni, 5 vanno a scuola in bicicletta. Che percentuale della classe è?",
+                "opzioni": [
+                  "5%",
+                  "20%",
+                  "25%"
+                ],
+                "soluzione": "25%"
+              },
+              {
+                "testo": "Un libro costa 15 €. Il prezzo aumenta del 10%. Quanto costa ora?",
+                "opzioni": [
+                  "16,50 €",
+                  "15,10 €",
+                  "25 €"
+                ],
+                "soluzione": "16,50 €"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "nome": "Semplificato",
+        "esercizi": [
+          {
+            "consegna": "Calcola. Il 50% è la metà; il 10% si trova dividendo per 10.",
+            "tipo": "risposta",
+            "tastiera_numerica": true,
+            "items": [
+              {
+                "testo": "50% di 10 =",
+                "soluzione": "5"
+              },
+              {
+                "testo": "50% di 30 =",
+                "soluzione": "15"
+              },
+              {
+                "testo": "10% di 50 =",
+                "soluzione": "5"
+              },
+              {
+                "testo": "10% di 70 =",
+                "soluzione": "7"
+              },
+              {
+                "testo": "25% di 100 =",
+                "soluzione": "25"
+              },
+              {
+                "testo": "100% di 9 =",
+                "soluzione": "9"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

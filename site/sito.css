@@ -1,0 +1,20 @@
+.intro { font-size: 1.1rem; }
+.scorciatoie { display: flex; flex-wrap: wrap; gap: 12px; margin: 1rem 0 2rem; }
+.scorciatoie .bottone { min-height: 64px; font-size: 1.1rem; }
+.elenco { list-style: none; padding: 0; display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr)); }
+.materiale { background: var(--superficie); border: 2px solid var(--bordo); border-radius: var(--raggio); padding: .75rem 1rem; }
+.materiale h3 { margin: 0 0 .25rem; }
+.materiale h3 a { display: inline-block; min-height: 48px; padding: .3rem 0; }
+.materiale p { margin: .25rem 0; }
+.etichette { display: flex; flex-wrap: wrap; gap: 6px; }
+.etichetta { border: 2px solid var(--bordo); border-radius: 999px; padding: 0 .6em; font-size: .85rem; }
+section.ordine { margin: 2rem 0; }
+.filtri { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 14rem), 1fr)); align-items: end; }
+.filtri label { display: flex; flex-direction: column; gap: 4px; font-weight: 700; }
+.filtri select, .filtri input { width: 100%; }
+.cerca-testo { margin: 1rem 0; }
+.cerca-testo input { width: 100%; font-size: 1.2rem; }
+.idee h2 { margin-top: 2rem; }
+.idee table { border-collapse: collapse; width: 100%; }
+.idee th, .idee td { border: 2px solid var(--bordo); padding: .4rem .6rem; text-align: left; vertical-align: top; }
+footer.piede { border-top: 2px solid var(--bordo); margin-top: 3rem; padding: 1rem 0; font-size: .9rem; }

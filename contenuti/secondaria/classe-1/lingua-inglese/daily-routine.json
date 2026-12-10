@@ -1,0 +1,181 @@
+{
+  "id": "daily-routine",
+  "titolo": "My daily routine",
+  "descrizione": "Abbinamento immagine–frase per le azioni della giornata in inglese, con ascolto della pronuncia; poi gli alunni descrivono la propria giornata a coppie.",
+  "ordine": "secondaria",
+  "classi": [
+    "1ª"
+  ],
+  "disciplina": "Lingua inglese",
+  "argomento": "Daily routine",
+  "tipo": "interattivo",
+  "modello": "abbinamento",
+  "modalita": [
+    "individuale",
+    "coppia",
+    "classe"
+  ],
+  "durata_minuti": 20,
+  "dispositivi": [
+    "tablet",
+    "computer",
+    "LIM o monitor",
+    "stampa"
+  ],
+  "obiettivo": "Descrivere persone, situazioni ed esperienze; esprimersi in modo chiaro riguardo alle condizioni di vita e studio, attività quotidiane e preferenze personali.",
+  "indicazioni_ref": {
+    "documento": "2025",
+    "file": "indicazioni/md/2025/primo-ciclo/inglese/secondaria.md",
+    "pagina": 49,
+    "campo_o_disciplina": "Lingua inglese",
+    "sezione": "Scuola secondaria di primo grado – Obiettivi specifici di apprendimento al termine della classe terza – Parlato (Produzione e Interazione Orale)"
+  },
+  "facilitazioni": [
+    "sintesi vocale in inglese",
+    "immagini",
+    "tocca e tocca",
+    "nessun limite di tempo",
+    "stampabile"
+  ],
+  "parole_chiave": [
+    "inglese",
+    "daily routine",
+    "verbi",
+    "present simple",
+    "giornata"
+  ],
+  "data": "2026-12-10",
+  "stato": "bozza",
+  "fonte_idea": "Idea originale del progetto (nessun materiale esterno copiato).",
+  "scenari": [
+    {
+      "uso": "B",
+      "dispositivi": "LIM + quaderno",
+      "svolgimento": "Un alunno abbina alla LIM e ripete la frase; i compagni al posto scrivono l'ora in cui lo fanno loro («At 7 o'clock I wake up»)."
+    },
+    {
+      "uso": "C",
+      "dispositivi": "tablet",
+      "svolgimento": "A coppie: uno abbina, l'altro chiede «What time do you…?» e il compagno risponde."
+    },
+    {
+      "uso": "D",
+      "dispositivi": "tablet o computer in aula informatica",
+      "svolgimento": "Ognuno svolge l'abbinamento ascoltando la pronuncia, poi scrive 4 frasi sulla propria giornata."
+    }
+  ],
+  "contenuto": {
+    "consegna": "Guarda le immagini. Porta ogni frase inglese vicino all'immagine giusta. Tocca una frase per ascoltarla.",
+    "consegna_stampa": "Collega ogni immagine alla frase inglese giusta.",
+    "pittogramma": "🕖",
+    "lingua_voce": "en-GB",
+    "leggi_al_tocco": true,
+    "aiuto_scelta": "Ora tocca l'immagine giusta.",
+    "schermate": [
+      {
+        "coppie": [
+          {
+            "a": {
+              "emoji": "⏰",
+              "alt": "sveglia: mi sveglio"
+            },
+            "b": {
+              "testo": "I wake up",
+              "lingua": "en",
+              "alt": "I wake up"
+            },
+            "voce": "I wake up"
+          },
+          {
+            "a": {
+              "emoji": "🚿",
+              "alt": "doccia: faccio la doccia"
+            },
+            "b": {
+              "testo": "I have a shower",
+              "lingua": "en",
+              "alt": "I have a shower"
+            },
+            "voce": "I have a shower"
+          },
+          {
+            "a": {
+              "emoji": "🥣",
+              "alt": "ciotola: faccio colazione"
+            },
+            "b": {
+              "testo": "I have breakfast",
+              "lingua": "en",
+              "alt": "I have breakfast"
+            },
+            "voce": "I have breakfast"
+          },
+          {
+            "a": {
+              "emoji": "🏫",
+              "alt": "scuola: vado a scuola"
+            },
+            "b": {
+              "testo": "I go to school",
+              "lingua": "en",
+              "alt": "I go to school"
+            },
+            "voce": "I go to school"
+          }
+        ]
+      },
+      {
+        "coppie": [
+          {
+            "a": {
+              "emoji": "📚",
+              "alt": "libri: faccio i compiti"
+            },
+            "b": {
+              "testo": "I do my homework",
+              "lingua": "en",
+              "alt": "I do my homework"
+            },
+            "voce": "I do my homework"
+          },
+          {
+            "a": {
+              "emoji": "🦷",
+              "alt": "dente: mi lavo i denti"
+            },
+            "b": {
+              "testo": "I brush my teeth",
+              "lingua": "en",
+              "alt": "I brush my teeth"
+            },
+            "voce": "I brush my teeth"
+          },
+          {
+            "a": {
+              "emoji": "🍝",
+              "alt": "piatto di pasta: ceno"
+            },
+            "b": {
+              "testo": "I have dinner",
+              "lingua": "en",
+              "alt": "I have dinner"
+            },
+            "voce": "I have dinner"
+          },
+          {
+            "a": {
+              "emoji": "🛏️",
+              "alt": "letto: vado a letto"
+            },
+            "b": {
+              "testo": "I go to bed",
+              "lingua": "en",
+              "alt": "I go to bed"
+            },
+            "voce": "I go to bed"
+          }
+        ]
+      }
+    ]
+  }
+}
