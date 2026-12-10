@@ -1,0 +1,197 @@
+{
+  "id": "equazioni-a-turni",
+  "titolo": "Equazioni di primo grado a turni",
+  "descrizione": "Allenamento di classe sulle equazioni di primo grado: un gruppo alla volta risolve alla LIM, gli altri sulla scheda al posto; si chiude con due problemi.",
+  "ordine": "secondaria",
+  "classi": [
+    "3ª"
+  ],
+  "disciplina": "Matematica",
+  "argomento": "Equazioni di primo grado",
+  "tipo": "classe",
+  "modello": "classe-turni",
+  "modalita": [
+    "classe",
+    "gruppo",
+    "coppia"
+  ],
+  "durata_minuti": 30,
+  "dispositivi": [
+    "LIM o monitor",
+    "computer",
+    "stampa"
+  ],
+  "obiettivo": "Esplorare e risolvere problemi utilizzando equazioni di primo grado.",
+  "indicazioni_ref": {
+    "documento": "2012",
+    "file": "indicazioni/md/2012/primo-ciclo/matematica.md",
+    "pagina": 65,
+    "campo_o_disciplina": "Matematica",
+    "sezione": "Obiettivi di apprendimento al termine della classe terza della scuola secondaria di primo grado – Relazioni e funzioni"
+  },
+  "facilitazioni": [
+    "sintesi vocale",
+    "scrittura a schermo facoltativa",
+    "nessun limite di tempo",
+    "stampabile"
+  ],
+  "parole_chiave": [
+    "equazioni",
+    "algebra",
+    "incognita",
+    "problemi",
+    "primo grado"
+  ],
+  "data": "2026-12-10",
+  "stato": "bozza",
+  "fonte_idea": "Idea originale del progetto (nessun materiale esterno copiato).",
+  "scenari": [
+    {
+      "uso": "B",
+      "dispositivi": "LIM + scheda al posto",
+      "svolgimento": "A turno un alunno del gruppo indicato risolve alla LIM spiegando i passaggi; gli altri risolvono sulla scheda e confrontano con «Mostra la risposta»."
+    },
+    {
+      "uso": "C",
+      "dispositivi": "monitor o portatile + scheda",
+      "svolgimento": "Il piccolo gruppo divide i ruoli: chi risolve, chi verifica sostituendo il valore di x, chi scrive a schermo."
+    },
+    {
+      "uso": "A",
+      "dispositivi": "computer portatile",
+      "svolgimento": "Con il docente: si parte dalle prime quattro equazioni e si usa la bilancia come immagine (togliere la stessa quantità da entrambi i piatti)."
+    }
+  ],
+  "contenuto": {
+    "consegna": "Risolvi l'equazione e verifica il risultato sostituendo il valore di x. Chi è al monitor spiega i passaggi.",
+    "consegna_posto": "Risolvi ogni equazione sul quaderno e scrivi qui il valore di x.",
+    "pittogramma": "⚖️",
+    "gruppi_predefiniti": 4,
+    "risposta_scritta": true,
+    "carte": [
+      {
+        "domanda": {
+          "testo": "x + 7 = 12"
+        },
+        "voce": "x più 7 uguale 12",
+        "risposta": {
+          "testo": "x = 5"
+        },
+        "accetta": [
+          "5"
+        ]
+      },
+      {
+        "domanda": {
+          "testo": "x − 9 = 4"
+        },
+        "voce": "x meno 9 uguale 4",
+        "risposta": {
+          "testo": "x = 13"
+        },
+        "accetta": [
+          "13"
+        ]
+      },
+      {
+        "domanda": {
+          "testo": "3x = 21"
+        },
+        "voce": "3 x uguale 21",
+        "risposta": {
+          "testo": "x = 7"
+        },
+        "accetta": [
+          "7"
+        ]
+      },
+      {
+        "domanda": {
+          "testo": "x : 4 = 5"
+        },
+        "voce": "x diviso 4 uguale 5",
+        "risposta": {
+          "testo": "x = 20"
+        },
+        "accetta": [
+          "20"
+        ]
+      },
+      {
+        "domanda": {
+          "testo": "2x + 3 = 11"
+        },
+        "voce": "2 x più 3 uguale 11",
+        "risposta": {
+          "testo": "x = 4"
+        },
+        "accetta": [
+          "4"
+        ]
+      },
+      {
+        "domanda": {
+          "testo": "5x − 4 = 3x + 6"
+        },
+        "voce": "5 x meno 4 uguale 3 x più 6",
+        "risposta": {
+          "testo": "x = 5"
+        },
+        "accetta": [
+          "5"
+        ]
+      },
+      {
+        "domanda": {
+          "testo": "4(x − 1) = 12"
+        },
+        "voce": "4 per, tra parentesi, x meno 1, uguale 12",
+        "risposta": {
+          "testo": "x = 4"
+        },
+        "accetta": [
+          "4"
+        ]
+      },
+      {
+        "domanda": {
+          "testo": "3(x + 2) = 2x + 13"
+        },
+        "voce": "3 per, tra parentesi, x più 2, uguale 2 x più 13",
+        "risposta": {
+          "testo": "x = 7"
+        },
+        "accetta": [
+          "7"
+        ]
+      },
+      {
+        "domanda": {
+          "testo": "Il doppio di un numero, aumentato di 5, è 17. Qual è il numero?"
+        },
+        "voce": "Il doppio di un numero, aumentato di 5, è 17. Qual è il numero?",
+        "risposta": {
+          "testo": "6  (2x + 5 = 17)"
+        },
+        "accetta": [
+          "6"
+        ]
+      },
+      {
+        "domanda": {
+          "testo": "La somma di due numeri consecutivi è 31. Quali sono?"
+        },
+        "voce": "La somma di due numeri consecutivi è 31. Quali sono?",
+        "risposta": {
+          "testo": "15 e 16  (x + x + 1 = 31)"
+        },
+        "accetta": [
+          "15 e 16",
+          "15,16",
+          "15 16",
+          "15-16"
+        ]
+      }
+    ]
+  }
+}

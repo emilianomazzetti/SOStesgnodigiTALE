@@ -1,0 +1,37 @@
+/* Stampa: A4, margini 15 mm, bianco e nero, niente menu né pulsanti. */
+@page { size: A4; margin: 15mm; }
+
+@media print {
+  :root, [data-tema] {
+    --testo: #000; --sfondo: #fff; --superficie: #fff; --superficie-2: #fff; --bordo: #000;
+    --figura-pieno: #9a9a9a; --figura-vuoto: #fff; --figura-tratto: #000;
+  }
+  html { font-size: 16pt; }
+  html.secondaria { font-size: 14pt; }
+  body { background: #fff; color: #000; overflow-wrap: break-word; }
+  button, h1, h2, h3, .carta, .carta * { overflow-wrap: normal; }
+  header.barra, nav, button, .bottone, .no-stampa, details.docente, dialog, .messaggio { display: none !important; }
+  .solo-stampa { display: block !important; }
+  .solo-schermo { display: none !important; }
+  .solo-stampa.nascosta { display: none !important; }
+  main > h1, .consegna, #avvisi { display: none !important; }
+  .foglio { break-before: page; }
+  .foglio.primo { break-before: auto; }
+  .esercizio, .riga-stampa, table, tr, .carta { break-inside: avoid; }
+  h1 { font-size: 20pt; } h2 { font-size: 17pt; }
+  .intestazione-stampa { display: flex; justify-content: space-between; gap: 1rem; border-bottom: 1.5pt solid #000; margin-bottom: 8mm; padding-bottom: 2mm; font-size: 12pt; }
+  .righe-scrittura { display: block; height: 14mm; border-bottom: 1pt solid #000; }
+  .spazio-risposta { display: inline-block; min-width: 30mm; border-bottom: 1pt solid #000; height: 1.2em; vertical-align: bottom; }
+  .tabella-stampa { width: 100%; border-collapse: separate; border-spacing: 0 6mm; }
+  .tabella-stampa td { vertical-align: middle; padding: 2mm 4mm; }
+  .tabella-stampa .pallino { display: inline-block; width: 5mm; height: 5mm; border: 1.5pt solid #000; border-radius: 50%; }
+  .griglia-carte { display: grid; grid-template-columns: 1fr 1fr; gap: 0; }
+  .carta { border: 1.5pt dashed #000; padding: 6mm; text-align: center; min-height: 60mm; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+  .carta .figura { width: 35mm; }
+  .figura-stampa { display: inline-block; min-width: 25mm; max-width: 75mm; }
+  .figura-stampa .figura svg { width: 28mm; }
+  .figura-stampa .emoji { font-size: 22pt; }
+  .tabella-stampa .testo-figura { font-size: 18pt; }
+  .soluzioni { font-size: 12pt; }
+  a { color: #000; text-decoration: none; }
+}

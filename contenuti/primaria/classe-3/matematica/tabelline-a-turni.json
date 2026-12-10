@@ -1,0 +1,194 @@
+{
+  "id": "tabelline-a-turni",
+  "titolo": "Tabelline a turni",
+  "descrizione": "Ripasso delle tabelline con la classe: un gruppo alla volta risponde alla LIM, tutti gli altri scrivono il risultato sulla scheda al posto.",
+  "ordine": "primaria",
+  "classi": [
+    "3ª"
+  ],
+  "disciplina": "Matematica",
+  "argomento": "Tabelline fino a 10",
+  "tipo": "classe",
+  "modello": "classe-turni",
+  "modalita": [
+    "classe",
+    "gruppo",
+    "coppia"
+  ],
+  "durata_minuti": 20,
+  "dispositivi": [
+    "LIM o monitor",
+    "tablet",
+    "stampa"
+  ],
+  "obiettivo": "Conoscere con sicurezza le tabelline della moltiplicazione dei numeri fino a 10. Eseguire le operazioni con i numeri naturali con gli algoritmi scritti usuali.",
+  "indicazioni_ref": {
+    "documento": "2012",
+    "file": "indicazioni/md/2012/primo-ciclo/matematica.md",
+    "pagina": 61,
+    "campo_o_disciplina": "Matematica",
+    "sezione": "Obiettivi di apprendimento al termine della classe terza della scuola primaria – Numeri"
+  },
+  "facilitazioni": [
+    "sintesi vocale",
+    "scrittura a schermo facoltativa",
+    "nessun limite di tempo",
+    "stampabile"
+  ],
+  "parole_chiave": [
+    "tabelline",
+    "moltiplicazioni",
+    "calcolo",
+    "per"
+  ],
+  "data": "2026-12-10",
+  "stato": "bozza",
+  "fonte_idea": "Idea originale del progetto (nessun materiale esterno copiato).",
+  "scenari": [
+    {
+      "uso": "B",
+      "dispositivi": "LIM + scheda al posto",
+      "svolgimento": "A turno un gruppo manda un alunno alla LIM a scrivere il risultato; tutti gli altri lo scrivono sulla scheda. Poi «Mostra la risposta» e ognuno controlla la propria."
+    },
+    {
+      "uso": "C",
+      "dispositivi": "tablet o monitor",
+      "svolgimento": "In piccolo gruppo gli alunni si passano il tablet: chi ha il tablet legge, gli altri rispondono a voce."
+    },
+    {
+      "uso": "A",
+      "dispositivi": "tablet",
+      "svolgimento": "Con il docente: si usa «Mescola» e si lavora su poche tabelline alla volta, con la tavola pitagorica a disposizione."
+    }
+  ],
+  "contenuto": {
+    "consegna": "Leggi la moltiplicazione. Chi è al monitor risponde; gli altri scrivono il risultato sulla scheda.",
+    "consegna_posto": "Scrivi il risultato accanto a ogni moltiplicazione.",
+    "pittogramma": "✖️",
+    "gruppi_predefiniti": 4,
+    "risposta_scritta": true,
+    "tastiera_numerica": true,
+    "carte": [
+      {
+        "domanda": {
+          "testo": "3 × 4 = ?"
+        },
+        "voce": "3 per 4",
+        "risposta": {
+          "testo": "12"
+        },
+        "risposta_voce": "3 per 4 fa 12"
+      },
+      {
+        "domanda": {
+          "testo": "6 × 7 = ?"
+        },
+        "voce": "6 per 7",
+        "risposta": {
+          "testo": "42"
+        },
+        "risposta_voce": "6 per 7 fa 42"
+      },
+      {
+        "domanda": {
+          "testo": "8 × 5 = ?"
+        },
+        "voce": "8 per 5",
+        "risposta": {
+          "testo": "40"
+        },
+        "risposta_voce": "8 per 5 fa 40"
+      },
+      {
+        "domanda": {
+          "testo": "9 × 3 = ?"
+        },
+        "voce": "9 per 3",
+        "risposta": {
+          "testo": "27"
+        },
+        "risposta_voce": "9 per 3 fa 27"
+      },
+      {
+        "domanda": {
+          "testo": "7 × 8 = ?"
+        },
+        "voce": "7 per 8",
+        "risposta": {
+          "testo": "56"
+        },
+        "risposta_voce": "7 per 8 fa 56"
+      },
+      {
+        "domanda": {
+          "testo": "4 × 6 = ?"
+        },
+        "voce": "4 per 6",
+        "risposta": {
+          "testo": "24"
+        },
+        "risposta_voce": "4 per 6 fa 24"
+      },
+      {
+        "domanda": {
+          "testo": "6 × 6 = ?"
+        },
+        "voce": "6 per 6",
+        "risposta": {
+          "testo": "36"
+        },
+        "risposta_voce": "6 per 6 fa 36"
+      },
+      {
+        "domanda": {
+          "testo": "9 × 7 = ?"
+        },
+        "voce": "9 per 7",
+        "risposta": {
+          "testo": "63"
+        },
+        "risposta_voce": "9 per 7 fa 63"
+      },
+      {
+        "domanda": {
+          "testo": "8 × 8 = ?"
+        },
+        "voce": "8 per 8",
+        "risposta": {
+          "testo": "64"
+        },
+        "risposta_voce": "8 per 8 fa 64"
+      },
+      {
+        "domanda": {
+          "testo": "5 × 7 = ?"
+        },
+        "voce": "5 per 7",
+        "risposta": {
+          "testo": "35"
+        },
+        "risposta_voce": "5 per 7 fa 35"
+      },
+      {
+        "domanda": {
+          "testo": "7 × 4 = ?"
+        },
+        "voce": "7 per 4",
+        "risposta": {
+          "testo": "28"
+        },
+        "risposta_voce": "7 per 4 fa 28"
+      },
+      {
+        "domanda": {
+          "testo": "9 × 9 = ?"
+        },
+        "voce": "9 per 9",
+        "risposta": {
+          "testo": "81"
+        },
+        "risposta_voce": "9 per 9 fa 81"
+      }
+    ]
+  }
+}

@@ -1,0 +1,212 @@
+{
+  "id": "come-mi-sento",
+  "titolo": "Come mi sento? Le emozioni",
+  "descrizione": "La LIM racconta una piccola situazione; ogni bambino alza la carta con la faccia che mostra come si sentirebbe. Poi si parla insieme del perché.",
+  "ordine": "infanzia",
+  "classi": [
+    "5 anni"
+  ],
+  "disciplina": "Il sé e l'altro",
+  "argomento": "Riconoscere e nominare le emozioni",
+  "tipo": "classe",
+  "modello": "classe-turni",
+  "modalita": [
+    "classe",
+    "gruppo",
+    "individuale"
+  ],
+  "durata_minuti": 20,
+  "dispositivi": [
+    "LIM o monitor",
+    "stampa"
+  ],
+  "obiettivo": "Imparare a dare un nome alle proprie emozioni e ai propri stati d'animo e riconoscere quelli altrui.",
+  "indicazioni_ref": {
+    "documento": "2025",
+    "file": "indicazioni/md/2025/infanzia/campi-di-esperienza.md",
+    "pagina": 29,
+    "campo_o_disciplina": "Il sé e l'altro",
+    "sezione": "Obiettivi specifici"
+  },
+  "facilitazioni": [
+    "sintesi vocale",
+    "immagini",
+    "tutto maiuscolo",
+    "carte da alzare",
+    "nessun limite di tempo",
+    "stampabile"
+  ],
+  "parole_chiave": [
+    "emozioni",
+    "felice",
+    "triste",
+    "arrabbiato",
+    "paura",
+    "stati d'animo"
+  ],
+  "data": "2026-12-10",
+  "stato": "bozza",
+  "fonte_idea": "Idea originale del progetto (nessun materiale esterno copiato).",
+  "scenari": [
+    {
+      "uso": "B",
+      "dispositivi": "LIM o monitor + carte stampate",
+      "svolgimento": "Ogni bambino ha le 4 carte delle facce. Il docente tocca «Ascolta la domanda»; tutti alzano una carta; poi si mostra una possibile risposta e si chiede «perché?». Ogni risposta motivata va bene."
+    },
+    {
+      "uso": "C",
+      "dispositivi": "tablet o monitor",
+      "svolgimento": "In piccolo gruppo ogni bambino a turno racconta una volta in cui si è sentito così."
+    },
+    {
+      "uso": "A",
+      "dispositivi": "tablet",
+      "svolgimento": "Con un solo bambino: il bambino indica la faccia sulle carte e il docente lo aiuta a dire il nome dell'emozione."
+    }
+  ],
+  "contenuto": {
+    "consegna": "Ascolta la storia. Come ti sentiresti? Alza la carta con la faccia giusta per te.",
+    "consegna_posto": "Ascolta. Disegna nel cerchio la faccia di come ti senti.",
+    "pittogramma": "🙂",
+    "gruppi_predefiniti": 0,
+    "etichetta_risposta": "Una possibile risposta:",
+    "spazio_disegno": true,
+    "messaggio_fine": "Fine! Bravi: avete dato un nome alle emozioni.",
+    "carte": [
+      {
+        "domanda": {
+          "emoji": "🎂",
+          "testo": "Oggi è la tua festa e arrivano gli amici.",
+          "alt": "Oggi è la tua festa e arrivano gli amici."
+        },
+        "voce": "Oggi è la tua festa e arrivano gli amici. Come ti senti?",
+        "risposta": {
+          "faccia": "felice",
+          "testo": "FELICE",
+          "alt": "faccia felice"
+        },
+        "risposta_voce": "Forse ti senti felice."
+      },
+      {
+        "domanda": {
+          "emoji": "🎈",
+          "testo": "Il tuo palloncino vola via in cielo.",
+          "alt": "Il tuo palloncino vola via in cielo."
+        },
+        "voce": "Il tuo palloncino vola via in cielo. Come ti senti?",
+        "risposta": {
+          "faccia": "triste",
+          "testo": "TRISTE",
+          "alt": "faccia triste"
+        },
+        "risposta_voce": "Forse ti senti triste."
+      },
+      {
+        "domanda": {
+          "emoji": "🧸",
+          "testo": "Un compagno ti prende il gioco senza chiedere.",
+          "alt": "Un compagno ti prende il gioco senza chiedere."
+        },
+        "voce": "Un compagno ti prende il gioco senza chiedere. Come ti senti?",
+        "risposta": {
+          "faccia": "arrabbiato",
+          "testo": "ARRABBIATO",
+          "alt": "faccia arrabbiato"
+        },
+        "risposta_voce": "Forse ti senti arrabbiato."
+      },
+      {
+        "domanda": {
+          "emoji": "🌙",
+          "testo": "Di notte senti un rumore forte.",
+          "alt": "Di notte senti un rumore forte."
+        },
+        "voce": "Di notte senti un rumore forte. Come ti senti?",
+        "risposta": {
+          "faccia": "spaventato",
+          "testo": "SPAVENTATO",
+          "alt": "faccia spaventato"
+        },
+        "risposta_voce": "Forse ti senti spaventato."
+      },
+      {
+        "domanda": {
+          "emoji": "🎁",
+          "testo": "La nonna ti porta un regalo.",
+          "alt": "La nonna ti porta un regalo."
+        },
+        "voce": "La nonna ti porta un regalo. Come ti senti?",
+        "risposta": {
+          "faccia": "felice",
+          "testo": "FELICE",
+          "alt": "faccia felice"
+        },
+        "risposta_voce": "Forse ti senti felice."
+      },
+      {
+        "domanda": {
+          "emoji": "🧱",
+          "testo": "Qualcuno butta giù la torre che hai costruito.",
+          "alt": "Qualcuno butta giù la torre che hai costruito."
+        },
+        "voce": "Qualcuno butta giù la torre che hai costruito. Come ti senti?",
+        "risposta": {
+          "faccia": "arrabbiato",
+          "testo": "ARRABBIATO",
+          "alt": "faccia arrabbiato"
+        },
+        "risposta_voce": "Forse ti senti arrabbiato."
+      },
+      {
+        "domanda": {
+          "emoji": "🤒",
+          "testo": "Il tuo amico è malato e oggi non viene a scuola.",
+          "alt": "Il tuo amico è malato e oggi non viene a scuola."
+        },
+        "voce": "Il tuo amico è malato e oggi non viene a scuola. Come ti senti?",
+        "risposta": {
+          "faccia": "triste",
+          "testo": "TRISTE",
+          "alt": "faccia triste"
+        },
+        "risposta_voce": "Forse ti senti triste."
+      },
+      {
+        "domanda": {
+          "emoji": "⛈️",
+          "testo": "Arriva un temporale con un tuono fortissimo.",
+          "alt": "Arriva un temporale con un tuono fortissimo."
+        },
+        "voce": "Arriva un temporale con un tuono fortissimo. Come ti senti?",
+        "risposta": {
+          "faccia": "spaventato",
+          "testo": "SPAVENTATO",
+          "alt": "faccia spaventato"
+        },
+        "risposta_voce": "Forse ti senti spaventato."
+      }
+    ],
+    "carte_risposta": [
+      {
+        "faccia": "felice",
+        "testo": "FELICE",
+        "alt": "faccia felice"
+      },
+      {
+        "faccia": "triste",
+        "testo": "TRISTE",
+        "alt": "faccia triste"
+      },
+      {
+        "faccia": "arrabbiato",
+        "testo": "ARRABBIATO",
+        "alt": "faccia arrabbiato"
+      },
+      {
+        "faccia": "spaventato",
+        "testo": "SPAVENTATO",
+        "alt": "faccia spaventato"
+      }
+    ]
+  }
+}

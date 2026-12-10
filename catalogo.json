@@ -1,0 +1,481 @@
+{
+ "materiali": [
+  {
+   "id": "quanti-sono-1-5",
+   "titolo": "Quanti sono? Contare fino a 5",
+   "descrizione": "Il bambino conta piccoli gruppi di oggetti (da 1 a 5) e li abbina alla carta con lo stesso numero di pallini e la cifra.",
+   "ordine": "infanzia",
+   "classi": [
+    "4 anni",
+    "5 anni"
+   ],
+   "disciplina": "La conoscenza del mondo",
+   "argomento": "Quantità e numeri fino a 5",
+   "tipo": "interattivo",
+   "modalita": [
+    "individuale",
+    "gruppo",
+    "classe"
+   ],
+   "durata_minuti": 10,
+   "dispositivi": [
+    "tablet",
+    "LIM o monitor",
+    "computer",
+    "stampa"
+   ],
+   "facilitazioni": [
+    "sintesi vocale",
+    "immagini",
+    "tutto maiuscolo",
+    "tocca e tocca",
+    "nessun limite di tempo",
+    "stampabile"
+   ],
+   "parole_chiave": [
+    "contare",
+    "numeri",
+    "quantità",
+    "pallini",
+    "matematica"
+   ],
+   "stato": "bozza",
+   "modello": "abbinamento",
+   "data": "2026-12-10",
+   "uso": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "stampabile": true,
+   "percorso": "contenuti/infanzia/4-anni/la-conoscenza-del-mondo/quanti-sono-1-5.json"
+  },
+  {
+   "id": "come-mi-sento",
+   "titolo": "Come mi sento? Le emozioni",
+   "descrizione": "La LIM racconta una piccola situazione; ogni bambino alza la carta con la faccia che mostra come si sentirebbe. Poi si parla insieme del perché.",
+   "ordine": "infanzia",
+   "classi": [
+    "5 anni"
+   ],
+   "disciplina": "Il sé e l'altro",
+   "argomento": "Riconoscere e nominare le emozioni",
+   "tipo": "classe",
+   "modalita": [
+    "classe",
+    "gruppo",
+    "individuale"
+   ],
+   "durata_minuti": 20,
+   "dispositivi": [
+    "LIM o monitor",
+    "stampa"
+   ],
+   "facilitazioni": [
+    "sintesi vocale",
+    "immagini",
+    "tutto maiuscolo",
+    "carte da alzare",
+    "nessun limite di tempo",
+    "stampabile"
+   ],
+   "parole_chiave": [
+    "emozioni",
+    "felice",
+    "triste",
+    "arrabbiato",
+    "paura",
+    "stati d'animo"
+   ],
+   "stato": "bozza",
+   "modello": "classe-turni",
+   "data": "2026-12-10",
+   "uso": [
+    "A",
+    "B",
+    "C"
+   ],
+   "stampabile": true,
+   "percorso": "contenuti/infanzia/5-anni/il-se-e-l-altro/come-mi-sento.json"
+  },
+  {
+   "id": "parole-e-figure",
+   "titolo": "Leggo e abbino: parole e figure",
+   "descrizione": "L'alunno legge semplici parole in stampatello maiuscolo e le abbina alla figura corrispondente.",
+   "ordine": "primaria",
+   "classi": [
+    "1ª"
+   ],
+   "disciplina": "Italiano",
+   "argomento": "Lettura di parole bisillabe",
+   "tipo": "interattivo",
+   "modalita": [
+    "individuale",
+    "coppia",
+    "classe"
+   ],
+   "durata_minuti": 10,
+   "dispositivi": [
+    "tablet",
+    "LIM o monitor",
+    "computer",
+    "stampa"
+   ],
+   "facilitazioni": [
+    "immagini",
+    "tutto maiuscolo",
+    "tocca e tocca",
+    "nessun limite di tempo",
+    "stampabile"
+   ],
+   "parole_chiave": [
+    "lettura",
+    "parole",
+    "stampatello",
+    "sillabe",
+    "prime letture"
+   ],
+   "stato": "bozza",
+   "modello": "abbinamento",
+   "data": "2026-12-10",
+   "uso": [
+    "A",
+    "B",
+    "D"
+   ],
+   "stampabile": true,
+   "percorso": "contenuti/primaria/classe-1/italiano/parole-e-figure.json"
+  },
+  {
+   "id": "calcoli-entro-100",
+   "titolo": "Addizioni e sottrazioni entro 100",
+   "descrizione": "Scheda di calcolo mentale con addizioni e sottrazioni senza cambio, in due livelli (entro 100 e entro 20). Si stampa o si compila a schermo.",
+   "ordine": "primaria",
+   "classi": [
+    "2ª"
+   ],
+   "disciplina": "Matematica",
+   "argomento": "Addizioni e sottrazioni senza cambio",
+   "tipo": "stampa",
+   "modalita": [
+    "individuale",
+    "classe"
+   ],
+   "durata_minuti": 20,
+   "dispositivi": [
+    "stampa",
+    "tablet",
+    "computer",
+    "LIM o monitor"
+   ],
+   "facilitazioni": [
+    "livello semplificato",
+    "sintesi vocale",
+    "nessun limite di tempo",
+    "stampabile"
+   ],
+   "parole_chiave": [
+    "addizioni",
+    "sottrazioni",
+    "calcolo mentale",
+    "operazioni",
+    "numeri entro 100"
+   ],
+   "stato": "bozza",
+   "modello": "scheda",
+   "data": "2026-12-10",
+   "uso": [
+    "A",
+    "B",
+    "D"
+   ],
+   "stampabile": true,
+   "percorso": "contenuti/primaria/classe-2/matematica/calcoli-entro-100.json"
+  },
+  {
+   "id": "tabelline-a-turni",
+   "titolo": "Tabelline a turni",
+   "descrizione": "Ripasso delle tabelline con la classe: un gruppo alla volta risponde alla LIM, tutti gli altri scrivono il risultato sulla scheda al posto.",
+   "ordine": "primaria",
+   "classi": [
+    "3ª"
+   ],
+   "disciplina": "Matematica",
+   "argomento": "Tabelline fino a 10",
+   "tipo": "classe",
+   "modalita": [
+    "classe",
+    "gruppo",
+    "coppia"
+   ],
+   "durata_minuti": 20,
+   "dispositivi": [
+    "LIM o monitor",
+    "tablet",
+    "stampa"
+   ],
+   "facilitazioni": [
+    "sintesi vocale",
+    "scrittura a schermo facoltativa",
+    "nessun limite di tempo",
+    "stampabile"
+   ],
+   "parole_chiave": [
+    "tabelline",
+    "moltiplicazioni",
+    "calcolo",
+    "per"
+   ],
+   "stato": "bozza",
+   "modello": "classe-turni",
+   "data": "2026-12-10",
+   "uso": [
+    "A",
+    "B",
+    "C"
+   ],
+   "stampabile": true,
+   "percorso": "contenuti/primaria/classe-3/matematica/tabelline-a-turni.json"
+  },
+  {
+   "id": "frazioni-figure",
+   "titolo": "Le frazioni: figura e numero",
+   "descrizione": "L'alunno osserva figure divise in parti uguali e le abbina alla frazione che indica la parte colorata.",
+   "ordine": "primaria",
+   "classi": [
+    "4ª"
+   ],
+   "disciplina": "Matematica",
+   "argomento": "Frazioni: rappresentazione",
+   "tipo": "interattivo",
+   "modalita": [
+    "individuale",
+    "coppia",
+    "classe"
+   ],
+   "durata_minuti": 15,
+   "dispositivi": [
+    "tablet",
+    "computer",
+    "LIM o monitor",
+    "stampa"
+   ],
+   "facilitazioni": [
+    "sintesi vocale",
+    "immagini",
+    "tocca e tocca",
+    "nessun limite di tempo",
+    "stampabile"
+   ],
+   "parole_chiave": [
+    "frazioni",
+    "parti uguali",
+    "numeratore",
+    "denominatore",
+    "mezzo",
+    "quarto"
+   ],
+   "stato": "bozza",
+   "modello": "abbinamento",
+   "data": "2026-12-10",
+   "uso": [
+    "B",
+    "C",
+    "D"
+   ],
+   "stampabile": true,
+   "percorso": "contenuti/primaria/classe-4/matematica/frazioni-figure.json"
+  },
+  {
+   "id": "parti-del-discorso",
+   "titolo": "Che parola è? Le parti del discorso",
+   "descrizione": "Alla LIM compare una frase con una parola nel riquadro: la classe riconosce se è nome, articolo, aggettivo, verbo o congiunzione, alzando le carte-risposta o scrivendo sulla scheda.",
+   "ordine": "primaria",
+   "classi": [
+    "5ª"
+   ],
+   "disciplina": "Italiano",
+   "argomento": "Parti del discorso",
+   "tipo": "classe",
+   "modalita": [
+    "classe",
+    "gruppo",
+    "individuale"
+   ],
+   "durata_minuti": 25,
+   "dispositivi": [
+    "LIM o monitor",
+    "tablet",
+    "stampa"
+   ],
+   "facilitazioni": [
+    "sintesi vocale",
+    "parola nel riquadro",
+    "carte da alzare",
+    "nessun limite di tempo",
+    "stampabile"
+   ],
+   "parole_chiave": [
+    "grammatica",
+    "nome",
+    "articolo",
+    "aggettivo",
+    "verbo",
+    "congiunzione",
+    "analisi grammaticale"
+   ],
+   "stato": "bozza",
+   "modello": "classe-turni",
+   "data": "2026-12-10",
+   "uso": [
+    "A",
+    "B",
+    "C"
+   ],
+   "stampabile": true,
+   "percorso": "contenuti/primaria/classe-5/italiano/parti-del-discorso.json"
+  },
+  {
+   "id": "daily-routine",
+   "titolo": "My daily routine",
+   "descrizione": "Abbinamento immagine–frase per le azioni della giornata in inglese, con ascolto della pronuncia; poi gli alunni descrivono la propria giornata a coppie.",
+   "ordine": "secondaria",
+   "classi": [
+    "1ª"
+   ],
+   "disciplina": "Lingua inglese",
+   "argomento": "Daily routine",
+   "tipo": "interattivo",
+   "modalita": [
+    "individuale",
+    "coppia",
+    "classe"
+   ],
+   "durata_minuti": 20,
+   "dispositivi": [
+    "tablet",
+    "computer",
+    "LIM o monitor",
+    "stampa"
+   ],
+   "facilitazioni": [
+    "sintesi vocale in inglese",
+    "immagini",
+    "tocca e tocca",
+    "nessun limite di tempo",
+    "stampabile"
+   ],
+   "parole_chiave": [
+    "inglese",
+    "daily routine",
+    "verbi",
+    "present simple",
+    "giornata"
+   ],
+   "stato": "bozza",
+   "modello": "abbinamento",
+   "data": "2026-12-10",
+   "uso": [
+    "B",
+    "C",
+    "D"
+   ],
+   "stampabile": true,
+   "percorso": "contenuti/secondaria/classe-1/lingua-inglese/daily-routine.json"
+  },
+  {
+   "id": "percentuali",
+   "titolo": "Le percentuali: calcolo e problemi",
+   "descrizione": "Scheda su percentuali: calcolo della percentuale di un numero e semplici problemi di sconti e aumenti. Due livelli; si stampa o si compila a schermo.",
+   "ordine": "secondaria",
+   "classi": [
+    "2ª"
+   ],
+   "disciplina": "Matematica",
+   "argomento": "Percentuali",
+   "tipo": "stampa",
+   "modalita": [
+    "individuale",
+    "coppia",
+    "classe"
+   ],
+   "durata_minuti": 30,
+   "dispositivi": [
+    "stampa",
+    "computer",
+    "tablet",
+    "LIM o monitor"
+   ],
+   "facilitazioni": [
+    "livello semplificato",
+    "sintesi vocale",
+    "nessun limite di tempo",
+    "stampabile"
+   ],
+   "parole_chiave": [
+    "percentuale",
+    "sconto",
+    "aumento",
+    "proporzioni",
+    "per cento"
+   ],
+   "stato": "bozza",
+   "modello": "scheda",
+   "data": "2026-12-10",
+   "uso": [
+    "A",
+    "B",
+    "C"
+   ],
+   "stampabile": true,
+   "percorso": "contenuti/secondaria/classe-2/matematica/percentuali.json"
+  },
+  {
+   "id": "equazioni-a-turni",
+   "titolo": "Equazioni di primo grado a turni",
+   "descrizione": "Allenamento di classe sulle equazioni di primo grado: un gruppo alla volta risolve alla LIM, gli altri sulla scheda al posto; si chiude con due problemi.",
+   "ordine": "secondaria",
+   "classi": [
+    "3ª"
+   ],
+   "disciplina": "Matematica",
+   "argomento": "Equazioni di primo grado",
+   "tipo": "classe",
+   "modalita": [
+    "classe",
+    "gruppo",
+    "coppia"
+   ],
+   "durata_minuti": 30,
+   "dispositivi": [
+    "LIM o monitor",
+    "computer",
+    "stampa"
+   ],
+   "facilitazioni": [
+    "sintesi vocale",
+    "scrittura a schermo facoltativa",
+    "nessun limite di tempo",
+    "stampabile"
+   ],
+   "parole_chiave": [
+    "equazioni",
+    "algebra",
+    "incognita",
+    "problemi",
+    "primo grado"
+   ],
+   "stato": "bozza",
+   "modello": "classe-turni",
+   "data": "2026-12-10",
+   "uso": [
+    "A",
+    "B",
+    "C"
+   ],
+   "stampabile": true,
+   "percorso": "contenuti/secondaria/classe-3/matematica/equazioni-a-turni.json"
+  }
+ ]
+}

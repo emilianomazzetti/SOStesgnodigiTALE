@@ -1,0 +1,238 @@
+{
+  "id": "parti-del-discorso",
+  "titolo": "Che parola è? Le parti del discorso",
+  "descrizione": "Alla LIM compare una frase con una parola nel riquadro: la classe riconosce se è nome, articolo, aggettivo, verbo o congiunzione, alzando le carte-risposta o scrivendo sulla scheda.",
+  "ordine": "primaria",
+  "classi": [
+    "5ª"
+  ],
+  "disciplina": "Italiano",
+  "argomento": "Parti del discorso",
+  "tipo": "classe",
+  "modello": "classe-turni",
+  "modalita": [
+    "classe",
+    "gruppo",
+    "individuale"
+  ],
+  "durata_minuti": 25,
+  "dispositivi": [
+    "LIM o monitor",
+    "tablet",
+    "stampa"
+  ],
+  "obiettivo": "Riconoscere in una frase o in un testo le parti del discorso, o categorie lessicali, riconoscerne i principali tratti grammaticali; riconoscere le congiunzioni di uso più frequente (come e, ma, infatti, perché, quando).",
+  "indicazioni_ref": {
+    "documento": "2012",
+    "file": "indicazioni/md/2012/primo-ciclo/italiano.md",
+    "pagina": 43,
+    "campo_o_disciplina": "Italiano",
+    "sezione": "Obiettivi di apprendimento al termine della classe quinta della scuola primaria – Elementi di grammatica esplicita e riflessione sugli usi della lingua"
+  },
+  "facilitazioni": [
+    "sintesi vocale",
+    "parola nel riquadro",
+    "carte da alzare",
+    "nessun limite di tempo",
+    "stampabile"
+  ],
+  "parole_chiave": [
+    "grammatica",
+    "nome",
+    "articolo",
+    "aggettivo",
+    "verbo",
+    "congiunzione",
+    "analisi grammaticale"
+  ],
+  "data": "2026-12-10",
+  "stato": "bozza",
+  "fonte_idea": "Idea originale del progetto (nessun materiale esterno copiato).",
+  "scenari": [
+    {
+      "uso": "B",
+      "dispositivi": "LIM + carte-risposta stampate",
+      "svolgimento": "Ogni alunno ha le 5 carte. Si legge la frase, tutti alzano insieme la carta, poi un alunno del gruppo di turno spiega alla LIM perché."
+    },
+    {
+      "uso": "C",
+      "dispositivi": "monitor o tablet + scheda",
+      "svolgimento": "Il piccolo gruppo compila la scheda al posto; a ogni frase uno del gruppo scrive la risposta a schermo e usa «Controlla»."
+    },
+    {
+      "uso": "A",
+      "dispositivi": "tablet",
+      "svolgimento": "Con il docente: si parte da nomi e verbi, si usano le domande guida «chi?» e «che cosa fa?»."
+    }
+  ],
+  "contenuto": {
+    "consegna": "Leggi la frase. Che parola è quella nel riquadro? Alza la carta o scrivi la risposta.",
+    "consegna_posto": "Per ogni frase scrivi che parola è quella nel riquadro: nome, articolo, aggettivo, verbo o congiunzione.",
+    "pittogramma": "🔤",
+    "gruppi_predefiniti": 4,
+    "risposta_scritta": true,
+    "carte": [
+      {
+        "domanda": {
+          "testo": "Il [[gatto]] dorme sul divano."
+        },
+        "voce": "Il gatto dorme sul divano. Che cos'è la parola nel riquadro: gatto?",
+        "risposta": {
+          "testo": "NOME"
+        },
+        "accetta": [
+          "nome"
+        ]
+      },
+      {
+        "domanda": {
+          "testo": "Il gatto [[nero]] dorme sul divano."
+        },
+        "voce": "Il gatto nero dorme sul divano. Che cos'è la parola nel riquadro: nero?",
+        "risposta": {
+          "testo": "AGGETTIVO"
+        },
+        "accetta": [
+          "aggettivo"
+        ]
+      },
+      {
+        "domanda": {
+          "testo": "Il gatto nero [[dorme]] sul divano."
+        },
+        "voce": "Il gatto nero dorme sul divano. Che cos'è la parola nel riquadro: dorme?",
+        "risposta": {
+          "testo": "VERBO"
+        },
+        "accetta": [
+          "verbo"
+        ]
+      },
+      {
+        "domanda": {
+          "testo": "[[La]] maestra legge una storia."
+        },
+        "voce": "La maestra legge una storia. Che cos'è la parola nel riquadro: La?",
+        "risposta": {
+          "testo": "ARTICOLO"
+        },
+        "accetta": [
+          "articolo"
+        ]
+      },
+      {
+        "domanda": {
+          "testo": "I bambini [[corrono]] nel prato."
+        },
+        "voce": "I bambini corrono nel prato. Che cos'è la parola nel riquadro: corrono?",
+        "risposta": {
+          "testo": "VERBO"
+        },
+        "accetta": [
+          "verbo"
+        ]
+      },
+      {
+        "domanda": {
+          "testo": "Ho comprato un [[quaderno]] nuovo."
+        },
+        "voce": "Ho comprato un quaderno nuovo. Che cos'è la parola nel riquadro: quaderno?",
+        "risposta": {
+          "testo": "NOME"
+        },
+        "accetta": [
+          "nome"
+        ]
+      },
+      {
+        "domanda": {
+          "testo": "Ho comprato un quaderno [[nuovo]]."
+        },
+        "voce": "Ho comprato un quaderno nuovo. Che cos'è la parola nel riquadro: nuovo?",
+        "risposta": {
+          "testo": "AGGETTIVO"
+        },
+        "accetta": [
+          "aggettivo"
+        ]
+      },
+      {
+        "domanda": {
+          "testo": "[[Gli]] uccellini cantano sull'albero."
+        },
+        "voce": "Gli uccellini cantano sull'albero. Che cos'è la parola nel riquadro: Gli?",
+        "risposta": {
+          "testo": "ARTICOLO"
+        },
+        "accetta": [
+          "articolo"
+        ]
+      },
+      {
+        "domanda": {
+          "testo": "Voglio uscire [[ma]] piove."
+        },
+        "voce": "Voglio uscire ma piove. Che cos'è la parola nel riquadro: ma?",
+        "risposta": {
+          "testo": "CONGIUNZIONE"
+        },
+        "accetta": [
+          "congiunzione"
+        ]
+      },
+      {
+        "domanda": {
+          "testo": "La [[pioggia]] bagna le strade."
+        },
+        "voce": "La pioggia bagna le strade. Che cos'è la parola nel riquadro: pioggia?",
+        "risposta": {
+          "testo": "NOME"
+        },
+        "accetta": [
+          "nome"
+        ]
+      },
+      {
+        "domanda": {
+          "testo": "Resto a casa [[perché]] sono stanco."
+        },
+        "voce": "Resto a casa perché sono stanco. Che cos'è la parola nel riquadro: perché?",
+        "risposta": {
+          "testo": "CONGIUNZIONE"
+        },
+        "accetta": [
+          "congiunzione"
+        ]
+      },
+      {
+        "domanda": {
+          "testo": "Domani [[andremo]] al museo."
+        },
+        "voce": "Domani andremo al museo. Che cos'è la parola nel riquadro: andremo?",
+        "risposta": {
+          "testo": "VERBO"
+        },
+        "accetta": [
+          "verbo"
+        ]
+      }
+    ],
+    "carte_risposta": [
+      {
+        "testo": "NOME"
+      },
+      {
+        "testo": "ARTICOLO"
+      },
+      {
+        "testo": "AGGETTIVO"
+      },
+      {
+        "testo": "VERBO"
+      },
+      {
+        "testo": "CONGIUNZIONE"
+      }
+    ]
+  }
+}

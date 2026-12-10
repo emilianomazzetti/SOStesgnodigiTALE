@@ -1,0 +1,204 @@
+{
+  "id": "frazioni-figure",
+  "titolo": "Le frazioni: figura e numero",
+  "descrizione": "L'alunno osserva figure divise in parti uguali e le abbina alla frazione che indica la parte colorata.",
+  "ordine": "primaria",
+  "classi": [
+    "4ª"
+  ],
+  "disciplina": "Matematica",
+  "argomento": "Frazioni: rappresentazione",
+  "tipo": "interattivo",
+  "modello": "abbinamento",
+  "modalita": [
+    "individuale",
+    "coppia",
+    "classe"
+  ],
+  "durata_minuti": 15,
+  "dispositivi": [
+    "tablet",
+    "computer",
+    "LIM o monitor",
+    "stampa"
+  ],
+  "obiettivo": "Operare con le frazioni e riconoscere frazioni equivalenti.",
+  "indicazioni_ref": {
+    "documento": "2012",
+    "file": "indicazioni/md/2012/primo-ciclo/matematica.md",
+    "pagina": 62,
+    "campo_o_disciplina": "Matematica",
+    "sezione": "Obiettivi di apprendimento al termine della classe quinta della scuola primaria – Numeri"
+  },
+  "facilitazioni": [
+    "sintesi vocale",
+    "immagini",
+    "tocca e tocca",
+    "nessun limite di tempo",
+    "stampabile"
+  ],
+  "parole_chiave": [
+    "frazioni",
+    "parti uguali",
+    "numeratore",
+    "denominatore",
+    "mezzo",
+    "quarto"
+  ],
+  "data": "2026-12-10",
+  "stato": "bozza",
+  "fonte_idea": "Idea originale del progetto (nessun materiale esterno copiato).",
+  "scenari": [
+    {
+      "uso": "B",
+      "dispositivi": "LIM + quaderno",
+      "svolgimento": "Un alunno alla LIM abbina una frazione; gli altri al posto disegnano sul quaderno la stessa frazione con un rettangolo diviso in parti uguali."
+    },
+    {
+      "uso": "C",
+      "dispositivi": "tablet + fogli di carta",
+      "svolgimento": "In coppia o piccolo gruppo: prima piegano un foglio in parti uguali e colorano, poi verificano sul tablet."
+    },
+    {
+      "uso": "D",
+      "dispositivi": "tablet o computer",
+      "svolgimento": "Attività autonoma; toccando una carta si ascolta come si legge la frazione."
+    }
+  ],
+  "contenuto": {
+    "consegna": "Guarda la parte colorata. Porta ogni frazione vicino alla figura giusta.",
+    "consegna_stampa": "Collega ogni figura alla frazione della parte colorata.",
+    "pittogramma": "🍕",
+    "leggi_al_tocco": true,
+    "schermate": [
+      {
+        "coppie": [
+          {
+            "a": {
+              "frazione": [
+                1,
+                2
+              ],
+              "forma": "cerchio",
+              "alt": "cerchio diviso in 2 parti uguali, 1 colorata"
+            },
+            "b": {
+              "testo": "1/2",
+              "alt": "un mezzo"
+            },
+            "voce": "un mezzo"
+          },
+          {
+            "a": {
+              "frazione": [
+                1,
+                4
+              ],
+              "forma": "cerchio",
+              "alt": "cerchio diviso in 4 parti uguali, 1 colorata"
+            },
+            "b": {
+              "testo": "1/4",
+              "alt": "un quarto"
+            },
+            "voce": "un quarto"
+          },
+          {
+            "a": {
+              "frazione": [
+                3,
+                4
+              ],
+              "forma": "cerchio",
+              "alt": "cerchio diviso in 4 parti uguali, 3 colorate"
+            },
+            "b": {
+              "testo": "3/4",
+              "alt": "tre quarti"
+            },
+            "voce": "tre quarti"
+          },
+          {
+            "a": {
+              "frazione": [
+                1,
+                3
+              ],
+              "forma": "barra",
+              "alt": "rettangolo diviso in 3 parti uguali, 1 colorata"
+            },
+            "b": {
+              "testo": "1/3",
+              "alt": "un terzo"
+            },
+            "voce": "un terzo"
+          }
+        ]
+      },
+      {
+        "coppie": [
+          {
+            "a": {
+              "frazione": [
+                2,
+                3
+              ],
+              "forma": "cerchio",
+              "alt": "cerchio diviso in 3 parti uguali, 2 colorate"
+            },
+            "b": {
+              "testo": "2/3",
+              "alt": "due terzi"
+            },
+            "voce": "due terzi"
+          },
+          {
+            "a": {
+              "frazione": [
+                2,
+                5
+              ],
+              "forma": "barra",
+              "alt": "rettangolo diviso in 5 parti uguali, 2 colorate"
+            },
+            "b": {
+              "testo": "2/5",
+              "alt": "due quinti"
+            },
+            "voce": "due quinti"
+          },
+          {
+            "a": {
+              "frazione": [
+                5,
+                6
+              ],
+              "forma": "cerchio",
+              "alt": "cerchio diviso in 6 parti uguali, 5 colorate"
+            },
+            "b": {
+              "testo": "5/6",
+              "alt": "cinque sesti"
+            },
+            "voce": "cinque sesti"
+          },
+          {
+            "a": {
+              "frazione": [
+                3,
+                8
+              ],
+              "forma": "barra",
+              "alt": "rettangolo diviso in 8 parti uguali, 3 colorate"
+            },
+            "b": {
+              "testo": "3/8",
+              "alt": "tre ottavi"
+            },
+            "voce": "tre ottavi"
+          }
+        ]
+      }
+    ]
+  }
+}
