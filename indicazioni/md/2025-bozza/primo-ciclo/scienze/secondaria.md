@@ -1,15 +1,12 @@
-# Scienze – SCUOLA SECONDARIA DI PRIMO GRADO
+# Scienze – Scuola secondaria di primo grado
 
-> **BOZZA – non è il testo ufficiale.** Fonte: `indicazioni/originali/Nuove indicazioni 2025 - bozza marzo 2025.pdf`, “Nuove Indicazioni 2025 – Materiali per il dibattito pubblico” (marzo 2025), pagine 108–115. Conversione automatica: prima di citare un obiettivo, confrontalo con il PDF e con il testo del D.M. 221/2025.
+> Fonte: `indicazioni/originali/Nuove indicazioni 2025 - bozza marzo 2025.pdf`, Nuove Indicazioni 2025 – Materiali per il dibattito pubblico (marzo 2025), pagine 111–115. **BOZZA superata dal testo definitivo 2025: non citare.** Conservata solo come confronto. Conversione automatica: per citare un obiettivo copia il testo da qui e controllalo sul PDF.
 
-<!-- pagina 111 del documento (pdf 112) -->
+<!-- pagina 111 (pdf 112) -->
 
 ## SCUOLA SECONDARIA DI PRIMO GRADO
 
-
-
 ## COMPETENZE ATTESE AL TERMINE DELLA CLASSE TERZA
-
 
 Competenze scientifiche e metodologiche
 
@@ -23,15 +20,13 @@ Competenze scientifiche e metodologiche
 
 - Saper argomentare, spiegare e motivare le proprie affermazioni con ragionamenti, prove, esempi che ne possano dimostrare la fondatezza.
 
-
 ## OBIETTIVI SPECIFICI DI APPRENDIMENTO AL TERMINE DELLA CLASSE TERZA
-
 
 Osservare e analizzare i fenomeni naturali e geologici
 
 - Osservare fenomeni naturali e antropici e individuare relazioni tra grandezze, ad esempio misurando la velocità di caduta di oggetti di peso diverso per comprendere l’azione della gravità o confrontando il consumo d’acqua in diverse attività quotidiane per comprenderne l’impatto ambientale.
 
-<!-- pagina 112 del documento (pdf 113) -->
+<!-- pagina 112 (pdf 113) -->
 
 •
 
@@ -93,11 +88,9 @@ Fonti energetiche e trasformazioni
 
 - Osservare e descrivere la struttura e il funzionamento della cellula, distinguendo cellule animali e vegetali.
 
-- Comprendere il processo della fotosintesi e la sua importanza per il ciclo della vita.
+- Comprendere il processo della fotosintesi e la sua importanza per il ciclo della vita. Scienze della Terra e dell’ambiente
 
-Scienze della Terra e dell’ambiente
-
-<!-- pagina 113 del documento (pdf 114) -->
+<!-- pagina 113 (pdf 114) -->
 
 •
 
@@ -125,10 +118,8 @@ Scienza, tecnologia e innovazione
 
 - Esplorare il contributo della scienza e della tecnologia alla società, analizzando alcune scoperte fondamentali e il loro impatto sulla vita quotidiana.
 
-
 ## CONOSCENZE
 
-
 •
 
 •
@@ -139,9 +130,7 @@ Scienza, tecnologia e innovazione
 
 •
 
-Chimica. Materia e trasformazioni, stati di aggregazione, passaggi di stato, reazioni chimiche
-
-(combustione, acidi-basi).
+Chimica. Materia e trasformazioni, stati di aggregazione, passaggi di stato, reazioni chimiche (combustione, acidi-basi).
 
 Biologia. La cellula, riproduzione e cenni sullo sviluppo degli organismi pluricellulari, principi di genetica; differenze morfologiche e funzionali tra piante e animali; fotosintesi; anatomia e fisiologia dell'uomo; ecologia ed ecosistemi; ciclo del carbonio; principi di biologia evolutiva.
 
@@ -151,9 +140,7 @@ Fonti di energia e applicazioni tecnologiche. Energie fossili, energie rinnovabi
 
 Box 1
 
-
 ## ESEMPIO DI MODULO INTERDISCIPLINARE DI APPRENDIMENTO
-
 
 Titolo: La musica, i suoni, e la fisiologia dell'orecchio
 
@@ -167,7 +154,7 @@ Domande guida
 
 - Qual è la relazione tra vibrazione e suono?
 
-<!-- pagina 114 del documento (pdf 115) -->
+<!-- pagina 114 (pdf 115) -->
 
 - Da cosa dipendono le caratteristiche di un suono?
 
@@ -175,11 +162,7 @@ Domande guida
 
 - Come funziona il nostro orecchio nella percezione dei suoni?
 
-- Quale ruolo degli ultrasuoni possiamo riconoscere nella tecnologia e nel mondo animale?
-
-Fasi operative
-
-1. Introduzione al suono e alla sua origine
+- Quale ruolo degli ultrasuoni possiamo riconoscere nella tecnologia e nel mondo animale? Fasi operative 1. Introduzione al suono e alla sua origine
 
 - Classificazione degli strumenti musicali secondo il sistema Hornbostel-Sachs (cordofoni, aerofoni, membranofoni, idiofoni).
 
@@ -201,9 +184,7 @@ Fasi operative
 
 - Introduzione ai sonar e utilizzo di sensori per tracciare il movimento di oggetti.
 
-- Studio del comportamento degli animali che utilizzano gli ultrasuoni, come i pipistrelli.
-
-Risultati attesi
+- Studio del comportamento degli animali che utilizzano gli ultrasuoni, come i pipistrelli. Risultati attesi
 
 - Comprensione del legame tra vibrazione e percezione dei suoni.
 
@@ -213,9 +194,7 @@ Risultati attesi
 
 - Capacità di identificare il ruolo dei suoni e degli ultrasuoni in biologia e nella tecnologia.
 
-- Capacità di applicare concetti fisici allo studio della musica e della percezione uditiva.
-
-Raccordi interdisciplinari
+- Capacità di applicare concetti fisici allo studio della musica e della percezione uditiva. Raccordi interdisciplinari
 
 - Fisica: vibrazioni, onde acustiche, onde sonore
 
@@ -233,15 +212,13 @@ Prerequisiti
 
 - Gli alunni hanno già avuto modo di osservare l'oscillazione armonica di una massa appesa a una molla, di visualizzarne, per esempio attraverso l'uso software di video analisi, l'andamento nel tempo della posizione, e hanno acquisito il concetto di periodo e di frequenza di una oscillazione armonica. Box 2
 
-
 ## SUGGERIMENTI METODOLOGICO-DIDATTICI PER I DOCENTI
-
 
 L’insegnamento delle scienze nel primo ciclo deve basarsi su un approccio esperienziale, laboratoriale e interdisciplinare, che favorisca la costruzione attiva della conoscenza e lo sviluppo del pensiero critico. L’obiettivo è superare un’impostazione puramente nozionistica, promuovendo invece la capacità di esplorare, interpretare e applicare i concetti scientifici in contesti reali.
 
 Strutturazione del Percorso Didattico.
 
-<!-- pagina 115 del documento (pdf 116) -->
+<!-- pagina 115 (pdf 116) -->
 
 È utile organizzare le attività di apprendimento seguendo una sequenza strutturata che favorisca la costruzione progressiva delle conoscenze:
 
@@ -267,9 +244,7 @@ Approcci educativi consigliati:
 
 Box 3
 
-
 ## SUGGERIMENTI DI POSSIBILI IBRIDAZIONI TECNOLOGICHE
-
 
 Le tecnologie digitali supportano l’apprendimento scientifico attraverso simulazioni, animazioni e software di video analisi, che permettono di visualizzare fenomeni non direttamente osservabili, come interazioni microscopiche (elettrizzazione, circuiti elettrici), propagazione ondosa (onde sonore) o interazioni gravitazionali tra corpi celesti.
 

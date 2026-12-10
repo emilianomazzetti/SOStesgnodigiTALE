@@ -1,15 +1,12 @@
-# Lingua inglese – SCUOLA PRIMARIA
+# Lingua inglese – Scuola primaria
 
-> **BOZZA – non è il testo ufficiale.** Fonte: `indicazioni/originali/Nuove indicazioni 2025 - bozza marzo 2025.pdf`, “Nuove Indicazioni 2025 – Materiali per il dibattito pubblico” (marzo 2025), pagine 52–59. Conversione automatica: prima di citare un obiettivo, confrontalo con il PDF e con il testo del D.M. 221/2025.
+> Fonte: `indicazioni/originali/Nuove indicazioni 2025 - bozza marzo 2025.pdf`, Nuove Indicazioni 2025 – Materiali per il dibattito pubblico (marzo 2025), pagine 53–55. **BOZZA superata dal testo definitivo 2025: non citare.** Conservata solo come confronto. Conversione automatica: per citare un obiettivo copia il testo da qui e controllalo sul PDF.
 
-<!-- pagina 53 del documento (pdf 54) -->
+<!-- pagina 53 (pdf 54) -->
 
 ## SCUOLA PRIMARIA
 
-
-
 ## COMPETENZE ATTESE AL TERMINE DELLA CLASSE QUINTA
-
 
 •
 
@@ -35,13 +32,11 @@ Riconoscere e comprendere elementi culturali. Identificare e confrontare aspetti
 
 Utilizzare una corretta pronuncia e intonazione. Sviluppare un adeguato sistema fonologico e l’uso di elementi prosodici dell’inglese, tali da consentire di esprimersi in modo chiaro e comprensibile.
 
-
 ## OBIETTIVI SPECIFICI DI APPRENDIMENTO AL TERMINE DELLA CLASSE TERZA
-
 
 Ascolto (comprensione orale)
 
-<!-- pagina 54 del documento (pdf 55) -->
+<!-- pagina 54 (pdf 55) -->
 
 •
 
@@ -75,17 +70,13 @@ Scrittura (produzione scritta)
 
 - Produrre, numerare e classificare gli oggetti.
 
-
 ## OBIETTIVI SPECIFICI DI APPRENDIMENTO AL TERMINE DELLA CLASSE QUINTA
-
 
 Ascolto (comprensione orale)
 
 - Comprendere brevi dialoghi, istruzioni, espressioni e frasi di uso quotidiano se pronunciate chiaramente e identificare il tema generale di un discorso in cui si parla di argomenti conosciuti.
 
-- Comprendere brevi testi multimediali identificandone parole chiave e il senso generale.
-
-Parlato (produzione e interazione orale)
+- Comprendere brevi testi multimediali identificandone parole chiave e il senso generale. Parlato (produzione e interazione orale)
 
 - Descrivere persone, luoghi e oggetti familiari utilizzando parole e frasi già incontrate ascoltando e/o leggendo.
 
@@ -113,18 +104,14 @@ Riflessione-metacognizione sulla lingua e sull’apprendimento
 
 - Acquisire consapevolezza che esistono lingue e culture diverse.
 
-
 ## CONOSCENZE
-
 
 La conoscenza della fonologia e della scrittura prevede l’apprendimento dell’alfabeto, dei principali fonemi della lingua inglese e dell’associazione tra fonemi e grafemi. Gli studenti imparano a riconoscere e riprodurre suoni, parole e semplici strutture linguistiche, sviluppando gradualmente la capacità di leggere e scrivere testi brevi e di uso quotidiano.
 
 L’area delle funzioni comunicative e interazioni di base comprende espressioni e formule di saluto, presentazione e scambio di informazioni personali, richieste e risposte in contesti quotidiani. Gli studenti acquisiscono la capacità di comprendere e seguire istruzioni semplici, partecipare a conversazioni di base, chiedere e dare permessi, esprimere gusti e preferenze, e descrivere persone, luoghi e oggetti.
 
-<!-- pagina 55 del documento (pdf 56) -->
+<!-- pagina 55 (pdf 56) -->
 
 Il lessico si sviluppa gradualmente, includendo inizialmente parole legate ai colori, ai numeri, agli oggetti di uso comune e agli ambienti familiari e scolastici. Successivamente, si amplia per comprendere termini relativi al tempo atmosferico, agli orari, ai giorni, ai mesi, alle stagioni, alla descrizione di persone e luoghi, fino ad arrivare a concetti più articolati come il sistema monetario inglese e americano e il vocabolario legato all’alimentazione e alla vita quotidiana.
 
-L’apprendimento delle strutture grammaticali si concentra sulle basi della lingua, includendo l’uso del Present Simple dei verbi principali (to be, to have, can), i verbi di uso comune al Present Simple e Present Continuous, i pronomi personali soggetto e gli aggettivi possessivi, dimostrativi e interrogativi. Questi elementi permettono agli studenti di formulare frasi semplici e comunicare in modo efficace.
-
-L’area della cultura, civiltà e lifestyle introduce gli studenti alle principali festività, tradizioni e caratteristiche culturali dei Paesi anglofoni. Attraverso l’uso di materiali autentici, racconti, giochi e attività interattive, gli studenti acquisiscono una maggiore consapevolezza delle diversità linguistiche e culturali, sviluppando un atteggiamento di apertura e curiosità verso il mondo anglofono.
+L’apprendimento delle strutture grammaticali si concentra sulle basi della lingua, includendo l’uso del Present Simple dei verbi principali (to be, to have, can), i verbi di uso comune al Present Simple e Present Continuous, i pronomi personali soggetto e gli aggettivi possessivi, dimostrativi e interrogativi. Questi elementi permettono agli studenti di formulare frasi semplici e comunicare in modo efficace. L’area della cultura, civiltà e lifestyle introduce gli studenti alle principali festività, tradizioni e caratteristiche culturali dei Paesi anglofoni. Attraverso l’uso di materiali autentici, racconti, giochi e attività interattive, gli studenti acquisiscono una maggiore consapevolezza delle diversità linguistiche e culturali, sviluppando un atteggiamento di apertura e curiosità verso il mondo anglofono.

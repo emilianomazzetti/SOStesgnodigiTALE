@@ -1,17 +1,14 @@
-# Geografia – SCUOLA SECONDARIA DI PRIMO GRADO
+# Geografia – Scuola secondaria di primo grado
 
-> **BOZZA – non è il testo ufficiale.** Fonte: `indicazioni/originali/Nuove indicazioni 2025 - bozza marzo 2025.pdf`, “Nuove Indicazioni 2025 – Materiali per il dibattito pubblico” (marzo 2025), pagine 78–86. Conversione automatica: prima di citare un obiettivo, confrontalo con il PDF e con il testo del D.M. 221/2025.
+> Fonte: `indicazioni/originali/Nuove indicazioni 2025 - bozza marzo 2025.pdf`, Nuove Indicazioni 2025 – Materiali per il dibattito pubblico (marzo 2025), pagine 82–86. **BOZZA superata dal testo definitivo 2025: non citare.** Conservata solo come confronto. Conversione automatica: per citare un obiettivo copia il testo da qui e controllalo sul PDF.
 
-<!-- pagina 82 del documento (pdf 83) -->
+<!-- pagina 82 (pdf 83) -->
 
 ## SCUOLA SECONDARIA DI PRIMO GRADO
 
-
-
 ## COMPETENZE ATTESE AL TERMINE DELLA CLASSE TERZA
 
-
-<!-- pagina 83 del documento (pdf 84) -->
+<!-- pagina 83 (pdf 84) -->
 
 •
 
@@ -29,13 +26,9 @@ Orientamento. Saper utilizzare mappe, piante, carte e strumenti digitali per ori
 
 Paesaggio e territorio. Individuare e interpretare gli esiti delle interazioni tra le attività umane e il sistemaTerra attraverso differenti paesaggi e territori. Relazioni e dinamiche. Riconoscere e analizzare le interazioni tra le attività umane e il sistema-Terra. Partecipare attivamente alla comunità. Sviluppare consapevolezza e senso di appartenenza al territorio, per promuovere un approccio responsabile nella gestione dei beni comuni e nella salvaguardia dell’ambiente. Comprendere e apprezzare prospettive e visioni del mondo diverse. Interagire costruttivamente con persone e culture di diversa nazionalità, etnia, religione, genere, origine sociale o culturale. Organizzazione regionale. Comprendere il ruolo delle strutture e delle diversità politiche, economiche, sociali, culturali e ambientali nelle condizioni dei territori e nelle loro relazioni a scala locale, nazionale e mondiale.
 
-Saper leggere e interpretare le dinamiche sociali, economiche e ambientali che trasformano i territori. Applicare questa conoscenza per comprendere fenomeni complessi a livello locale e globale, con
-
-particolare attenzione alla sostenibilità.
-
+Saper leggere e interpretare le dinamiche sociali, economiche e ambientali che trasformano i territori. Applicare questa conoscenza per comprendere fenomeni complessi a livello locale e globale, con particolare attenzione alla sostenibilità.
 
 ## OBIETTIVI SPECIFICI DI APPRENDIMENTO AL TERMINE DELLA CLASSE TERZA
-
 
 Orientamento
 
@@ -49,9 +42,7 @@ Orientamento
 
 - Analizzare rappresentazioni spaziali su diverse scale e epoche, comprendendo le relazioni tra locale e globale nel loro divenire.
 
-- Comprendere e applicare il concetto di transcalarità nella lettura dello spazio geografico.
-
-Linguaggio
+- Comprendere e applicare il concetto di transcalarità nella lettura dello spazio geografico. Linguaggio
 
 - Utilizzare il lessico geografico di base relativo ai sistemi naturali e all’interazione umana con l’ambiente.
 
@@ -85,7 +76,7 @@ Relazioni e dinamiche
 
 - Sviluppare consapevolezza della relazione tra cittadinanza e territorio, tra spazio vissuto e sua cura.
 
-<!-- pagina 84 del documento (pdf 85) -->
+<!-- pagina 84 (pdf 85) -->
 
 •
 
@@ -113,9 +104,7 @@ Organizzazione regionale
 
 - Conoscere le caratteristiche fisiche e culturali dei diversi continenti e approfondire alcuni stati particolarmente rilevanti per il ruolo a scala globale e per specifici aspetti culturali o relazioni con l’Italia (es. Stati Uniti, Cina, India, Russia, Brasile, Argentina).
 
-
 ## CONOSCENZE
-
 
 •
 
@@ -143,13 +132,11 @@ Ambiente naturale e territorio; sfruttamento e gestione sostenibile del territor
 
 Organizzazione dei territori, a scale diverse, dall’Italia al Mondo: esempi di analisi di stati, regioni fisiche, storiche e culturali (es. l’area mediterranea), organizzazioni sovranazionali come l’Unione europea. Box 1
 
-
 ## ESEMPIO DI MODULO INTERDISCIPLINARE DI APPRENDIMENTO
-
 
 Titolo: La mobilità sostenibile
 
-<!-- pagina 85 del documento (pdf 86) -->
+<!-- pagina 85 (pdf 86) -->
 
 Classe: seconda scuola secondaria di primo grado
 
@@ -167,9 +154,7 @@ Fasi operative
 
 1. Esplorazione e osservazione: Divisi in piccoli gruppi di lavoro, osservare le infrastrutture di trasporto urbane o del proprio quartiere: strade, mezzi pubblici, piste ciclabili, stazioni ferroviarie, fermate degli autobus. Analizzare la distribuzione e l'accessibilità dei trasporti pubblici nelle diverse zone del territorio studiato. Raccogliere informazioni sulle principali modalità di trasporto utilizzate, esplorando il loro impatto sui tempi di spostamento, sulla qualità della vita e sull’ambiente.
 
-2. Aspetto emozionale: Riflettere sull’esperienza personale riguardo alla mobilità: come percepiscono gli spostamenti quotidiani? Quali emozioni suscitano gli ambienti urbani (es. traffico congestionato, aree pedonali, parchi, ecc.)? Esprimere la percezione dei diversi spazi in relazione al benessere individuale e collettivo, considerando anche la fruibilità e la sicurezza degli spazi pubblici. Condividere esperienze di mobilità collettiva e individuale, sviluppando empatia per le diverse esigenze di spostamento.
-
-3. Concettualizzazione e interpretazione: Comprendere la mobilità urbana e le infrastrutture di trasporto come sistemi integrati che rispondono a necessità economiche, sociali e ambientali. Interpretare i dati su sistema dei trasporti e mobilità e le problematiche relative al traffico, al consumo energetico e alle emissioni inquinanti. Riflettere su come rendere più efficienti e sostenibili gli spostamenti.
+2. Aspetto emozionale: Riflettere sull’esperienza personale riguardo alla mobilità: come percepiscono gli spostamenti quotidiani? Quali emozioni suscitano gli ambienti urbani (es. traffico congestionato, aree pedonali, parchi, ecc.)? Esprimere la percezione dei diversi spazi in relazione al benessere individuale e collettivo, considerando anche la fruibilità e la sicurezza degli spazi pubblici. Condividere esperienze di mobilità collettiva e individuale, sviluppando empatia per le diverse esigenze di spostamento. 3. Concettualizzazione e interpretazione: Comprendere la mobilità urbana e le infrastrutture di trasporto come sistemi integrati che rispondono a necessità economiche, sociali e ambientali. Interpretare i dati su sistema dei trasporti e mobilità e le problematiche relative al traffico, al consumo energetico e alle emissioni inquinanti. Riflettere su come rendere più efficienti e sostenibili gli spostamenti.
 
 4. Uso di strumenti GIS e cartografia digitale: Introdurre il GIS (Geographic Information System) come strumento per raccogliere e analizzare i dati geografici relativi alle infrastrutture di trasporto. Utilizzare la cartografia digitale per creare carte tematiche delle principali vie di comunicazione e dei mezzi di trasporto nel territorio. Utilizzare i dati GIS per analizzare la distribuzione delle fermate dei mezzi pubblici, delle piste ciclabili, delle stazioni ferroviarie e delle aree più congestionate.
 
@@ -181,13 +166,11 @@ Prerequisiti: conoscere il codice della strada, saper leggere una carta digitale
 
 Box 2
 
-
 ## SUGGERIMENTI METODOLOGICO-DIDATTICI PER I DOCENTI
-
 
 In generale per il primo ciclo si suggerisce di strutturare i percorsi didattici in quattro momenti: 1. meraviglia ed emozione: partire da esperienze e osservazioni personali per stimolare curiosità e empatia;
 
-<!-- pagina 86 del documento (pdf 87) -->
+<!-- pagina 86 (pdf 87) -->
 
 2. concettualizzazione: introdurre concetti, classificazioni o tipologie, per sviluppare il linguaggio disciplinare e l’approccio analitico.
 
@@ -205,8 +188,6 @@ Laboratori attivi e partecipativi - i laboratori stimolano una partecipazione at
 
 Box 3
 
-
 ## SUGGERIMENTI DI POSSIBILI IBRIDAZIONI TECNOLOGICHE
-
 
 L’uso delle tecnologie digitali arricchisce l’insegnamento della geografia, favorendo un’esplorazione più interattiva e immersiva dello spazio e promuovendo competenze digitali fondamentali per interpretare e interagire con il territorio in modo consapevole. Strumenti come realtà aumentata (RA), realtà virtuale (VR), simulatori geospaziali, Interactive Sandbox e GPS permettono di osservare fenomeni naturali, esplorare ambienti remoti e sviluppare competenze di orientamento. L’integrazione di portali cartografici online e WebGIS, come il Geoportale Nazionale (https://gn.mase.gov.it/), consente di accedere a cartografia digitale, storica e partecipativa, migliorando la comprensione dei processi territoriali. L’uso di archivi fotografici online (Istituto Luce, ENIT, Touring Club Italiano) favorisce l’analisi diacronica del paesaggio.

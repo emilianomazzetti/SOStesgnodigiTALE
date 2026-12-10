@@ -1,15 +1,12 @@
-# Lingua inglese – SCUOLA SECONDARIA DI PRIMO GRADO
+# Lingua inglese – Scuola secondaria di primo grado
 
-> **BOZZA – non è il testo ufficiale.** Fonte: `indicazioni/originali/Nuove indicazioni 2025 - bozza marzo 2025.pdf`, “Nuove Indicazioni 2025 – Materiali per il dibattito pubblico” (marzo 2025), pagine 52–59. Conversione automatica: prima di citare un obiettivo, confrontalo con il PDF e con il testo del D.M. 221/2025.
+> Fonte: `indicazioni/originali/Nuove indicazioni 2025 - bozza marzo 2025.pdf`, Nuove Indicazioni 2025 – Materiali per il dibattito pubblico (marzo 2025), pagine 55–59. **BOZZA superata dal testo definitivo 2025: non citare.** Conservata solo come confronto. Conversione automatica: per citare un obiettivo copia il testo da qui e controllalo sul PDF.
 
-<!-- pagina 55 del documento (pdf 56) -->
+<!-- pagina 55 (pdf 56) -->
 
 ## SCUOLA SECONDARIA DI PRIMO GRADO
 
-
-
 ## COMPETENZE ATTESE AL TERMINE DELLA CLASSE TERZA
-
 
 •
 
@@ -31,13 +28,9 @@ Consapevolezza culturale. Identificare e confrontare elementi culturali della pr
 
 Applicazione interdisciplinare. Utilizzare l'inglese in contesti interdisciplinari, partecipare a progetti scolastici collaborativi, accedere a informazioni e approfondire questioni legate alla cittadinanza globale e alla sostenibilità.
 
-Autonomia nell'apprendimento. Sviluppare autonomia nell'apprendimento linguistico attraverso l'uso di strumenti digitali e risorse interattive, in conformità con il quadro europeo Digicomp 2.2.
-
-Comprensione e analisi critica. Leggere e ascoltare testi di vario tipo, comprendendo le idee principali e affinando la capacità di analizzare criticamente contenuti informativi e narrativi.
-
+Autonomia nell'apprendimento. Sviluppare autonomia nell'apprendimento linguistico attraverso l'uso di strumenti digitali e risorse interattive, in conformità con il quadro europeo Digicomp 2.2. Comprensione e analisi critica. Leggere e ascoltare testi di vario tipo, comprendendo le idee principali e affinando la capacità di analizzare criticamente contenuti informativi e narrativi.
 
 ## OBIETTIVI SPECIFICI DI APPRENDIMENTO AL TERMINE DELLA CLASSE TERZA
-
 
 Ascolto (Comprensione Orale)
 
@@ -57,7 +50,7 @@ Parlato (Produzione e Interazione Orale)
 
 - Partecipare attivamente a dialoghi; comprendere e rispondere ai punti chiave della conversazione, esprimendo idee con chiarezza.
 
-<!-- pagina 56 del documento (pdf 57) -->
+<!-- pagina 56 (pdf 57) -->
 
 Lettura (Comprensione Scritta)
 
@@ -83,9 +76,7 @@ Riflessione sulla lingua e sull'apprendimento
 
 - Sviluppare strategie di apprendimento; riconoscere i propri metodi di studio e individuare strategie efficaci per migliorare l’apprendimento della lingua.
 
-
 ## CONOSCENZE
-
 
 •
 
@@ -107,17 +98,13 @@ Lessico e comprensione testuale. Ampliamento del vocabolario per comprendere e u
 
 Strutture grammaticali e morfosintattiche. Uso dei principali tempi verbali (presente, passato, futuro, condizionale, forma passiva); impiego corretto di verbi modali (can, may, must, shall, might, could, should); costruzione di frasi complesse con subordinate e connettori logici; utilizzo di pronomi personali, relativi e indefiniti, avverbi di quantità e modo, preposizioni di tempo e luogo; strutture sintattiche avanzate per l’organizzazione del discorso scritto e orale.
 
-Cultura e civiltà dei Paesi anglofoni e dei Paesi in cui sono in uso varietà dell’inglese globale. Conoscenza delle tradizioni, festività e aspetti della vita quotidiana nei tanti Paesi in cui si usa l’inglese come lingua di comunicazione; confronto tra elementi culturali italiani e quelli propri dei diversi Paesi stranieri, per sviluppare consapevolezza interculturale; esplorazione di testi autentici (documenti storici, articoli di attualità, estratti letterari, audiovisivi) per comprendere le differenze culturali; analisi di fenomeni sociali contemporanei, inclusi temi di cittadinanza globale, sostenibilità e comunicazione digitale.
+Cultura e civiltà dei Paesi anglofoni e dei Paesi in cui sono in uso varietà dell’inglese globale. Conoscenza delle tradizioni, festività e aspetti della vita quotidiana nei tanti Paesi in cui si usa l’inglese come lingua di comunicazione; confronto tra elementi culturali italiani e quelli propri dei diversi Paesi stranieri, per sviluppare consapevolezza interculturale; esplorazione di testi autentici (documenti storici, articoli di attualità, estratti letterari, audiovisivi) per comprendere le differenze culturali; analisi di fenomeni sociali contemporanei, inclusi temi di cittadinanza globale, sostenibilità e comunicazione digitale. Letteratura. Avvicinamento alle letterature anglofone attraverso letture graduate di testi classici e contemporanei, adattamenti cinematografici di opere letterarie e l'analisi di brani musicali significativi delle culture anglofone; introduzione a testi di rilevanza linguistico-culturale per sviluppare competenze di analisi e comprensione; connessioni interdisciplinari tra lingua inglese e altri ambiti di studio, con approfondimenti su argomenti scientifici, storici, artistici e sociali.
 
-Letteratura. Avvicinamento alle letterature anglofone attraverso letture graduate di testi classici e contemporanei, adattamenti cinematografici di opere letterarie e l'analisi di brani musicali significativi delle culture anglofone; introduzione a testi di rilevanza linguistico-culturale per sviluppare competenze di analisi e comprensione; connessioni interdisciplinari tra lingua inglese e altri ambiti di studio, con approfondimenti su argomenti scientifici, storici, artistici e sociali.
-
-<!-- pagina 57 del documento (pdf 58) -->
+<!-- pagina 57 (pdf 58) -->
 
 Box 1
 
-
 ## ESEMPIO DI MODULO INTERDISCIPLINARE DI APPRENDIMENTO
-
 
 Titolo: Sport, benessere e cittadinanza globale
 
@@ -173,11 +160,9 @@ Prerequisiti: Conoscenza delle regole di base degli sport principali; consapevol
 
 Box 2
 
-<!-- pagina 58 del documento (pdf 59) -->
-
+<!-- pagina 58 (pdf 59) -->
 
 ## SUGGERIMENTI METODOLOGICO-DIDATTICI PER I DOCENTI
-
 
 L’insegnamento della lingua inglese per il primo ciclo si avvale di metodologie che favoriscono un apprendimento attivo, interdisciplinare e inclusivo. Le principali strategie didattiche includono:
 
@@ -199,14 +184,12 @@ L’insegnamento della lingua inglese per il primo ciclo si avvale di metodologi
 
 Box 3
 
-
 ## SUGGERIMENTI DI POSSIBILI IBRIDAZIONI TECNOLOGICHE
-
 
 L’uso delle tecnologie digitali arricchisce l’insegnamento e l’apprendimento della lingua straniera, rendendo l’acquisizione linguistica più interattiva, coinvolgente e personalizzata. Attraverso piattaforme e applicazioni dedicate, gli studenti possono sviluppare competenze linguistiche in modo dinamico, migliorando la pronuncia, l’ampliamento del vocabolario e la capacità comunicativa.
 
 Strumenti come dizionari illustrati online, giochi interattivi e quiz promuovono l’acquisizione lessicale e la comprensione della lingua in modo ludico e motivante. L’uso di applicazioni per la creazione di fumetti, storyboard e videoclip consente di esercitare le abilità di scrittura e produzione orale, favorendo un approccio creativo e collaborativo.
 
-<!-- pagina 59 del documento (pdf 60) -->
+<!-- pagina 59 (pdf 60) -->
 
 L’integrazione di risorse digitali basate sui phonics aiuta a perfezionare la pronuncia attraverso un apprendimento multisensoriale, mentre strumenti di telecollaboration ed e-Twinning promuovono lo scambio culturale tra studenti di diverse nazionalità, incentivando l’uso della lingua in contesti autentici. L’accesso a software e piattaforme specifiche facilita l’inclusione di studenti con bisogni educativi speciali, offrendo strumenti di supporto alla lettura, alla scrittura e alla comprensione del testo. Inoltre, l’introduzione guidata agli strumenti di machine translation e intelligenza artificiale stimola un atteggiamento critico e consapevole nell’uso delle tecnologie per la traduzione.

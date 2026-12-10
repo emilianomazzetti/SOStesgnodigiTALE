@@ -1,16 +1,12 @@
 # Lingua inglese – Introduzione
 
-> **BOZZA – non è il testo ufficiale.** Fonte: `indicazioni/originali/Nuove indicazioni 2025 - bozza marzo 2025.pdf`, “Nuove Indicazioni 2025 – Materiali per il dibattito pubblico” (marzo 2025), pagine 52–59. Conversione automatica: prima di citare un obiettivo, confrontalo con il PDF e con il testo del D.M. 221/2025.
+> Fonte: `indicazioni/originali/Nuove indicazioni 2025 - bozza marzo 2025.pdf`, Nuove Indicazioni 2025 – Materiali per il dibattito pubblico (marzo 2025), pagine 52–53. **BOZZA superata dal testo definitivo 2025: non citare.** Conservata solo come confronto. Conversione automatica: per citare un obiettivo copia il testo da qui e controllalo sul PDF.
 
-<!-- pagina 52 del documento (pdf 53) -->
-
+<!-- pagina 52 (pdf 53) -->
 
 ## LINGUA INGLESE
 
-
-
 ## PERCHÈ SI STUDIA LA LINGUA INGLESE
-
 
 Studiare l’inglese oggi significa comunicare con il mondo. Significa possedere uno strumento di scambio linguistico e culturale che offre possibilità uniche di comprensione reciproca e di potenziale cooperazione internazionale.
 
@@ -22,17 +18,13 @@ Apprendere questa lingua risponde a esigenze comunicative di natura pratica, ma 
 
 Approfondire questa lingua è inoltre fondamentale per raggiungere un livello adeguato di alfabetizzazione tecnologico-digitale e per comprendere criticamente le informazioni acquisite quotidianamente, soprattutto attraverso i social network, sviluppando consapevolezza e un uso responsabile e sicuro di questi mezzi di comunicazione e degli strumenti offerti dall’intelligenza artificiale.
 
-
 ## FINALITÀ DELL’INSEGNAMENTO
-
 
 L'insegnamento della lingua inglese nella scuola del primo ciclo ha l'obiettivo generale di promuovere l'alfabetizzazione linguistica e lo sviluppo delle competenze comunicative orali e scritte. Questo percorso mira a far raggiungere agli studenti un livello di competenza linguistica almeno A1 o A2 (nella scuola primaria) e A2 o B1 (nella scuola secondaria di primo grado), secondo il Quadro Comune Europeo di Riferimento per le Lingue (QCER, 2020) e il Volume Companion per le lingue (CEFRCV, 2018).
 
-L’apprendimento dell’inglese favorisce lo sviluppo del pensiero critico e delle abilità cognitive, stimolando nei bambini e nei ragazzi la curiosità verso le lingue e le culture diverse. Attraverso un approccio graduale e comunicativo, i bambini della scuola primaria vengono introdotti alla lingua straniera in modo naturale, sfruttando le loro capacità mnemoniche e imitative. Nei primi anni, l'acquisizione si basa principalmente su attività ludiche, canzoni, immagini e routine quotidiane che favoriscono un apprendimento spontaneo e motivato. Con il progredire della scolarizzazione, a partire dalla terza classe della primaria, si introducono progressivamente la lettura e la scrittura, permettendo agli studenti di stabilire connessioni tra suoni e simboli e sviluppare capacità metacognitive utili per l'autoregolazione del proprio apprendimento.
+L’apprendimento dell’inglese favorisce lo sviluppo del pensiero critico e delle abilità cognitive, stimolando nei bambini e nei ragazzi la curiosità verso le lingue e le culture diverse. Attraverso un approccio graduale e comunicativo, i bambini della scuola primaria vengono introdotti alla lingua straniera in modo naturale, sfruttando le loro capacità mnemoniche e imitative. Nei primi anni, l'acquisizione si basa principalmente su attività ludiche, canzoni, immagini e routine quotidiane che favoriscono un apprendimento spontaneo e motivato. Con il progredire della scolarizzazione, a partire dalla terza classe della primaria, si introducono progressivamente la lettura e la scrittura, permettendo agli studenti di stabilire connessioni tra suoni e simboli e sviluppare capacità metacognitive utili per l'autoregolazione del proprio apprendimento. Nella scuola secondaria di primo grado, l'insegnamento della lingua inglese si consolida e si amplia, con l’obiettivo di sviluppare competenze linguistiche sempre più articolate. L’inglese non viene solo considerato come strumento di comunicazione pratica, ma anche come mezzo di accesso a contenuti culturali e letterari. In questa fase, gli studenti sono guidati nella riflessione comparativa tra la loro lingua madre e la lingua straniera, grazie a un approfondimento delle strutture grammaticali e lessicali e a un progressivo avvicinamento
 
-Nella scuola secondaria di primo grado, l'insegnamento della lingua inglese si consolida e si amplia, con l’obiettivo di sviluppare competenze linguistiche sempre più articolate. L’inglese non viene solo considerato come strumento di comunicazione pratica, ma anche come mezzo di accesso a contenuti culturali e letterari. In questa fase, gli studenti sono guidati nella riflessione comparativa tra la loro lingua madre e la lingua straniera, grazie a un approfondimento delle strutture grammaticali e lessicali e a un progressivo avvicinamento
-
-<!-- pagina 53 del documento (pdf 54) -->
+<!-- pagina 53 (pdf 54) -->
 
 a testi autentici.
 

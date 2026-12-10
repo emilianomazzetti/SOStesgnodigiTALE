@@ -1,16 +1,12 @@
 # Seconda lingua comunitaria – Scuola secondaria di primo grado
 
-> **BOZZA – non è il testo ufficiale.** Fonte: `indicazioni/originali/Nuove indicazioni 2025 - bozza marzo 2025.pdf`, “Nuove Indicazioni 2025 – Materiali per il dibattito pubblico” (marzo 2025), pagine 60–67. Conversione automatica: prima di citare un obiettivo, confrontalo con il PDF e con il testo del D.M. 221/2025.
+> Fonte: `indicazioni/originali/Nuove indicazioni 2025 - bozza marzo 2025.pdf`, Nuove Indicazioni 2025 – Materiali per il dibattito pubblico (marzo 2025), pagine 60–67. **BOZZA superata dal testo definitivo 2025: non citare.** Conservata solo come confronto. Conversione automatica: per citare un obiettivo copia il testo da qui e controllalo sul PDF.
 
-<!-- pagina 60 del documento (pdf 61) -->
-
+<!-- pagina 60 (pdf 61) -->
 
 ## SECONDA LINGUA COMUNITARIA
 
-
-
 ## PERCHÈ SI STUDIA LA SECONDA LINGUA COMUNITARIA
-
 
 L’apprendimento delle lingue e il confronto con le relative culture riveste un valore fondamentale in un mondo sempre più globalizzato, in quanto esso non si limita alla semplice acquisizione di codici linguistici e conoscenze culturali ulteriori rispetto a quelle possedute ma comporta una serie di benefici cognitivi, sociali e culturali che influenzano profondamente l’individuo e la società, aprendo la strada all’inserimento attivo nel mondo contemporaneo, interconnesso e multiculturale.
 
@@ -28,7 +24,7 @@ Per quanto concerne il francese, l’apprendimento della lingua, la possibilità
 
 La lingua francese è parlata in paesi che costituiscono realtà europee nazionali importanti come la Francia, il Belgio, la Svizzera e realtà regionali come la Valle d’Aosta, dove il francese è lingua co-ufficiale insieme con l’italiano. A questi, si aggiungono spazi americani (Québec, Canada francofono, Caraibi) e alcuni spazi africani (in particolare Africa sub-sahariana). Gli scambi e i contatti fra mondo italofono e mondo francofono e, più in generale, fra cultura italiana e culture veicolate dalla lingua francese esistono da secoli. Particolarmente intensi sia nel tempo che nell’entità all’interno della dimensione europea, si sono intensificati in tempi più recenti con
 
-<!-- pagina 61 del documento (pdf 62) -->
+<!-- pagina 61 (pdf 62) -->
 
 la realtà canadese francofona. Gli scambi a livello letterario, filosofico, artistico, musicale, ma anche economico e scientifico, in questi spazi, sono innegabili e intensi. Il contatto con le realtà africane favorisce soprattutto la dimensione culturale ed artistica, particolarmente importante per creare le basi indispensabili a favore di un interscambio adeguato e di reciproco rispetto anche nel quadro delle realtà immigratorie che conosce il nostro paese.
 
@@ -42,13 +38,11 @@ Con riferimento al tedesco, l’apprendimento della lingua, l’orientamento nei
 
 I parlanti di lingua tedesca sono presenti al centro del nostro Continente, ma comprendono anche importanti comunità italiane (Alto Adige, ulteriori località in area alpina); nel nostro paese il tedesco è lingua co-ufficiale nella Provincia autonoma di Bolzano. Per evidenti ragioni geo-storiche, gli scambi fra mondi italofoni e mondi germanofoni e, più in generale, i contatti fra culture romanze e germaniche caratterizzando in profondità l’intero arco diacronico, con anche affinità e incroci di sviluppo (ad esempio: la compagine imperiale; i rapporti con l’area ‘asburgica’; la tarda formazione degli stati nazionali; simili contesti sociopolitici nel Novecento, con la tragica esperienza delle dittatura nazifasciste e della guerra; fenomeni come la migrazione italiana in Rft; attuali forme mobilità, specie delle generazioni più giovani) e un ricchissimo novero di reciproci influssi nei più vari ambiti, artistico-letterario, filosofico e dei vari ambiti del sapere e della scienza, economico, politico, turistico e sociale. Anche guardando solo alla Repubblica federale tedesca – la “Germania” è di gran lunga il primo partner commerciale dell’Italia sia per export che per import (Istat 2022) – gli interscambi italotedeschi sono ieri come oggi un pilastro dello sviluppo, e non certo solo a livello materiale. La formazione scolastica in lingua tedesca e nei relativi aspetti di civiltà, oltre a consentire l’accesso a quanto descritto, ha inoltre specificità lessicali e morfosintattiche che la rendono particolarmente adatta all’apprendimento dopo l’inglese (“Deutsch nach Englisch”) e alla conduzione preliminare o in parallelo con lo studio delle lingue classiche; interi ambiti disciplinari si offrono come particolarmente adatti a progettualità trasversali col tedesco (dalla storia alla musica, dall’antichistica alla filosofia fino a molte scienze naturali e ad ambiti trasversali quali cittadinanza, memoria, sostenibilità); il sistema universitario pubblico austrotedesco costituisce ambita e non proibitiva destinazione per diplomati italiani; nelle regioni settentrionali la
 
-<!-- pagina 62 del documento (pdf 63) -->
+<!-- pagina 62 (pdf 63) -->
 
 vicinanza e permeabilità socio-culturale con realtà tedescofone è elemento particolarmente favorevole; nell’intero territorio l’ambito turistico-culturale e il tessuto economico-produttivo richiedono competenze nel tedesco e nelle sue culture.
 
-
 ## FINALITÀ DELL’INSEGNAMENTO
-
 
 L’apprendimento delle lingue e culture mira a formare cittadini e cittadine consapevoli, capaci di interagire in contesti plurilingui e multiculturali, promotori e promotrici di processi di inclusione e in grado di contribuire attivamente alla co-costruzione di una società aperta e plurale.
 
@@ -66,9 +60,7 @@ Considerando che, nell’acquisizione delle lingue, la motivazione nasce dalla n
 
 - Cultura e interculturalità. Avvicinarsi alle culture legate alla lingua di studio attraverso testi, materiali audiovisivi e strumenti digitali. Comprendere il valore del plurilinguismo e dell’interculturalità come opportunità di comunicazione e scambio con altre civiltà e società.
 
-
 ## COMPETENZE ATTESE AL TERMINE DELLA CLASSE TERZA
-
 
 Al termine della scuola secondaria di primo grado gli studenti dovranno dimostrare di aver raggiunto un livello di padronanza della seconda lingua comunitaria corrispondente almeno al livello A1, secondo il Quadro Comune Europeo di Riferimento per le lingue (QCER, 2020). Questa padronanza include:
 
@@ -80,7 +72,7 @@ Al termine della scuola secondaria di primo grado gli studenti dovranno dimostra
 
 - Riflessione sulla lingua e strategie di apprendimento. Sviluppare consapevolezza delle strutture linguistiche della lingua studiata, confrontandola con la lingua madre per migliorare la comprensione e
 
-<!-- pagina 63 del documento (pdf 64) -->
+<!-- pagina 63 (pdf 64) -->
 
 •
 
@@ -92,17 +84,13 @@ Cultura e interculturalità. Conoscere alcuni aspetti della cultura, delle tradi
 
 Cittadinanza globale e plurilinguismo. Comprendere il valore della comunicazione in più lingue come strumento per interagire con persone di diverse culture e tradizioni, riconoscendo l’importanza del plurilinguismo in un mondo globalizzato, anche al di là dei confini europei.
 
-
 ## OBIETTIVI SPECIFICI DI APPRENDIMENTO AL TERMINE DELLA CLASSE TERZA
-
 
 Ascolto (comprensione orale)
 
 - Comprendere istruzioni, espressioni e frasi di uso quotidiano, se pronunciate chiaramente, e identificare il tema generale di brevi messaggi orali in cui si parla di argomenti conosciuti.
 
-- Comprendere brevi documenti multimediali identificandone parole chiave e senso generale.
-
-Parlato (produzione e interazione orale)
+- Comprendere brevi documenti multimediali identificandone parole chiave e senso generale. Parlato (produzione e interazione orale)
 
 - Descrivere persone, luoghi e oggetti familiari utilizzando parole e frasi apprese ascoltando o leggendo.
 
@@ -130,9 +118,7 @@ Scrittura (produzione e interazione scritta)
 
 - Riconoscere i propri errori e i propri modi di apprendere le lingue.
 
-
 ## CONOSCENZE
-
 
 •
 
@@ -142,7 +128,7 @@ Funzioni comunicative e interazione linguistica. Uso della lingua per scambiare 
 
 Lessico e comprensione testuale. Uso della lingua per scambiare informazioni personali e pratiche, come presentarsi, chiedere e dare informazioni su identità, età, nazionalità, provenienza e residenza; formulazione di richieste semplici, espressione di bisogni e preferenze, descrizione di persone, luoghi e oggetti; interazione in situazioni quotidiane, come chiedere indicazioni, fare acquisti, ordinare al ristorante; espressione di emozioni e opinioni di base, gestione di semplici conversazioni su esperienze personali e contesti familiari.
 
-<!-- pagina 64 del documento (pdf 65) -->
+<!-- pagina 64 (pdf 65) -->
 
 •
 
@@ -168,9 +154,7 @@ Lingua spagnola:
 
 - Conoscenza della diffusione della lingua spagnola a livello mondiale e del fatto che, per tale motivo, esistono diverse varietà della lingua. A tal fine, si potranno fornire brevi esempi, anche ricorrendo all’uso di strumenti multimediali, che dimostrino queste differenze, anche in considerazione che eventuali studenti madrelingua provengano principalmente dal continente americano.
 
-- Introduzione graduale di aspetti culturali legati alla lingua spagnola (personaggi storici e letterari, musica, gastronomia ecc.) nella sua dimensione mondiale, senza limitarsi al solo contesto iberico.
-
-Lingua tedesca:
+- Introduzione graduale di aspetti culturali legati alla lingua spagnola (personaggi storici e letterari, musica, gastronomia ecc.) nella sua dimensione mondiale, senza limitarsi al solo contesto iberico. Lingua tedesca:
 
 - Consapevolezza della diffusione principalmente europea della lingua tedesca nelle sue varianti (cosiddetto DACH) e della presenza di comunità tedescofone e di cultura germanica anche in Italia (Alto Adige, altre comunità in area alpina e prealpina).
 
@@ -178,9 +162,7 @@ Lingua tedesca:
 
 Box 1
 
-
 ## ESEMPIO DI MODULO INTERDISCIPLINARE DI APPRENDIMENTO
-
 
 Titolo: Uso e Abuso del Telefonino – Consapevolezza Digitale e Benessere
 
@@ -188,17 +170,13 @@ Classe: secondo anno della scuola secondaria di primo grado
 
 Gli studenti saranno chiamati a riflettere sull'uso consapevole della tecnologia e sull'impatto dell'abuso del telefonino nella vita quotidiana, con un focus sulla comunicazione in lingua straniera. Attraverso la seconda
 
-<!-- pagina 65 del documento (pdf 66) -->
+<!-- pagina 65 (pdf 66) -->
 
-lingua comunitaria (francese, spagnolo o tedesco), svilupperanno competenze linguistiche e digitali creando contenuti multimediali per sensibilizzare i coetanei all'uso responsabile dello smartphone.
-
-Attraverso attività di ricerca, discussione e produzione multimediale, gli studenti creeranno spot pubblicitari e materiali informativi in lingua straniera per sensibilizzare all'uso responsabile del telefonino. Domande guida
+lingua comunitaria (francese, spagnolo o tedesco), svilupperanno competenze linguistiche e digitali creando contenuti multimediali per sensibilizzare i coetanei all'uso responsabile dello smartphone. Attraverso attività di ricerca, discussione e produzione multimediale, gli studenti creeranno spot pubblicitari e materiali informativi in lingua straniera per sensibilizzare all'uso responsabile del telefonino. Domande guida
 
 Come descrivere in lingua straniera le proprie abitudini digitali?
 
-Quali espressioni e strutture linguistiche usare per discutere vantaggi e svantaggi dell'uso del telefonino? Come comunicare messaggi chiari e persuasivi in lingua straniera su tematiche digitali?
-
-Quali strategie adottare per un uso più consapevole dello smartphone?
+Quali espressioni e strutture linguistiche usare per discutere vantaggi e svantaggi dell'uso del telefonino? Come comunicare messaggi chiari e persuasivi in lingua straniera su tematiche digitali? Quali strategie adottare per un uso più consapevole dello smartphone?
 
 Come realizzare una campagna di sensibilizzazione in lingua straniera che coinvolga la comunità scolastica? Fasi operative
 
@@ -230,17 +208,13 @@ Raccordi Interdisciplinari
 
 - Tecnologia: creazione e montaggio di video e materiali digitali per la comunicazione efficace.
 
-- Arte e Immagine: progettazione grafica di manifesti e infografiche per la campagna di sensibilizzazione. Prerequisiti: Conoscenza base della seconda lingua comunitaria (francese, spagnolo o tedesco); capacità di utilizzo di strumenti digitali per la comunicazione e la produzione di contenuti multimediali.
-
-Box 2
-
+- Arte e Immagine: progettazione grafica di manifesti e infografiche per la campagna di sensibilizzazione. Prerequisiti: Conoscenza base della seconda lingua comunitaria (francese, spagnolo o tedesco); capacità di utilizzo di strumenti digitali per la comunicazione e la produzione di contenuti multimediali. Box 2
 
 ## SUGGERIMENTI METODOLOGICO-DIDATTICI PER I DOCENTI
 
-
 Le attuali linee guida garantiscono ai docenti ampia autonomia nella scelta delle metodologie didattiche. È fondamentale valorizzare questa autonomia attraverso approcci diversificati e orientati all’azione, favorendo il coinvolgimento attivo degli studenti. Di seguito, si propongono alcune strategie didattiche chiave, suddivise per metodologia.
 
-<!-- pagina 66 del documento (pdf 67) -->
+<!-- pagina 66 (pdf 67) -->
 
 •
 
@@ -260,15 +234,9 @@ Approccio comunicativo e lessicale: favorire l’acquisizione del lessico ad alt
 
 Apprendimento Basato sull’Esperienza (Experiential Learning): favorire la comunicazione autentica tramite scambi linguistici e collaborazioni internazionali. Utilizzare piattaforme digitali e realtà immersive per esplorare culture e migliorare l’interazione sociale. Sviluppare la competenza sociorelazionale, guidando gli studenti verso una comunicazione più consapevole e contestualizzata. CLIL (Content and Language Integrated Learning): Integrare la lingua straniera in altre discipline, permettendo agli studenti di usare la lingua come strumento di apprendimento. Creare situazioni reali in cui la lingua venga utilizzata per risolvere problemi, analizzare informazioni e sviluppare competenze interdisciplinari.
 
-Task-Based e Project-Based Learning: organizzare compiti autentici (realizzazione di video, poster, presentazioni) che stimolino la creatività e l’uso funzionale della lingua. Favorire il lavoro di gruppo per sviluppare collaborazione e capacità di problem-solving. Collegare le attività a scenari reali, come la progettazione di una campagna di sensibilizzazione, per dare significato all’apprendimento
+Task-Based e Project-Based Learning: organizzare compiti autentici (realizzazione di video, poster, presentazioni) che stimolino la creatività e l’uso funzionale della lingua. Favorire il lavoro di gruppo per sviluppare collaborazione e capacità di problem-solving. Collegare le attività a scenari reali, come la progettazione di una campagna di sensibilizzazione, per dare significato all’apprendimento linguistico.
 
-linguistico.
-
-Approccio pragmatico e comparativo: favorire la riflessione sulle convenzioni linguistiche,
-
-approfondendo l’uso della lingua nei contesti reali. Stimolare il pensiero critico attraverso il confronto tra lingue e culture. Promuovere la consapevolezza plurilingue e interculturale, introducendo elementi storici, geografici e culturali della lingua di studio, per mettere in evidenza il loro radicamento, passato o presente, nel territorio (ove possibile), le somiglianze e le diversità tra lingue e culture diverse così come all’interno stesso degli universi maggioritariamente ispanofoni, francofoni, italofoni e
-
-tedescofoni.
+Approccio pragmatico e comparativo: favorire la riflessione sulle convenzioni linguistiche, approfondendo l’uso della lingua nei contesti reali. Stimolare il pensiero critico attraverso il confronto tra lingue e culture. Promuovere la consapevolezza plurilingue e interculturale, introducendo elementi storici, geografici e culturali della lingua di studio, per mettere in evidenza il loro radicamento, passato o presente, nel territorio (ove possibile), le somiglianze e le diversità tra lingue e culture diverse così come all’interno stesso degli universi maggioritariamente ispanofoni, francofoni, italofoni e tedescofoni.
 
 Apprendimento cooperativo e inclusivo: valorizzare studenti madrelingua o plurilingui come risorse per la classe. Creare un ambiente inclusivo che promuova la partecipazione attiva attraverso strategie cooperative. Integrare la diversità linguistica e culturale come opportunità di apprendimento e arricchimento reciproco.
 
@@ -276,9 +244,7 @@ Apprendimento metacognitivo: favorire la riflessione sul proprio processo di app
 
 Box 3
 
-
 ## SUGGERIMENTI DI POSSIBILI IBRIDAZIONI TECNOLOGICHE
-
 
 L’integrazione delle tecnologie digitali nell’insegnamento della lingua straniera offre strumenti innovativi per potenziare l’apprendimento e rendere le lezioni più inclusive e coinvolgenti. In particolare, l’uso di software e applicazioni specifiche risulta particolarmente efficace per supportare gli studenti con bisogni educativi speciali (BES e DSA), facilitando l’accesso ai contenuti attraverso strumenti compensativi e strategie personalizzate.
 
@@ -288,7 +254,7 @@ Un ulteriore valore aggiunto viene dalle esperienze di telecollaboration e proge
 
 Nell’era della traduzione automatica, è fondamentale sviluppare un approccio critico e consapevole all’uso della machine translation e degli strumenti di intelligenza artificiale. Un’introduzione guidata a questi
 
-<!-- pagina 67 del documento (pdf 68) -->
+<!-- pagina 67 (pdf 68) -->
 
 strumenti può aiutare gli studenti a comprendere i loro limiti e potenzialità, affinando così la loro capacità di analisi linguistica e migliorando la loro autonomia nello studio della lingua.
 

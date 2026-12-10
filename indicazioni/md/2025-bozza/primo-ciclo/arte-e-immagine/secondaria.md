@@ -1,15 +1,12 @@
-# Arte e immagine – SCUOLA SECONDARIA DI PRIMO GRADO
+# Arte e immagine – Scuola secondaria di primo grado
 
-> **BOZZA – non è il testo ufficiale.** Fonte: `indicazioni/originali/Nuove indicazioni 2025 - bozza marzo 2025.pdf`, “Nuove Indicazioni 2025 – Materiali per il dibattito pubblico” (marzo 2025), pagine 128–132. Conversione automatica: prima di citare un obiettivo, confrontalo con il PDF e con il testo del D.M. 221/2025.
+> Fonte: `indicazioni/originali/Nuove indicazioni 2025 - bozza marzo 2025.pdf`, Nuove Indicazioni 2025 – Materiali per il dibattito pubblico (marzo 2025), pagine 130–132. **BOZZA superata dal testo definitivo 2025: non citare.** Conservata solo come confronto. Conversione automatica: per citare un obiettivo copia il testo da qui e controllalo sul PDF.
 
-<!-- pagina 130 del documento (pdf 131) -->
+<!-- pagina 130 (pdf 131) -->
 
 ## SCUOLA SECONDARIA DI PRIMO GRADO
 
-
-
 ## COMPETENZE ATTESE AL TERMINE DELLA CLASSE TERZA
-
 
 - Espressività/Produzione. Applicare tecniche artistiche avanzate (es. prospettiva, chiaroscuro) in modo consapevole; creare progetti visivi (digitali o tradizionali) ben strutturati, integrando altre discipline.
 
@@ -19,9 +16,7 @@
 
 - Analisi/Interpretazione/Comprensione. Collegare opere artistiche a contesti storici e culturali, anche di altre tradizioni.
 
-
 ## OBIETTIVI SPECIFICI DI APPRENDIMENTO AL TERMINE DELLA CLASSE TERZA
-
 
 - Espressività/Produzione. Realizzare elaborati complessi con tecniche miste o digitali; creare composizioni personali bilanciando elementi decorativi e strutturali; sperimentare tecniche tradizionali e digitali per progetti narrativi; disegnare dal vero soggetti realistici (es. natura, figure) con tecniche tradizionali.
 
@@ -31,11 +26,9 @@
 
 - Analisi/Interpretazione/Comprensione. Confrontare opere di culture diverse, individuando temi comuni; interpretare il significato simbolico di opere in base al contesto storico; collegare stili artistici a eventi culturali o sociali significativi.
 
-<!-- pagina 131 del documento (pdf 132) -->
-
+<!-- pagina 131 (pdf 132) -->
 
 ## CONOSCENZE
-
 
 •
 
@@ -53,9 +46,7 @@
 
 Stili e periodi della storia dell’arte (es. Medioevo, Rinascimento, Novecento).
 
-Tecniche avanzate (es. prospettiva, chiaroscuro, modellato, disegno tecnico, tecniche miste).
-
-Contesti culturali delle opere studiate (es. funzioni sociali dell’arte).
+Tecniche avanzate (es. prospettiva, chiaroscuro, modellato, disegno tecnico, tecniche miste). Contesti culturali delle opere studiate (es. funzioni sociali dell’arte).
 
 Proporzioni corporee e rappresentazione del movimento.
 
@@ -67,9 +58,7 @@ Tecniche di disegno realistico dal vero (es. luci, ombre, proporzioni).
 
 Box 1
 
-
 ## ESEMPIO DI MODULO INTERDISCIPLINARE DI APPRENDIMENTO
-
 
 Titolo: Calligrafia: la scrittura come arte e come flusso del pensiero
 
@@ -111,13 +100,11 @@ Raccordi interdisciplinari
 
 Prerequisiti. Capacità motorie di base (es. impugnatura matita); interesse per la scrittura manuale. Box 2
 
-
 ## SUGGERIMENTI METODOLOGICO-DIDATTICI PER I DOCENTI
-
 
 Approccio laboratoriale. Privilegiare un approccio laboratoriale che consenta agli alunni di sperimentare concretamente i materiali, le tecniche e le opere, favorendo un apprendimento diretto e coinvolgente
 
-<!-- pagina 132 del documento (pdf 133) -->
+<!-- pagina 132 (pdf 133) -->
 
 attraverso il contatto con gli strumenti artistici e con il patrimonio culturale.
 
@@ -131,8 +118,6 @@ Patrimonio locale. Favorire lo studio di opere artistiche, architettoniche o art
 
 Box 3
 
-
 ## IBRIDAZIONI TECNOLOGICHE
-
 
 In "Arte e Immagine" gli strumenti digitali arricchiscono il percorso creativo, alfabetizzando gli allievi all’uso consapevole delle nuove tecnologie. In terza primaria, app di disegno semplici trasformano idee ed emozioni in collage e composizioni digitali; in quinta, software di disegno digitale danno vita a paesaggi realistici o fantastici, con ombre e luci, mentre app di realtà aumentata ricostruiscono virtualmente monumenti locali per scoprirne forme, ritmi e dettagli. I tablet permettono di catturare foto del territorio sin dalla terza primaria per analizzarne le caratteristiche, evolvendo in quinta con software di montaggio video che intrecciano immagini in narrazioni realistiche o simboliche. In terza secondaria, programmi di editing grafico con morphing AI modificano immagini analogiche per nuove interpretazioni personali. Sempre in quinta, sistemi AI generativi stimolano l’immaginazione con immagini inedite e surreali, rafforzando – tramite la creazione dei prompt – le competenze linguistiche. Nella terza secondaria, software di grafica avanzata strutturano progetti complessi; quando possibile, semplici scansioni 3D trasformano oggetti significativi o ambienti locali in modelli virtuali, materializzabili con stampanti 3D per studiarne proporzioni e volumi. Caschi VR immergono gli alunni di terza in musei virtuali per esplorare contesti storici, mentre l’analisi e la modifica di videogiochi – semplici o complessi – svelano tecniche visive che ispirano composizioni o sceneggiature personali e uniche.

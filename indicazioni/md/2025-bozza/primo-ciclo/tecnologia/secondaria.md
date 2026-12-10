@@ -1,15 +1,12 @@
-# Tecnologia – SCUOLA SECONDARIA DI PRIMO GRADO
+# Tecnologia – Scuola secondaria di primo grado
 
-> **BOZZA – non è il testo ufficiale.** Fonte: `indicazioni/originali/Nuove indicazioni 2025 - bozza marzo 2025.pdf`, “Nuove Indicazioni 2025 – Materiali per il dibattito pubblico” (marzo 2025), pagine 101–107. Conversione automatica: prima di citare un obiettivo, confrontalo con il PDF e con il testo del D.M. 221/2025.
+> Fonte: `indicazioni/originali/Nuove indicazioni 2025 - bozza marzo 2025.pdf`, Nuove Indicazioni 2025 – Materiali per il dibattito pubblico (marzo 2025), pagine 103–107. **BOZZA superata dal testo definitivo 2025: non citare.** Conservata solo come confronto. Conversione automatica: per citare un obiettivo copia il testo da qui e controllalo sul PDF.
 
-<!-- pagina 103 del documento (pdf 104) -->
+<!-- pagina 103 (pdf 104) -->
 
 ## SCUOLA SECONDARIA DI PRIMO GRADO
 
-
-
 ## COMPETENZE ATTESE AL TERMINE DELLA CLASSE TERZA
-
 
 •
 
@@ -39,7 +36,7 @@ Utilizzare adeguate risorse materiali, informative e organizzative per la concez
 
 Ricavare dalla lettura e dall’analisi di testi o tabelle informazioni sui beni o sui servizi disponibili sul
 
-<!-- pagina 104 del documento (pdf 105) -->
+<!-- pagina 104 (pdf 105) -->
 
 •
 
@@ -49,11 +46,7 @@ Ricavare dalla lettura e dall’analisi di testi o tabelle informazioni sui beni
 
 mercato, in modo di esprimere valutazioni rispetto a criteri di tipo diverso.
 
-Conoscere le proprietà e le caratteristiche dei diversi mezzi di comunicazione ed essere in grado di farne un uso efficace e responsabile rispetto alle proprie necessità di studio e socializzazione.
-
-Saper utilizzare comunicazioni procedurali e istruzioni tecniche per eseguire, in maniera metodica e razionale, compiti operativi complessi, anche collaborando e cooperando con i compagni.
-
-Concepire e realizzare rappresentazioni grafiche o infografiche, relative alla struttura e al funzionamento di sistemi materiali o immateriali, utilizzando elementi del disegno tecnico.
+Conoscere le proprietà e le caratteristiche dei diversi mezzi di comunicazione ed essere in grado di farne un uso efficace e responsabile rispetto alle proprie necessità di studio e socializzazione. Saper utilizzare comunicazioni procedurali e istruzioni tecniche per eseguire, in maniera metodica e razionale, compiti operativi complessi, anche collaborando e cooperando con i compagni. Concepire e realizzare rappresentazioni grafiche o infografiche, relative alla struttura e al funzionamento di sistemi materiali o immateriali, utilizzando elementi del disegno tecnico.
 
 Per Informatica:
 
@@ -69,9 +62,7 @@ Per Informatica:
 
 - Sperimentare le potenzialità della tecnologia informatica come strumento di espressione personale.
 
-
 ## OBIETTIVI SPECIFICI DI APPRENDIMENTO AL TERMINE DELLA CLASSE TERZA
-
 
 Vedere, osservare e sperimentare
 
@@ -117,7 +108,7 @@ Prevedere, immaginare e progettare
 
 - Comprendere i rischi sociali connessi alla facilità di raccolta sistematica dei dati ed alla dimensione
 
-<!-- pagina 105 del documento (pdf 106) -->
+<!-- pagina 105 (pdf 106) -->
 
 •
 
@@ -135,13 +126,9 @@ Valutare con spirito critico le informazioni reperite in rete.
 
 Sperimentare nella creazione di contenuti digitali diversi strumenti informatici e molteplici modalità di elaborazione per esprimersi al meglio.
 
-Selezionare gli strumenti digitali più appropriati per i propri obiettivi espressivi.
-
-Creare applicazioni informatiche a fini espressivi (es, storie, giochi, musiche, ...) usando ambienti adatti Selezionare e organizzare contenuti digitali ai fini di un'efficace presentazione.
-
+Selezionare gli strumenti digitali più appropriati per i propri obiettivi espressivi. Creare applicazioni informatiche a fini espressivi (es, storie, giochi, musiche, ...) usando ambienti adatti Selezionare e organizzare contenuti digitali ai fini di un'efficace presentazione.
 
 ## CONOSCENZE
-
 
 •
 
@@ -161,23 +148,17 @@ Creare applicazioni informatiche a fini espressivi (es, storie, giochi, musiche,
 
 Disegno tecnico e rappresentazione grafica. Elementi di base per la comprensione del disegno tecnico; costruzioni grafiche di base con riga e squadra; riduzione e ingrandimento dei disegni in scala; proiezioni ortogonali di segmenti, superfici; la sezione dei principali solidi geometrici.
 
-Materiali e loro proprietà. Conoscenze di base sulle proprietà fisiche, chimiche, meccaniche e
-
-tecnologiche di vari materiali; la risorsa rifiuti, utilizzo dei rifiuti; sostanze organiche; natura e caratteristiche dei materiali metallici; produzione e lavorazioni dei metalli; il ferro e le sue leghe (altoforno); il rame, l’alluminio e le loro leghe; le fibre tessili e i materiali compositi e la produzione dei tessuti; concetti fondamentali sugli oggetti tecnologici come oggetti compositi e risultanti da un processo organizzato di progetto e produzione inserito in una catena del valore.
+Materiali e loro proprietà. Conoscenze di base sulle proprietà fisiche, chimiche, meccaniche e tecnologiche di vari materiali; la risorsa rifiuti, utilizzo dei rifiuti; sostanze organiche; natura e caratteristiche dei materiali metallici; produzione e lavorazioni dei metalli; il ferro e le sue leghe (altoforno); il rame, l’alluminio e le loro leghe; le fibre tessili e i materiali compositi e la produzione dei tessuti; concetti fondamentali sugli oggetti tecnologici come oggetti compositi e risultanti da un processo organizzato di progetto e produzione inserito in una catena del valore.
 
 Produzione e riciclo dei materiali. Il ciclo di produzione della carta e il riciclaggio della carta; l’industria del vetro e il riciclaggio del vetro; la produzione delle materie plastiche e il riciclaggio delle plastiche. Elettricità e magnetismo: Elettricità; tensione e corrente elettrica; materiali conduttori e materiali isolanti; collegamenti in serie e in parallelo; pile e accumulatori; magnetismo; elettrocalamite; risparmio dell’energia elettrica: nell’illuminazione ed elettrodomestici.
 
-Impianti e sicurezza domestica. L’organizzazione degli spazi abitativi; l’impianto idrico-fognario; l’impianto termico e del gas; l’impianto elettrico della casa; la sicurezza domestica.
-
-Energia e fonti energetiche. I combustibili fossili: solidi, liquidi e gassosi; fonti rinnovabili: energia idroelettrica, energia geotermica, energia solare, energia eolica; biomasse e residui biologici; fonti esauribili: le centrali termoelettriche; energia nucleare: la fissione nucleare e la fusione nucleare. Trasporti e mobilità. Il sistema trasporti in Italia: il trasporto stradale, il trasporto su rotaia, il trasporto marittimo e il trasporto aereo; l’educazione stradale.
+Impianti e sicurezza domestica. L’organizzazione degli spazi abitativi; l’impianto idrico-fognario; l’impianto termico e del gas; l’impianto elettrico della casa; la sicurezza domestica. Energia e fonti energetiche. I combustibili fossili: solidi, liquidi e gassosi; fonti rinnovabili: energia idroelettrica, energia geotermica, energia solare, energia eolica; biomasse e residui biologici; fonti esauribili: le centrali termoelettriche; energia nucleare: la fissione nucleare e la fusione nucleare. Trasporti e mobilità. Il sistema trasporti in Italia: il trasporto stradale, il trasporto su rotaia, il trasporto marittimo e il trasporto aereo; l’educazione stradale.
 
 Informatica. Sistema operativo; servizi di sistema; processo; memoria; file e file system; Internet e protocolli di comunicazione; cifrario; attacchi informatici; identità sulla rete; valutazione critica dei dati digitali e dei servizi su rete; impatto sulla società dei dati digitali e della loro elaborazione; raccolta dati da sensori; creazione e modifica di contenuti digitali multimediali (giochi, animazioni, musica, video) usando ambienti informatici; usabilità e accessibilità di applicazioni informatiche.
 
 Box 1
 
-
 ## ESEMPIO DI MODULO INTERDISCIPLINARE DI APPRENDIMENTO
-
 
 Titolo: Prevedere il futuro con la statistica: limiti e possibilità
 
@@ -197,7 +178,7 @@ Quali sono i limiti delle previsioni statistiche?
 
 Come si può utilizzare la regressione lineare per fare previsioni?
 
-<!-- pagina 106 del documento (pdf 107) -->
+<!-- pagina 106 (pdf 107) -->
 
 Come possono eventi eccezionali influenzare le previsioni statistiche?
 
@@ -257,9 +238,7 @@ Prerequisiti
 
 Box 2
 
-
 ## SUGGERIMENTI METODOLOGICO-DIDATTICI PER I DOCENTI
-
 
 Per la primaria, gli argomenti trattati saranno preferibilmente inseriti in contesti legati all’osservazione della natura, ai nostri sensi e a percezioni, al contesto sociale, collegando le discipline scientifico-tecnologiche fra di loro e con quelle artistiche, musicali e umanistiche. Nella scuola primaria la costruzione di competenze relative alle discipline scientifico-tecnologiche va perseguita in contesti culturalmente ricchi e motivanti, che permettano agli alunni esperienze cognitive significative e consonanti con quelle condotte in altri ambiti disciplinari e non: linguistici, ludici, motori, figurativi ecc.
 
@@ -267,21 +246,17 @@ All’inizio della scuola primaria il bambino ha già fatto una serie di esperie
 
 Per la secondaria di primo grado, in cui la disciplina assume una connotazione autonoma e maggiormente caratterizzata in termini di maggior consapevolezza e specificità, l’insegnante potrà definire e proporre percorsi maggiormente strutturati, basati sulla concatenazione logica dei concetti e sulla relazione tra obiettivi culturali e attività sperimentali. Ci si soffermerà sui concetti fondamentali, senza lasciarsi
 
-<!-- pagina 107 del documento (pdf 108) -->
+<!-- pagina 107 (pdf 108) -->
 
 condizionare dalla necessità di terminare il “programma”, ma avendo cura che gli studenti abbiano ben compreso tutte le idee fondamentali della disciplina, piuttosto che studiare molti concetti senza acquisirli completamente. Importante è l’apprendimento al rigore. L’impostazione culturale deve porre al centro il nesso tra idee matematiche, informatiche, scientifiche, tecnologiche e umanistiche, e si potranno prevedere, ove possibile e opportuno, seminari divulgativi tenuti da esperti, in presenza o in streaming, volti a stimolare l’interesse degli alunni per le materie scientifico-tecnologiche.
 
 Le esperienze didattiche all’aperto in situazioni reali possono offrire un buon contributo all’apprendimento ma, per essere efficaci, dovrebbero prevedere un’accurata preparazione in classe delle attività e dei ruoli degli alunni e un chiaro collegamento con i concetti scientifici e tecnologici. Un approccio integrato dinamico permette di lavorare anche in ottica di didattica orientativa al fine di stimolare l’interesse degli studenti e aiutarli a scoprire e a diventare consapevoli dei loro talenti.
 
-I docenti della disciplina hanno necessariamente un confronto continuo con l’evoluzione delle tecnologie e degli strumenti da esse utilizzati. La diffusione delle tecnologie informatiche a supporto delle prassi delle discipline tecnologiche, la natura quantitativa delle stesse e la natura delle tecnologie di tecnica derivata dall’applicazione dei risultati della scienza permettono di richiamare elementi propri dell’informatica, della matematica e delle scienze, pur se in contesto diverso e con modalità diverse. Per questa disciplina, il laboratorio (reale o virtuale) è parte integrante e fondante del curricolo e consente un rinforzo reciproco, attraverso la sperimentazione e lo studio delle applicazioni, dell’applicazione sistematica di buone pratiche propria della tecnologia, della comprensione di idee proprie delle discipline scientifiche.
-
-Per quanto riguarda la programmazione didattica si raccomanda di verificare che gli alunni abbiano ben compreso le idee fondamentali, piuttosto che acquisire molti concetti di cui sfugge loro la piena comprensione.
+I docenti della disciplina hanno necessariamente un confronto continuo con l’evoluzione delle tecnologie e degli strumenti da esse utilizzati. La diffusione delle tecnologie informatiche a supporto delle prassi delle discipline tecnologiche, la natura quantitativa delle stesse e la natura delle tecnologie di tecnica derivata dall’applicazione dei risultati della scienza permettono di richiamare elementi propri dell’informatica, della matematica e delle scienze, pur se in contesto diverso e con modalità diverse. Per questa disciplina, il laboratorio (reale o virtuale) è parte integrante e fondante del curricolo e consente un rinforzo reciproco, attraverso la sperimentazione e lo studio delle applicazioni, dell’applicazione sistematica di buone pratiche propria della tecnologia, della comprensione di idee proprie delle discipline scientifiche. Per quanto riguarda la programmazione didattica si raccomanda di verificare che gli alunni abbiano ben compreso le idee fondamentali, piuttosto che acquisire molti concetti di cui sfugge loro la piena comprensione.
 
 Box 3
 
-
 ## SUGGERIMENTI DI POSSIBILI IBRIDAZIONI TECNOLOGICHE
-
 
 Tra le risorse didattiche aperte e facilmente reperibili in rete si rinvengono numerose ‘buone pratiche’ da adattare alle specifiche esigenze dei curricola.
 

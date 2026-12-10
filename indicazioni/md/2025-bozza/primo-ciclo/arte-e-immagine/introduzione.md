@@ -1,16 +1,12 @@
 # Arte e immagine – Introduzione
 
-> **BOZZA – non è il testo ufficiale.** Fonte: `indicazioni/originali/Nuove indicazioni 2025 - bozza marzo 2025.pdf`, “Nuove Indicazioni 2025 – Materiali per il dibattito pubblico” (marzo 2025), pagine 128–132. Conversione automatica: prima di citare un obiettivo, confrontalo con il PDF e con il testo del D.M. 221/2025.
+> Fonte: `indicazioni/originali/Nuove indicazioni 2025 - bozza marzo 2025.pdf`, Nuove Indicazioni 2025 – Materiali per il dibattito pubblico (marzo 2025), pagine 128–129. **BOZZA superata dal testo definitivo 2025: non citare.** Conservata solo come confronto. Conversione automatica: per citare un obiettivo copia il testo da qui e controllalo sul PDF.
 
-<!-- pagina 128 del documento (pdf 129) -->
-
+<!-- pagina 128 (pdf 129) -->
 
 ## ARTE E IMMAGINE
 
-
-
 ## PERCHÈ SI STUDIA ARTE E IMMAGINE
-
 
 La disciplina di Arte e Immagine, che accompagna il percorso scolastico dei bambini e dei ragazzi lungo tutto il primo ciclo in sintonia con il loro naturale sviluppo, si affianca alle altre discipline del curricolo distinguendosi per una caratteristica preziosa: essa appartiene - insieme a Musica - all’ambito formativo dedicato ai saperi estetici.
 
@@ -32,13 +28,11 @@ Il bambino spontaneamente disegna perché questo linguaggio riesce ad unire visi
 
 Il disegno, sistema di rappresentazione e configurazione del pensiero, risponde al desiderio espressivo degli
 
-<!-- pagina 129 del documento (pdf 130) -->
+<!-- pagina 129 (pdf 130) -->
 
 allievi di “imparare a disegnare”, specie nel primo livello della secondaria. Proponendolo in modo non direttivo, aiuta a razionalizzare le emozioni e a leggere i messaggi visivi, favorendo inoltre il manifestarsi di talenti precoci, come nella copia dal vero o nell'esercizio della calligrafia. Costruzione della forma, colore, spazio, equilibrio e ombra insegnano a guardare e vedere, prima ancora che a rappresentare. Architettura e artigianato locale, o un approccio graduale all’anatomia umana o animale, diventano occasioni preziose per leggere e “scrivere” il mondo delle forme.
 
-
 ## FINALITÀ DELL’INSEGNAMENTO
-
 
 L’insegnamento di Arte e Immagine intreccia saperi estetici e tecnici per favorire nei bambini lo sviluppo delle potenzialità espressive e creative, valorizzando la loro predisposizione al racconto simbolico e introducendo tecniche artistiche specifiche. La disciplina alfabetizza al linguaggio visivo tradizionale e contemporaneo e sensibilizza al patrimonio culturale italiano, radicando un senso di cittadinanza attiva e responsabile. Gli obiettivi generali dell’insegnamento sono:
 

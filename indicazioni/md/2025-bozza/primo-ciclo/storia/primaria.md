@@ -1,15 +1,12 @@
-# Storia – SCUOLA PRIMARIA
+# Storia – Scuola primaria
 
-> **BOZZA – non è il testo ufficiale.** Fonte: `indicazioni/originali/Nuove indicazioni 2025 - bozza marzo 2025.pdf`, “Nuove Indicazioni 2025 – Materiali per il dibattito pubblico” (marzo 2025), pagine 68–77. Conversione automatica: prima di citare un obiettivo, confrontalo con il PDF e con il testo del D.M. 221/2025.
+> Fonte: `indicazioni/originali/Nuove indicazioni 2025 - bozza marzo 2025.pdf`, Nuove Indicazioni 2025 – Materiali per il dibattito pubblico (marzo 2025), pagine 71–73. **BOZZA superata dal testo definitivo 2025: non citare.** Conservata solo come confronto. Conversione automatica: per citare un obiettivo copia il testo da qui e controllalo sul PDF.
 
-<!-- pagina 71 del documento (pdf 72) -->
+<!-- pagina 71 (pdf 72) -->
 
 ## SCUOLA PRIMARIA
 
-
-
 ## COMPETENZE ATTESE AL TERMINE DELLA CLASSE QUINTA
-
 
 - Conoscenza storica. Acquisire una conoscenza dei principali fatti, processi e personaggi storici, comprendendo il loro significato nel contesto storico.
 
@@ -21,9 +18,7 @@
 
 - Comunicazione delle conoscenze. Esporre oralmente o per iscritto le conoscenze storiche acquisite, raccontando in modo logico e coerente eventi e processi storici, utilizzando un linguaggio appropriato.
 
-
 ## OBIETTIVI SPECIFICI DI APPRENDIMENTO AL TERMINE DELLA CLASSE TERZA
-
 
 - Conoscere il proprio contesto ambientale. Acquisire familiarità con le radici della cultura occidentale e con la realtà del proprio paese, della propria città, del proprio quartiere conoscere il profilo principali caratteristiche e significato della linea del tempo: conoscere il profilo generale dei principali fatti storici e coglierne i tratti peculiari, anche in riferimento alla realtà locale in cui vive l’allievo.
 
@@ -35,9 +30,7 @@
 
 - Sviluppare un'adeguata capacità di esposizione. Sviluppare competenze nella costruzione di linee del tempo e di mappe storiche; acquisire una prima familiarità con una adeguata capacità di verbalizzazione.
 
-
 ## OBIETTIVI SPECIFICI DI APPRENDIMENTO AL TERMINE DELLA CLASSE QUINTA
-
 
 - Comprendere e analizzare i principali eventi storici. Conoscere i principali fatti storici, le loro specificità e le loro differenze in relazione alla realtà italiana ed europea.
 
@@ -53,13 +46,11 @@
 
 - Sviluppare un'adeguata capacità di esposizione. Saper esporre in forma lessicalmente adeguata, oralmente o per iscritto, le proprie conoscenze storiche.
 
-
 ## CONOSCENZE
-
 
 I anno
 
-<!-- pagina 72 del documento (pdf 73) -->
+<!-- pagina 72 (pdf 73) -->
 
 - Le radici della cultura occidentale attraverso alcune grandi narrazioni: p. es. Bibbia, Iliade, Odissea, Eneide (in forma molto semplificata).
 
@@ -81,11 +72,7 @@ II anno
 
 L’Italia come sistema ecologico ed ecostorico complesso e frutto della storia.
 
-La nascita dell’Italia: da molti Stati regionali una sola nazione libera e indipendente.
-
-Mameli e l’inno nazionale (spiegazione del contenuto), poesie e canti del Risorgimento.
-
-Racconti del Risorgimento (p. es.: gli incarcerati nello Spielberg, le cinque giornate di Milano, i martiri di Belfiore, “La piccola vedetta lombarda”, Anita Garibaldi, i Mille).
+La nascita dell’Italia: da molti Stati regionali una sola nazione libera e indipendente. Mameli e l’inno nazionale (spiegazione del contenuto), poesie e canti del Risorgimento. Racconti del Risorgimento (p. es.: gli incarcerati nello Spielberg, le cinque giornate di Milano, i martiri di Belfiore, “La piccola vedetta lombarda”, Anita Garibaldi, i Mille).
 
 - Monarchia o Repubblica: due modelli politici (spiegati in modo elementare).
 
@@ -105,9 +92,7 @@ III anno
 
 La comparsa dell’uomo sulla terra.
 
-Le fasi iniziali della civilizzazione: dall’età della pietra alla rivoluzione neolitica.
-
-La nascita e l’importanza della scrittura.
+Le fasi iniziali della civilizzazione: dall’età della pietra alla rivoluzione neolitica. La nascita e l’importanza della scrittura.
 
 Le civiltà dell’antichità nel Mediterraneo e nel Vicino Oriente.
 
@@ -139,7 +124,7 @@ IV anno
 
 - L’eredità di Roma: lingua e diritto; urbanizzazione e strutture territoriali.
 
-<!-- pagina 73 del documento (pdf 74) -->
+<!-- pagina 73 (pdf 74) -->
 
 V anno
 

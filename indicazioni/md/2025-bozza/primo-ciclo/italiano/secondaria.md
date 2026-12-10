@@ -1,15 +1,12 @@
-# Italiano – SCUOLA SECONDARIA DI PRIMO GRADO
+# Italiano – Scuola secondaria di primo grado
 
-> **BOZZA – non è il testo ufficiale.** Fonte: `indicazioni/originali/Nuove indicazioni 2025 - bozza marzo 2025.pdf`, “Nuove Indicazioni 2025 – Materiali per il dibattito pubblico” (marzo 2025), pagine 36–47. Conversione automatica: prima di citare un obiettivo, confrontalo con il PDF e con il testo del D.M. 221/2025.
+> Fonte: `indicazioni/originali/Nuove indicazioni 2025 - bozza marzo 2025.pdf`, Nuove Indicazioni 2025 – Materiali per il dibattito pubblico (marzo 2025), pagine 41–47. **BOZZA superata dal testo definitivo 2025: non citare.** Conservata solo come confronto. Conversione automatica: per citare un obiettivo copia il testo da qui e controllalo sul PDF.
 
-<!-- pagina 41 del documento (pdf 42) -->
+<!-- pagina 41 (pdf 42) -->
 
 ## SCUOLA SECONDARIA DI PRIMO GRADO
 
-
-
 ## COMPETENZE ATTESE AL TERMINE DELLA CLASSE TERZA
-
 
 Lingua e Letteratura
 
@@ -25,9 +22,7 @@ Lingua e Letteratura
 
 - Adoperare i testi. Saper parlare con gli altri di un testo dopo averlo letto, non solo mettendolo in relazione con la propria esperienza di vita ma anche apprezzandone l’apertura nei confronti del mondo, delle esperienze altrui, delle culture diverse dalla propria.
 
-
 ## OBIETTIVI SPECIFICI DI APPRENDIMENTO AL TERMINE DELLA CLASSE TERZA
-
 
 Lingua e letteratura
 
@@ -41,21 +36,17 @@ Lingua e letteratura
 
 - Scrivere. Saper organizzare le informazioni su un dato argomento in liste, mappe, scalette; rispettare le
 
-<!-- pagina 42 del documento (pdf 43) -->
+<!-- pagina 42 (pdf 43) -->
 
 convenzioni grafiche correnti nella redazione di testi scritti (rispetto dei margini, dell’impaginazione, dei titoli); saper scrivere testi argomentativi e creativi in maniera corretta sotto il profilo ortografico, morfosintattico e lessicale, adoperando sia carta e penna sia i programmi di videoscrittura; saper riassumere per iscritto un testo argomentativo o creativo di media lunghezza, per esempio un articolo di giornale; saper adoperare, nei propri testi, parti di testi prodotti da altri sotto forma di citazione esplicita o di parafrasi.
 
 - Analizzare. Maturare la capacità di riconoscere le caratteristiche dei diversi generi letterari e le peculiarità del linguaggio letterario, in versi e in prosa.
 
-
 ## CONOSCENZE
-
 
 Lingua
 
-Non andrà trascurata l’oralità. L’allievo saprà ascoltare testi prodotti da altri, anche trasmessi dai media, riconoscendone scopo, argomento, informazioni principali e punto di vista dell’emittente; dovrà essere in grado di intervenire in una conversazione o in una discussione rispettando tempi e turni di parola e fornendo un contributo, applicando anche tecniche di supporto alla comprensione (prendere appunti, costruire brevi frasi riassuntive, adoperare segni convenzionali). La lettura, con pause e intonazioni adatte a evidenziare lo sviluppo del testo, dovrà essere ormai un’abilità acquisita. Nella scuola, la lettura ad alta voce è pratica prevalente, ma non si deve trascurare l’importanza della lettura mentale o silenziosa finalizzata alla comprensione profonda del testo proposto. Sempre più importanza acquisisce la capacità di leggere grafici o pagine web con dati e statistiche, rispondendo a test e a batterie di domande utilizzando un tempo prestabilito. Nella scrittura, l’allievo imparerà: a conoscere e applicare le procedure di ideazione, pianificazione, stesura e revisione del testo; a servirsi di strumenti per l’organizzazione delle idee (mappe, scalette); a utilizzare strumenti per la revisione in vista della stesura definitiva; a rispettare le convenzioni grafiche. Potrà essere chiamato a scrivere testi di tipo diverso (riassuntivo, narrativo, descrittivo, espositivo, regolativo, con l’aggiunta di semplici elementi argomentativi), che devono sempre essere corretti dal punto di vista morfosintattico, lessicale, ortografico, e devono cercare di essere il più possibile coerenti e coesi, adeguati allo scopo e alla destinazione. Lo studente imparerà a utilizzare nei propri elaborati, sotto forma di citazione esplicita e/o di parafrasi, parti di testi prodotti da altri e tratti da fonti diverse. Imparerà la differenza tra la citazione delle opinioni e dei documenti altrui e l’uso subdolo, non dichiarato, delle fonti. Si allenerà a scrivere riassunti e sintesi, anche sotto forma di schemi, in riferimento a testi ascoltati o letti.
-
-Sarà avviato lo studio della lingua attraverso la riflessione condotta con la grammatica, senza trasformarla in un’ossessione per la norma, calandola nella concretezza e realtà dei testi, e cogliendo il valore e il significato delle convenzioni maggioritarie e largamente acquisite nella comunità scrivente e parlante, addestrando alla padronanza anche dei registri formali, soprattutto per non lasciare credere che esistano solo la comunicazione familiare o la comunicazione quotidiana nella forma più libera e disinvolta.
+Non andrà trascurata l’oralità. L’allievo saprà ascoltare testi prodotti da altri, anche trasmessi dai media, riconoscendone scopo, argomento, informazioni principali e punto di vista dell’emittente; dovrà essere in grado di intervenire in una conversazione o in una discussione rispettando tempi e turni di parola e fornendo un contributo, applicando anche tecniche di supporto alla comprensione (prendere appunti, costruire brevi frasi riassuntive, adoperare segni convenzionali). La lettura, con pause e intonazioni adatte a evidenziare lo sviluppo del testo, dovrà essere ormai un’abilità acquisita. Nella scuola, la lettura ad alta voce è pratica prevalente, ma non si deve trascurare l’importanza della lettura mentale o silenziosa finalizzata alla comprensione profonda del testo proposto. Sempre più importanza acquisisce la capacità di leggere grafici o pagine web con dati e statistiche, rispondendo a test e a batterie di domande utilizzando un tempo prestabilito. Nella scrittura, l’allievo imparerà: a conoscere e applicare le procedure di ideazione, pianificazione, stesura e revisione del testo; a servirsi di strumenti per l’organizzazione delle idee (mappe, scalette); a utilizzare strumenti per la revisione in vista della stesura definitiva; a rispettare le convenzioni grafiche. Potrà essere chiamato a scrivere testi di tipo diverso (riassuntivo, narrativo, descrittivo, espositivo, regolativo, con l’aggiunta di semplici elementi argomentativi), che devono sempre essere corretti dal punto di vista morfosintattico, lessicale, ortografico, e devono cercare di essere il più possibile coerenti e coesi, adeguati allo scopo e alla destinazione. Lo studente imparerà a utilizzare nei propri elaborati, sotto forma di citazione esplicita e/o di parafrasi, parti di testi prodotti da altri e tratti da fonti diverse. Imparerà la differenza tra la citazione delle opinioni e dei documenti altrui e l’uso subdolo, non dichiarato, delle fonti. Si allenerà a scrivere riassunti e sintesi, anche sotto forma di schemi, in riferimento a testi ascoltati o letti. Sarà avviato lo studio della lingua attraverso la riflessione condotta con la grammatica, senza trasformarla in un’ossessione per la norma, calandola nella concretezza e realtà dei testi, e cogliendo il valore e il significato delle convenzioni maggioritarie e largamente acquisite nella comunità scrivente e parlante, addestrando alla padronanza anche dei registri formali, soprattutto per non lasciare credere che esistano solo la comunicazione familiare o la comunicazione quotidiana nella forma più libera e disinvolta.
 
 Letteratura
 
@@ -65,7 +56,7 @@ Nella scuola secondaria di primo grado l’impegno principale seguita ad essere 
 
 Per far sì che gli studenti capiscano che la letteratura (e in generale la buona scrittura) non è solo una materia
 
-<!-- pagina 43 del documento (pdf 44) -->
+<!-- pagina 43 (pdf 44) -->
 
 scolastica ma una pratica viva e vitale, può essere utile organizzare incontri con autori e autrici di libri adatti alla loro età, incontri gestiti dagli studenti stessi secondo la modalità della presentazione e dell’intervista. Naturalmente, a fronte di una materia virtualmente sconfinata, occorre che l’insegnante selezioni di anno in anno percorsi che contemplino un numero limitato di testi e autori scelti tra quelli che si suppone possano interessare gli studenti: soprattutto a questo stadio dell’istruzione bisogna evitare il feticcio della ‘infarinatura’. Tra gli undici e i quattordici anni è giusto leggere liberamente, felicemente, senza preoccuparsi di un fantomatico canone, e senza curarsi della storia letteraria. L’allenamento alla lettura già avviato alla scuola primaria proseguirà dunque con la lettura integrale di almeno tre libri all’anno, restando fermo il proposito di migliorare la padronanza della lingua scritta e parlata e di abituare lo studente alla lettura di testi di buona qualità. Di questi libri – anziché assegnare ‘riassunti a casa’ che verrebbero delegati all’IA – sarà utile parlare in classe, insieme, per esempio chiedendo agli studenti di consigliare o sconsigliare il tale o talaltro libro ai propri compagni, argomentando il proprio parere in maniera chiara ed efficace; oppure incoraggiando racconti alternativi, rielaborazioni, scambi di personaggi e manipolazioni delle trame, o rielaborazioni figurative o in forma di fumetto, anche con strumenti multimediali (ma senza eccessi: la parola, scritta e letta, resta la cosa più importante).
 
@@ -77,13 +68,11 @@ Discernere. Altrettanto importante è cominciare a ragionare sull’attendibilit
 
 Usare la rete. Ancora più importante è imparare a usare bene la rete. Bene, vale a dire in modo da sfruttarla con intelligenza per ricavarne informazioni attendibili e contenuti interessanti. È un compito difficile, perché naturalmente gli studenti usano la rete a tutt’altro scopo, ma è un tentativo che va fatto, e che può avere successo. Dal momento che per lo più ignorano i giornali di carta, vanno indirizzati ai siti dei giornali più autorevoli (dato che imparano almeno una lingua straniera, anche a quelli scritti in quella lingua), e poi guidati nell’uso di siti come RaiPlay o RaiPlayRadio, che contengono moltissimo materiale relativo alla letteratura (interviste agli scrittori, programmi culturali eccetera), o ai data-base più ricchi e interessanti, nonché ai siti che permettono di scaricare audiolibri.
 
-<!-- pagina 44 del documento (pdf 45) -->
+<!-- pagina 44 (pdf 45) -->
 
 Box 1
 
-
 ## ESEMPIO DI MODULO INTERDISCIPLINARE DI APPRENDIMENTO
-
 
 Lingua e letteratura
 
@@ -123,7 +112,7 @@ Arte e tecnologia: gli studenti potranno realizzare personalmente nelle ore di t
 
 - Metodologia laboratoriale: gli studenti lavoreranno a gruppi, come una vera e propria squadra di autori, provando e riprovando idee e soluzioni narrative, dialogando con gli altri, perfezionando il loro prodotto,
 
-<!-- pagina 45 del documento (pdf 46) -->
+<!-- pagina 45 (pdf 46) -->
 
 contribuendo liberamente alla sua realizzazione, senza timore di essere giudicati individualmente. Risultati attesi: al termine dell’unità gli studenti saranno consapevoli di quanto lavoro – di immaginazione, di scrittura – serva per creare un racconto fantasy; avranno affinato la loro capacità di scrittura; avranno imparato a collaborare con gli altri, formulando le proprie opinioni e accogliendo educatamente quelle degli altri.
 
@@ -131,19 +120,15 @@ Requisiti: conoscere almeno alcuni esempi di racconto fantasy (Harry Potter, Il 
 
 Box 2
 
-
 ## SUGGERIMENTI METODOLOGICO-DIDATTICI PER I DOCENTI
-
 
 Lingua e Letteratura
 
-Non è necessario sovraccaricare il discente di nozioni. Meglio un numero limitato di informazioni, ma affrontate con calma e gradualità, con abbondanza di esempi tratti dalla lingua viva e reale, e dall’uso comune. Su questa base di conoscenza naturale della lingua da parte del parlante si inserirà la riflessione metalinguistica e lo studio di nozioni grammaticali descritte con la massima chiarezza.
-
-Lo studio della grammatica riprenderà, approfondendoli, alcuni concetti già presentati in maniera più semplice nella scuola primaria, a cominciare dalla classificazione del lessico e dalla sua organizzazione: l’omonimia e la sinonimia (che, proprio perché non è quasi mai perfetta, introduce un’idea di variazione, che può essere di registro, come nel caso di mamma / madre; geografica, come nel caso di pedalino / calzino; o di stratificazione storica, come nel caso di rimessa / garage / box); i contrari (corrispettivo rovesciato dei sinonimi); i meccanismi di estensione del significato; gli iponimi e gli iperonimi; le espressioni polirematiche e idiomatiche, le parole composte e derivate; l’alterazione delle parole; le parole provenienti da altre lingue (“prestiti”), le parole tecnico-settoriali e il lessico specialistico di specifici campi del sapere. Verranno riprese e approfondite anche le nozioni sulle parti del discorso, già note dalla scuola primaria, ma estendendo la conoscenze già acquisite relativamente a: natura delle vocali e delle consonanti nell’italiano e in altre lingue; pronuncia e grafia dell’italiano; varietà della pronuncia dell’italiano nelle varie regioni del Paese; l’alfabeto con le lettere straniere adottate anche da noi, e il suo uso come strumento di ordinamento delle parole nei vocabolari; la corrispondenza o mancata corrispondenza tra grafia della lingua e pronuncia; la divisione in sillabe e la natura delle sillabe, anche nell’uso metrico-poetico; l’accento tonico e le parole piane, tronche o sdrucciole; le parole atone; l’elisione e il troncamento; i segni di punteggiatura o paragrafematici e il loro funzionamento come indicatori sintattici e logici, e come aiuto per la lettura. Si possono sfruttare in parte i suggerimenti della grammatica valenziale, laddove risultano maggiormente utilizzabili. L’insegnante terrà conto delle riflessioni degli studiosi che negli ultimi anni si sono impegnati nel riesame critico dei concetti tradizionalmente accettati e offerti dalla manualistica (si pensi alle critiche alla definizione di ‘verbo’ inteso come parte del discorso che indica un’‘azione’). Si raccomanda di usare approcci che prendano le mosse dalla ‘grammatica naturale’ del parlante, passando dalla conoscenza grammaticale implicita (che permette a ogni parlante di esprimersi nella propria lingua anche senza avere coscienza delle regole) a quella esplicita, legata a categorie razionali e a categorie descrittive. Non converrà tuttavia sconvolgere troppo la terminologia tradizionale, che viene utilizzata anche per lo studio di altre lingue (europee moderne, ma anche il latino e il greco classico), ma potrà essere indicata caso per caso l’alternativa adeguata agli studi moderni. L’alunno dovrà comunque essere in grado di analizzare un testo assegnando tutte le parole alla loro specifica classe grammaticale.
+Non è necessario sovraccaricare il discente di nozioni. Meglio un numero limitato di informazioni, ma affrontate con calma e gradualità, con abbondanza di esempi tratti dalla lingua viva e reale, e dall’uso comune. Su questa base di conoscenza naturale della lingua da parte del parlante si inserirà la riflessione metalinguistica e lo studio di nozioni grammaticali descritte con la massima chiarezza. Lo studio della grammatica riprenderà, approfondendoli, alcuni concetti già presentati in maniera più semplice nella scuola primaria, a cominciare dalla classificazione del lessico e dalla sua organizzazione: l’omonimia e la sinonimia (che, proprio perché non è quasi mai perfetta, introduce un’idea di variazione, che può essere di registro, come nel caso di mamma / madre; geografica, come nel caso di pedalino / calzino; o di stratificazione storica, come nel caso di rimessa / garage / box); i contrari (corrispettivo rovesciato dei sinonimi); i meccanismi di estensione del significato; gli iponimi e gli iperonimi; le espressioni polirematiche e idiomatiche, le parole composte e derivate; l’alterazione delle parole; le parole provenienti da altre lingue (“prestiti”), le parole tecnico-settoriali e il lessico specialistico di specifici campi del sapere. Verranno riprese e approfondite anche le nozioni sulle parti del discorso, già note dalla scuola primaria, ma estendendo la conoscenze già acquisite relativamente a: natura delle vocali e delle consonanti nell’italiano e in altre lingue; pronuncia e grafia dell’italiano; varietà della pronuncia dell’italiano nelle varie regioni del Paese; l’alfabeto con le lettere straniere adottate anche da noi, e il suo uso come strumento di ordinamento delle parole nei vocabolari; la corrispondenza o mancata corrispondenza tra grafia della lingua e pronuncia; la divisione in sillabe e la natura delle sillabe, anche nell’uso metrico-poetico; l’accento tonico e le parole piane, tronche o sdrucciole; le parole atone; l’elisione e il troncamento; i segni di punteggiatura o paragrafematici e il loro funzionamento come indicatori sintattici e logici, e come aiuto per la lettura. Si possono sfruttare in parte i suggerimenti della grammatica valenziale, laddove risultano maggiormente utilizzabili. L’insegnante terrà conto delle riflessioni degli studiosi che negli ultimi anni si sono impegnati nel riesame critico dei concetti tradizionalmente accettati e offerti dalla manualistica (si pensi alle critiche alla definizione di ‘verbo’ inteso come parte del discorso che indica un’‘azione’). Si raccomanda di usare approcci che prendano le mosse dalla ‘grammatica naturale’ del parlante, passando dalla conoscenza grammaticale implicita (che permette a ogni parlante di esprimersi nella propria lingua anche senza avere coscienza delle regole) a quella esplicita, legata a categorie razionali e a categorie descrittive. Non converrà tuttavia sconvolgere troppo la terminologia tradizionale, che viene utilizzata anche per lo studio di altre lingue (europee moderne, ma anche il latino e il greco classico), ma potrà essere indicata caso per caso l’alternativa adeguata agli studi moderni. L’alunno dovrà comunque essere in grado di analizzare un testo assegnando tutte le parole alla loro specifica classe grammaticale.
 
 Speciale cura sarà dedicata all’arricchimento del lessico, mostrando la ricchezza complessiva dell’italiano, e come ogni parlante, a seconda del proprio grado di scolarità e di cultura, possieda solo una parte delle molte parole disponibili. Si potrà far vedere che più parole possono essere accostate dando vita a significati che vanno al di là del senso originale delle parole utilizzate (“vedere nero” non significa guardare in una stanza buia, ma ‘essere pessimisti’), che esistono parole proprie del patrimonio naturale e storico della lingua
 
-<!-- pagina 46 del documento (pdf 47) -->
+<!-- pagina 46 (pdf 47) -->
 
 risalente al latino, e altre parole che arrivano dall’estero, anche da luoghi lontani. Questa sarà appunto l’occasione per parlare della lingua latina, da cui l’italiano ha avuto origine, ma da cui derivano anche molte parole inglesi. Potranno essere sviluppati utili esercizi di confronto, in cui il rapporto tra italiano e latino sarà utilizzato per arricchire il lessico degli studenti e per avviare alla comprensione delle etimologie, di cui lo studente trova documentazione anche in un qualunque vocabolario dell’uso. Lo studio del lessico darà l’idea della varietà e della stratificazione della lingua, e anche offrirà l’occasione per illustrare attraverso esempi concreti la sua origine e formazione (provenienze non solo dal latino ma anche dall’arabo, da altre lingue moderne europee, da lingue esotiche).
 
@@ -151,27 +136,21 @@ L’analisi logica, che ha origine nel XVIII secolo ed è stata denominata così
 
 Nell’assegnare allo studente la redazione di testi scritti sarà bene stabilirne in anticipo le dimensioni, in modo da allenare lo scrivente al controllo della lunghezza del proprio elaborato, per sviluppare il controllo sul flusso della scrittura e favorire l’autocontrollo, insegnando la differenza tra testi brevi, medi e lunghi, in base alle finalità della comunicazione. La scrittura manuale dovrà essere favorita e utilizzata, senza imporre un modello grafico troppo vincolante, ma richiamando alle esigenze di necessaria chiarezza. Potrà essere anche usata la scrittura da tastiera, illustrando anzi le sue varietà e possibilità, la ricchezza dei caratteri offerti, ma non dovrà mai essere abbandonata la scrittura manuale, di cui sono noti i vantaggi come educazione al controllo del movimento e come insostituibile strumento cognitivo.
 
-Occorrerà dedicare molto tempo alla lettura ad alta voce, sia fatta dall’insegnante sia fatta in gruppo (o in cerchio) da parte degli studenti: leggere insieme è un buon modo per condividere un’esperienza diversa dal gioco, e la lettura può naturalmente favorire l’ampliamento del patrimonio lessicale: si isolano le parole nuove, le si definisce, eventualmente le si scrive su un cartellone che resta sempre visibile in classe, per aiutare la memorizzazione. Non devono essere per forza testi soltanto verbali. Si può migliorare la scrittura anche attraverso vignette, albi illustrati, silent book, fumetti che inducano a riflettere sul rapporto testoimmagine: così che le immagini, quando ci sono, non diventino l’unico elemento che cattura l’attenzione degli studenti. Dato poi che, al loro ingresso a scuola, essi hanno già familiarità con la rete e il digitale, sarà opportuno che nelle ore di italiano questa familiarità si arricchisca e si affini, e che insomma gli studenti imparino a considerare la rete e il digitale come strumenti non solo di gioco ma anche di apprendimento e informazione, attraverso l’esplorazione di siti (o la lettura di testi) adatti alla loro età.
-
-Quanto al tipo di lavoro da fare sui testi letti in classe, sarà bene non sollecitare, in lettori così inesperti, ‘analisi del testo’ che riuscirebbero velleitarie. Gli strumenti della narratologia possono essere interessanti, ma prima di ogni altra cosa deve venire una lettura libera, partecipe, persino appassionata dei testi. A questo scopo, è utile chiedere agli studenti di riflettere sul carattere dei personaggi che via via s’incontrano nel racconto, sugli snodi della trama, sulla plausibilità della storia: non nel corso di un’interrogazione ma in una libera discussione, non sottoposta a verifiche o valutazioni (nella libertà è compresa la facoltà di dire sciocchezze). Dopo la lettura e la discussione sarà possibile richiamare l’attenzione degli studenti sui più semplici ma efficaci espedienti stilistici: rime, allitterazioni, parallelismi, onomatopee, metafore, similitudini – in modo che l’istruzione relativa alle figure retoriche segua, e non preceda, la lettura dei testi, e aderisca alle caratteristiche che i testi via via presentano.
+Occorrerà dedicare molto tempo alla lettura ad alta voce, sia fatta dall’insegnante sia fatta in gruppo (o in cerchio) da parte degli studenti: leggere insieme è un buon modo per condividere un’esperienza diversa dal gioco, e la lettura può naturalmente favorire l’ampliamento del patrimonio lessicale: si isolano le parole nuove, le si definisce, eventualmente le si scrive su un cartellone che resta sempre visibile in classe, per aiutare la memorizzazione. Non devono essere per forza testi soltanto verbali. Si può migliorare la scrittura anche attraverso vignette, albi illustrati, silent book, fumetti che inducano a riflettere sul rapporto testoimmagine: così che le immagini, quando ci sono, non diventino l’unico elemento che cattura l’attenzione degli studenti. Dato poi che, al loro ingresso a scuola, essi hanno già familiarità con la rete e il digitale, sarà opportuno che nelle ore di italiano questa familiarità si arricchisca e si affini, e che insomma gli studenti imparino a considerare la rete e il digitale come strumenti non solo di gioco ma anche di apprendimento e informazione, attraverso l’esplorazione di siti (o la lettura di testi) adatti alla loro età. Quanto al tipo di lavoro da fare sui testi letti in classe, sarà bene non sollecitare, in lettori così inesperti, ‘analisi del testo’ che riuscirebbero velleitarie. Gli strumenti della narratologia possono essere interessanti, ma prima di ogni altra cosa deve venire una lettura libera, partecipe, persino appassionata dei testi. A questo scopo, è utile chiedere agli studenti di riflettere sul carattere dei personaggi che via via s’incontrano nel racconto, sugli snodi della trama, sulla plausibilità della storia: non nel corso di un’interrogazione ma in una libera discussione, non sottoposta a verifiche o valutazioni (nella libertà è compresa la facoltà di dire sciocchezze). Dopo la lettura e la discussione sarà possibile richiamare l’attenzione degli studenti sui più semplici ma efficaci espedienti stilistici: rime, allitterazioni, parallelismi, onomatopee, metafore, similitudini – in modo che l’istruzione relativa alle figure retoriche segua, e non preceda, la lettura dei testi, e aderisca alle caratteristiche che i testi via via presentano.
 
 Quanto agli esercizi a casa, di nuovo andranno evitati, o centellinati, gli esercizi che chiamino in causa la nomenclatura narratologica. Meglio assegnare esercizi di scrittura più libera, prendendo spunto da uno dei testi letti in classe, o da un aspetto interessante di un testo (un personaggio, una battuta di dialogo, la descrizione di un luogo); meglio anche, sempre, chiedere agli studenti (in classe o a casa) di riassumere un testo lungo in un numero prefissato di battute, oppure di assegnare a un testo un titolo che sia insieme informativo ed efficace dal punto di vista comunicativo.
 
-<!-- pagina 47 del documento (pdf 48) -->
+<!-- pagina 47 (pdf 48) -->
 
 Box 3
 
-
 ## SUGGERIMENTI DI POSSIBILI IBRIDAZIONI TECNOLOGICHE
-
 
 Lingua e letteratura
 
 La lettura in rete dei testi offerti da siti adatti all’età dei ragazzi e garantiti nella qualità può servire per perfezionare la conoscenza dei testi multimediali e per mostrare ai ragazzi come la rete offra straordinarie occasioni di arricchimento, e non solo esempi del degrado in cui può cadere chi vi si muova da solo e senza esperienza. Sarà approfondito il rapporto tra parola, immagine, fotografia, filmato, confrontando la rete con i libri a stampa e i giornali, anche per svelare il funzionamento delle false informazioni e delle manipolazioni.
 
-Potranno essere utilizzati a scopo dimostrativo gli strumenti di correzione grammaticale automatica dei programmi di scrittura forniti ampiamente dalla scrittura elettronica (evidenziandone anche i limiti). Potranno essere messi alla prova i programmi che offrono la scrittura automatica sotto dettatura, non nascondendone i limiti, e anzi verificando gli eventuali errori commessi dalla macchina.
-
-Si potrà sperimentare la scrittura manuale su supporto elettronico.
+Potranno essere utilizzati a scopo dimostrativo gli strumenti di correzione grammaticale automatica dei programmi di scrittura forniti ampiamente dalla scrittura elettronica (evidenziandone anche i limiti). Potranno essere messi alla prova i programmi che offrono la scrittura automatica sotto dettatura, non nascondendone i limiti, e anzi verificando gli eventuali errori commessi dalla macchina. Si potrà sperimentare la scrittura manuale su supporto elettronico.
 
 Al lavoro sui testi potranno essere utilmente integrare le fonti audiovisive attraverso la LIM, la touchboard e i device degli studenti, che hanno in genere una buona confidenza con gli strumenti tecnologici, e apprezzano l’ibridazione tra libro e schermo. In rete si trovano facilmente audiolibri e racconti per immagini che possono affiancare la lettura del testo scritto.
 

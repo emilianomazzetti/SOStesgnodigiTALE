@@ -1,16 +1,13 @@
-# Geografia – SCUOLA PRIMARIA
+# Geografia – Scuola primaria
 
-> **BOZZA – non è il testo ufficiale.** Fonte: `indicazioni/originali/Nuove indicazioni 2025 - bozza marzo 2025.pdf`, “Nuove Indicazioni 2025 – Materiali per il dibattito pubblico” (marzo 2025), pagine 78–86. Conversione automatica: prima di citare un obiettivo, confrontalo con il PDF e con il testo del D.M. 221/2025.
+> Fonte: `indicazioni/originali/Nuove indicazioni 2025 - bozza marzo 2025.pdf`, Nuove Indicazioni 2025 – Materiali per il dibattito pubblico (marzo 2025), pagine 80–82. **BOZZA superata dal testo definitivo 2025: non citare.** Conservata solo come confronto. Conversione automatica: per citare un obiettivo copia il testo da qui e controllalo sul PDF.
 
-<!-- pagina 80 del documento (pdf 81) -->
+<!-- pagina 80 (pdf 81) -->
 
 ## SCUOLA PRIMARIA
 
-
-
 ## COMPETENZE ATTESE AL TERMINE DELLA CLASSE QUINTA
 
-
 •
 
 •
@@ -27,17 +24,13 @@
 
 •
 
-Esplorare l’ambiente con curiosità. Approcciare l’ambiente circostante con apertura mentale,
-
-individuandone gli elementi significativi.
+Esplorare l’ambiente con curiosità. Approcciare l’ambiente circostante con apertura mentale, individuandone gli elementi significativi.
 
 Orientarsi nello spazio vissuto e nello spazio geografico. Utilizzare punti di riferimento occasionali e fissi, indicatori topologici, punti cardinali, bussola e carte per denominare e comprendere funzioni e regole degli spazi vissuti e degli spazi geografici.
 
 Rappresentare e comunicare gli spazi. Rappresentare e comunicare i luoghi vissuti ed esplorati, utilizzando disegni, testi e rappresentazioni cartografiche semplificate.
 
-Comprendere gli spazi quotidiani. Riconoscere funzioni, valori e criticità degli spazi.
-
-Descrivere il paesaggio. Analizzare aspetti fisici e antropici del territorio attraverso fonti diverse (carte geografiche, immagini, osservazioni dirette e indirette).
+Comprendere gli spazi quotidiani. Riconoscere funzioni, valori e criticità degli spazi. Descrivere il paesaggio. Analizzare aspetti fisici e antropici del territorio attraverso fonti diverse (carte geografiche, immagini, osservazioni dirette e indirette).
 
 Percepire e rappresentare il senso del luogo. Comprendere e comunicare il legame con gli spazi vissuti, immaginando e progettando interventi per la comunità.
 
@@ -45,9 +38,7 @@ Leggere e interpretare il paesaggio. Individuare elementi chiave di un territori
 
 Descrivere il pianeta e le sue regioni. Localizzare e descrivere regioni fisiche, storiche e politiche a scala locale, nazionale e globale.
 
-
 ## OBIETTIVI SPECIFICI DI APPRENDIMENTO AL TERMINE DELLA CLASSE TERZA
-
 
 Orientamento
 
@@ -59,7 +50,7 @@ Orientamento
 
 Linguaggio
 
-<!-- pagina 81 del documento (pdf 82) -->
+<!-- pagina 81 (pdf 82) -->
 
 •
 
@@ -97,9 +88,7 @@ Organizzazione regionale
 
 - Saper localizzare la posizione dell’Italia in relazione all’Europa e al Mediterraneo.
 
-
 ## OBIETTIVI SPECIFICI DI APPRENDIMENTO AL TERMINE DELLA CLASSE QUINTA
-
 
 Orientamento
 
@@ -125,7 +114,7 @@ Relazioni e dinamiche
 
 - Riflettere sui legami tra ambiente e affetti: riflettere sui legami affettivi che collegano le persone agli spazi
 
-<!-- pagina 82 del documento (pdf 83) -->
+<!-- pagina 82 (pdf 83) -->
 
 •
 
@@ -133,9 +122,7 @@ Relazioni e dinamiche
 
 •
 
-vissuti, esprimendo le emozioni attraverso disegni che rappresentano quanto rilevato.
-
-Riconoscere gli effetti del cambiamento climatico, con particolare attenzione all’ambiente e al territorio italiano.
+vissuti, esprimendo le emozioni attraverso disegni che rappresentano quanto rilevato. Riconoscere gli effetti del cambiamento climatico, con particolare attenzione all’ambiente e al territorio italiano.
 
 Conoscere alcuni aspetti della popolazione, compreso il fenomeno migratorio, con particolare attenzione al contesto locale e italiano.
 
@@ -147,9 +134,7 @@ Organizzazione regionale
 
 - Conoscere, localizzare e descrivere aspetti fisici, antropici e culturali del proprio territorio, dell’Italia e, in modo semplificato e generale, dell’Europa e del mondo.
 
-
 ## CONOSCENZE
-
 
 •
 

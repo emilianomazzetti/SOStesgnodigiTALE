@@ -1,15 +1,12 @@
-# Scienze – SCUOLA PRIMARIA
+# Scienze – Scuola primaria
 
-> **BOZZA – non è il testo ufficiale.** Fonte: `indicazioni/originali/Nuove indicazioni 2025 - bozza marzo 2025.pdf`, “Nuove Indicazioni 2025 – Materiali per il dibattito pubblico” (marzo 2025), pagine 108–115. Conversione automatica: prima di citare un obiettivo, confrontalo con il PDF e con il testo del D.M. 221/2025.
+> Fonte: `indicazioni/originali/Nuove indicazioni 2025 - bozza marzo 2025.pdf`, Nuove Indicazioni 2025 – Materiali per il dibattito pubblico (marzo 2025), pagine 109–111. **BOZZA superata dal testo definitivo 2025: non citare.** Conservata solo come confronto. Conversione automatica: per citare un obiettivo copia il testo da qui e controllalo sul PDF.
 
-<!-- pagina 109 del documento (pdf 110) -->
+<!-- pagina 109 (pdf 110) -->
 
 ## SCUOLA PRIMARIA
 
-
-
 ## COMPETENZE ATTESE AL TERMINE DELLA CLASSE QUINTA
-
 
 •
 
@@ -29,19 +26,11 @@
 
 Osservare il mondo con curiosità formulando domande e cercando spiegazioni per quello che si osserva. Esplorare i fenomeni individuando relazioni fra grandezze misurabili.
 
-Illustrare i fenomeni e le relative spiegazioni utilizzando un linguaggio appropriato.
-
-Riconoscere l'equilibrio negli ecosistemi e l'esistenza di interazioni fra uomo e ambiente.
-
-Riconoscere le principali caratteristiche e i modi di vivere di organismi vegetali e animali.
-
-Riconosce le parti del corpo umano nei suoi diversi organi e apparati.
+Illustrare i fenomeni e le relative spiegazioni utilizzando un linguaggio appropriato. Riconoscere l'equilibrio negli ecosistemi e l'esistenza di interazioni fra uomo e ambiente. Riconoscere le principali caratteristiche e i modi di vivere di organismi vegetali e animali. Riconosce le parti del corpo umano nei suoi diversi organi e apparati.
 
 Matura un approccio di cura verso l’ambiente a partire dall’aula per arrivare a quello naturale. Sviluppa abitudini alimentari e stili di vita sani e rispettosi della propria salute.
 
-
 ## OBIETTIVI SPECIFICI DI APPRENDIMENTO AL TERMINE DELLA CLASSE TERZA
-
 
 Esplorare e osservare il mondo naturale
 
@@ -71,7 +60,7 @@ Esperimenti sui movimenti, forze e fenomeni fisici
 
 - Sperimentare la gravità facendo cadere oggetti di forma e materiali diversi e confrontandone le velocità di caduta. Misurare e confrontare la massa e la densità di diversi materiali immergendoli in acqua e osservando il galleggiamento.
 
-<!-- pagina 110 del documento (pdf 111) -->
+<!-- pagina 110 (pdf 111) -->
 
 •
 
@@ -89,17 +78,13 @@ Esseri viventi e corpo umano
 
 - Riconoscere le parti principali del corpo umano, con particolare attenzione agli organi di senso e alla loro funzione nella percezione dell’ambiente.
 
-- Sviluppare abitudini alimentari e stili di vita sani e rispettosi della propria salute.
-
-Consapevolezza ambientale e impatto della scienza
+- Sviluppare abitudini alimentari e stili di vita sani e rispettosi della propria salute. Consapevolezza ambientale e impatto della scienza
 
 - Riflettere su come le proprie azioni influenzano l’ambiente, riconoscendo l’importanza di comportamenti responsabili a scuola e nella natura per la tutela degli ecosistemi.
 
 - Discutere come alcune scoperte scientifiche hanno migliorato la vita quotidiana (es. l’importanza dell’igiene, l’uso dell’elettricità).
 
-
 ## OBIETTIVI SPECIFICI DI APPRENDIMENTO AL TERMINE DELLA CLASSE QUINTA
-
 
 Esplorare e osservare il mondo naturale
 
@@ -127,7 +112,7 @@ Esplorazione sensoriale dei principi fisici
 
 - Collegare la misura della temperatura, le vibrazioni, e le proprietà della luce alle percezioni sensoriali, ad es. confrontando la temperatura di oggetti percepiti freddi o caldi al tatto, ragionando sulle caratteristiche dei suoni prodotti da strumenti musicali o da materiali diversi (corde tese, bicchieri con quantità d’acqua differenti), o ragionando sulla propagazione della luce attraverso un forellino e attraverso una lente e sulla
 
-<!-- pagina 111 del documento (pdf 112) -->
+<!-- pagina 111 (pdf 112) -->
 
 scomposizione della luce con un prisma.
 
@@ -143,9 +128,7 @@ Interconnessioni tra Scienza, Arte e Società
 
 - Riconoscere il ruolo della scienza nella società, approfondendo le invenzioni scientifiche che hanno cambiato la storia (come la scoperta dell’elettricità o la teoria dell’evoluzione) e discutendo come la scienza influisce su tecnologia, medicina e ambiente.
 
-
 ## CONOSCENZE
-
 
 •
 
