@@ -7,7 +7,6 @@
   <body>
     <outline text="Blog didattici" title="Blog didattici">
       <outline type="rss" text="Maestro Alberto" title="Maestro Alberto" xmlUrl="https://www.maestroalberto.it/feed/" htmlUrl="https://www.maestroalberto.it/"/>
-      <outline type="rss" text="Blog di Davide Moreno" title="Blog di Davide Moreno" xmlUrl="https://www.davidemoreno.it/feed/" htmlUrl="https://www.davidemoreno.it/blog/"/>
       <outline type="rss" text="Ditch That Textbook (Matt Miller)" title="Ditch That Textbook (Matt Miller)" xmlUrl="https://ditchthattextbook.com/feed/" htmlUrl="https://ditchthattextbook.com/"/>
       <outline type="rss" text="Control Alt Achieve (Eric Curts)" title="Control Alt Achieve (Eric Curts)" xmlUrl="https://www.controlaltachieve.com/feeds/posts/default?alt=rss" htmlUrl="https://www.controlaltachieve.com/"/>
       <outline type="rss" text="Cult of Pedagogy (Jennifer Gonzalez)" title="Cult of Pedagogy (Jennifer Gonzalez)" xmlUrl="https://www.cultofpedagogy.com/feed/" htmlUrl="https://www.cultofpedagogy.com/"/>
@@ -19,7 +18,6 @@
       <outline type="rss" text="Joscha Falck" title="Joscha Falck" xmlUrl="https://joschafalck.de/feed/" htmlUrl="https://joschafalck.de/"/>
       <outline type="rss" text="Fight Teacher (現役教員の実践ブログ)" title="Fight Teacher (現役教員の実践ブログ)" xmlUrl="https://fight-teacher.com/feed/" htmlUrl="https://fight-teacher.com/"/>
       <outline type="rss" text="Digi-HAMK Blog" title="Digi-HAMK Blog" xmlUrl="https://blog.hamk.fi/digi-hamk/feed/" htmlUrl="https://blog.hamk.fi/digi-hamk/"/>
-      <outline type="rss" text="Utdanningsnytt" title="Utdanningsnytt" xmlUrl="https://www.utdanningsnytt.no/rss" htmlUrl="https://www.utdanningsnytt.no/"/>
     </outline>
   </body>
 </opml>
