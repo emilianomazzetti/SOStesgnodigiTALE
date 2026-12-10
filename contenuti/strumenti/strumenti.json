@@ -1,0 +1,1520 @@
+[
+ {
+  "id": "educaplay",
+  "nome": "Educaplay",
+  "url": "https://www.educaplay.com/",
+  "categoria": "quiz",
+  "cosa_e": "Generatore di attività interattive online.",
+  "cosa_fa": "Crea cruciverba, abbinamenti, mappe da completare e quiz da giocare a schermo.",
+  "uso_in_classe": "Il docente prepara un'attività sul lessico del tema e la proietta alla LIM per giocare insieme.",
+  "idee_inclusione": "Abbinamenti con immagini e ascolto: utili a chi legge con fatica.",
+  "ordini": [
+   "primaria",
+   "secondaria"
+  ],
+  "uso": [
+   "docente-crea",
+   "alunni-usano",
+   "lim"
+  ],
+  "account_alunni": "non-verificato",
+  "costo": "freemium",
+  "lingua_italiano": "parziale",
+  "note_privacy": "Usare solo con l'account del docente: niente nomi, foto o dati degli alunni.",
+  "verificato": false
+ },
+ {
+  "id": "flippity",
+  "nome": "Flippity",
+  "url": "https://www.flippity.net/eLearning.htm",
+  "categoria": "quiz",
+  "cosa_e": "Modelli che trasformano un foglio di calcolo in attività.",
+  "cosa_fa": "Dal foglio compilato produce flashcard, quiz, giochi di memoria e altro.",
+  "uso_in_classe": "Il docente scrive le coppie parola-definizione nel foglio e ottiene subito carte da ripassare.",
+  "idee_inclusione": "Carte con poche parole per volta, ripetibili senza limite di tempo.",
+  "ordini": [
+   "primaria",
+   "secondaria"
+  ],
+  "uso": [
+   "docente-crea",
+   "alunni-usano",
+   "lim"
+  ],
+  "account_alunni": "non-verificato",
+  "costo": "gratuito",
+  "lingua_italiano": "parziale",
+  "note_privacy": "Usare solo con l'account del docente: niente nomi, foto o dati degli alunni. Richiede un foglio di calcolo di Google.",
+  "verificato": false
+ },
+ {
+  "id": "learningapps",
+  "nome": "LearningApps",
+  "url": "https://learningapps.org/",
+  "categoria": "quiz",
+  "cosa_e": "Raccolta di piccoli esercizi interattivi, creabili e riutilizzabili.",
+  "cosa_fa": "Offre modelli (abbina, ordina, cruciverba, quiz) e un archivio di attività già fatte.",
+  "uso_in_classe": "Si sceglie o si adatta un'attività dell'archivio e la si incorpora o la si propone via link.",
+  "idee_inclusione": "Esercizi di abbinamento e ordinamento con immagini, adatti a molti livelli.",
+  "ordini": [
+   "infanzia",
+   "primaria",
+   "secondaria"
+  ],
+  "uso": [
+   "docente-crea",
+   "alunni-usano",
+   "lim"
+  ],
+  "account_alunni": "non-verificato",
+  "costo": "gratuito",
+  "lingua_italiano": "si",
+  "note_privacy": "Usare solo con l'account del docente: niente nomi, foto o dati degli alunni. Per le attività degli alunni basta il link, senza registrazione.",
+  "verificato": false
+ },
+ {
+  "id": "quiz-com",
+  "nome": "Quiz.com",
+  "url": "https://quiz.com/",
+  "categoria": "quiz",
+  "cosa_e": "Piattaforma di quiz a squadre o individuali.",
+  "cosa_fa": "Permette di creare quiz e di giocarli in classe con i dispositivi.",
+  "uso_in_classe": "Ripasso a fine unità: il docente conduce, gli alunni rispondono dal proprio dispositivo.",
+  "idee_inclusione": "Quiz con immagini e poche opzioni; disattivare la gara a punti per evitare confronti.",
+  "ordini": [
+   "primaria",
+   "secondaria"
+  ],
+  "uso": [
+   "docente-crea",
+   "alunni-usano",
+   "lim"
+  ],
+  "account_alunni": "non-verificato",
+  "costo": "freemium",
+  "lingua_italiano": "non-verificato",
+  "note_privacy": "Gli alunni giocano con un nome a scelta: indicare nickname di fantasia. Verificare l'informativa privacy prima dell'uso con minori.",
+  "verificato": false
+ },
+ {
+  "id": "factile",
+  "nome": "Factile",
+  "url": "https://www.playfactile.com/",
+  "categoria": "quiz",
+  "cosa_e": "Tabellone di domande in stile gioco a quiz televisivo.",
+  "cosa_fa": "Crea tabelloni a categorie e punteggi da giocare a squadre.",
+  "uso_in_classe": "Ripasso a squadre alla LIM con domande a punti crescenti.",
+  "idee_inclusione": "Squadre miste e ruoli a rotazione; evitare classifiche pubbliche.",
+  "ordini": [
+   "primaria",
+   "secondaria"
+  ],
+  "uso": [
+   "docente-crea",
+   "alunni-usano",
+   "lim"
+  ],
+  "account_alunni": "non-verificato",
+  "costo": "freemium",
+  "lingua_italiano": "parziale",
+  "note_privacy": "Usare solo con l'account del docente: niente nomi, foto o dati degli alunni.",
+  "verificato": false
+ },
+ {
+  "id": "buzzinga",
+  "nome": "Buzzinga",
+  "url": "https://play.buzzinga.io/",
+  "categoria": "quiz",
+  "cosa_e": "Gioco a quiz con prenotazione della risposta.",
+  "cosa_fa": "Crea e conduce giochi in stile quiz televisivo con pulsante di prenotazione.",
+  "uso_in_classe": "Ripasso a squadre: il docente conduce, le squadre prenotano con il dispositivo.",
+  "idee_inclusione": "Tempi di risposta senza fretta; formare squadre così che nessuno resti escluso.",
+  "ordini": [
+   "primaria",
+   "secondaria"
+  ],
+  "uso": [
+   "docente-crea",
+   "alunni-usano",
+   "lim"
+  ],
+  "account_alunni": "non-verificato",
+  "costo": "freemium",
+  "lingua_italiano": "non-verificato",
+  "note_privacy": "Se serve un nome, usare solo un nickname di fantasia e l'account del docente, mai dati reali.",
+  "verificato": false
+ },
+ {
+  "id": "quiz-game-master",
+  "nome": "Quiz Game Master",
+  "url": "http://cybertrain.info/quizman/qmcreate.html",
+  "categoria": "quiz",
+  "cosa_e": "Piccolo programma web per costruire quiz (sito Cybertrain).",
+  "cosa_fa": "Genera quiz a risposta multipla da compilare e condividere.",
+  "uso_in_classe": "Quiz veloce di verifica creato dal docente in pochi minuti.",
+  "idee_inclusione": "Domande brevi con poche opzioni; ascolto con la voce del dispositivo.",
+  "ordini": [
+   "primaria",
+   "secondaria"
+  ],
+  "uso": [
+   "docente-crea",
+   "alunni-usano"
+  ],
+  "account_alunni": "non-verificato",
+  "costo": "non-verificato",
+  "lingua_italiano": "non-verificato",
+  "note_privacy": "Sito datato e senza HTTPS sicuro: non inserire dati personali. Verificare l'informativa privacy prima dell'uso con minori.",
+  "verificato": false
+ },
+ {
+  "id": "fling-the-teacher",
+  "nome": "Fling the Teacher",
+  "url": "https://www.classtools.net/flingteacher/home-page",
+  "categoria": "quiz",
+  "cosa_e": "Quiz a gioco del sito ClassTools.",
+  "cosa_fa": "Trasforma un elenco di domande in un gioco in cui le risposte giuste lanciano il docente.",
+  "uso_in_classe": "Ripasso ludico con domande preparate dal docente e proiettate alla LIM.",
+  "idee_inclusione": "Tono giocoso senza punteggi negativi; consentire tentativi ripetuti.",
+  "ordini": [
+   "primaria",
+   "secondaria"
+  ],
+  "uso": [
+   "docente-crea",
+   "alunni-usano",
+   "lim"
+  ],
+  "account_alunni": "non-verificato",
+  "costo": "gratuito",
+  "lingua_italiano": "non-verificato",
+  "note_privacy": "Non richiede account né dati personali per l'uso base.",
+  "verificato": false
+ },
+ {
+  "id": "qcmcam",
+  "nome": "QCMCam",
+  "url": "https://qcmcam.net/",
+  "categoria": "quiz",
+  "cosa_e": "Sondaggi e quiz a scelta multipla con la webcam.",
+  "cosa_fa": "Gli alunni rispondono mostrando una carta con un codice, il docente legge le risposte con la fotocamera.",
+  "uso_in_classe": "Verifica rapida senza che ogni alunno abbia un dispositivo.",
+  "idee_inclusione": "Carte con forme e lettere ben distinguibili; nessun tempo obbligatorio.",
+  "ordini": [
+   "primaria",
+   "secondaria"
+  ],
+  "uso": [
+   "docente-crea",
+   "lim"
+  ],
+  "account_alunni": "non-verificato",
+  "costo": "non-verificato",
+  "lingua_italiano": "parziale",
+  "note_privacy": "La webcam inquadra solo le carte, non i volti: non registrare e non salvare immagini.",
+  "verificato": false
+ },
+ {
+  "id": "mentimeter",
+  "nome": "Mentimeter",
+  "url": "https://www.mentimeter.com/",
+  "categoria": "quiz",
+  "cosa_e": "Presentazioni con sondaggi e domande in diretta.",
+  "cosa_fa": "Raccoglie risposte anonime e le mostra come grafici o nuvole di parole.",
+  "uso_in_classe": "Domanda di apertura di una lezione per far emergere le idee della classe.",
+  "idee_inclusione": "Risposte brevi e anonime: aiutano gli alunni timidi a partecipare.",
+  "ordini": [
+   "primaria",
+   "secondaria"
+  ],
+  "uso": [
+   "docente-crea",
+   "alunni-usano",
+   "lim"
+  ],
+  "account_alunni": "non-verificato",
+  "costo": "freemium",
+  "lingua_italiano": "parziale",
+  "note_privacy": "Le risposte sono anonime: non chiedere nomi o dati personali. Verificare l'informativa privacy prima dell'uso con minori.",
+  "verificato": false
+ },
+ {
+  "id": "answergarden",
+  "nome": "AnswerGarden",
+  "url": "https://answergarden.ch/",
+  "categoria": "quiz",
+  "cosa_e": "Nuvola di parole in diretta.",
+  "cosa_fa": "Il docente pone una domanda, tutti rispondono con una parola e le risposte più frequenti si ingrandiscono.",
+  "uso_in_classe": "Brainstorming su un argomento nuovo o raccolta di parole del lessico.",
+  "idee_inclusione": "Rispondere con una sola parola abbassa la richiesta di scrittura.",
+  "ordini": [
+   "primaria",
+   "secondaria"
+  ],
+  "uso": [
+   "docente-crea",
+   "alunni-usano",
+   "lim"
+  ],
+  "account_alunni": "no",
+  "costo": "gratuito",
+  "lingua_italiano": "parziale",
+  "note_privacy": "Non richiede account né dati personali per l'uso base. Non scrivere dati personali nelle risposte.",
+  "verificato": false
+ },
+ {
+  "id": "justbuzz",
+  "nome": "JustBuzz",
+  "url": "https://justbuzz.in/host",
+  "categoria": "quiz",
+  "cosa_e": "Pulsante di prenotazione online per giochi a quiz.",
+  "cosa_fa": "Il conduttore apre una stanza e gli alunni prenotano la risposta dal proprio dispositivo.",
+  "uso_in_classe": "Gioco a squadre in cui chi prenota per primo risponde.",
+  "idee_inclusione": "Rischia di favorire solo i più veloci: usare turni o un tempo di riflessione.",
+  "ordini": [
+   "primaria",
+   "secondaria"
+  ],
+  "uso": [
+   "docente-crea",
+   "alunni-usano",
+   "lim"
+  ],
+  "account_alunni": "non-verificato",
+  "costo": "gratuito",
+  "lingua_italiano": "non-verificato",
+  "note_privacy": "Se serve un nome, usare solo un nickname di fantasia e l'account del docente, mai dati reali.",
+  "verificato": false
+ },
+ {
+  "id": "crowd-buzzer",
+  "nome": "Crowd Buzzer",
+  "url": "https://ccg.buzz/host/",
+  "categoria": "quiz",
+  "cosa_e": "Sistema di prenotazione a pulsante per giochi di gruppo.",
+  "cosa_fa": "Il docente crea una stanza e gli alunni prenotano la risposta.",
+  "uso_in_classe": "Alternativa ai pulsanti fisici per un gioco a squadre.",
+  "idee_inclusione": "Come per ogni buzzer: valorizzare la riflessione, non la velocità.",
+  "ordini": [
+   "primaria",
+   "secondaria"
+  ],
+  "uso": [
+   "docente-crea",
+   "alunni-usano",
+   "lim"
+  ],
+  "account_alunni": "non-verificato",
+  "costo": "non-verificato",
+  "lingua_italiano": "non-verificato",
+  "note_privacy": "Se serve un nome, usare solo un nickname di fantasia e l'account del docente, mai dati reali.",
+  "verificato": false
+ },
+ {
+  "id": "buzzin-live",
+  "nome": "BuzzIn.live",
+  "url": "https://buzzin.live/",
+  "categoria": "quiz",
+  "cosa_e": "Pulsante di prenotazione online.",
+  "cosa_fa": "Gli alunni si collegano e prenotano la risposta, il docente vede chi è stato primo.",
+  "uso_in_classe": "Gioco a squadre con un solo dispositivo per squadra.",
+  "idee_inclusione": "Un dispositivo per squadra riduce la competizione tra singoli alunni.",
+  "ordini": [
+   "primaria",
+   "secondaria"
+  ],
+  "uso": [
+   "docente-crea",
+   "alunni-usano",
+   "lim"
+  ],
+  "account_alunni": "non-verificato",
+  "costo": "non-verificato",
+  "lingua_italiano": "non-verificato",
+  "note_privacy": "Se serve un nome, usare solo un nickname di fantasia e l'account del docente, mai dati reali.",
+  "verificato": false
+ },
+ {
+  "id": "bingo-baker",
+  "nome": "Bingo Baker",
+  "url": "https://bingobaker.com/",
+  "categoria": "quiz",
+  "cosa_e": "Creatore di cartelle del bingo.",
+  "cosa_fa": "Crea cartelle di bingo con parole o immagini, da giocare a schermo o da stampare.",
+  "uso_in_classe": "Bingo di lessico, numeri o immagini del tema in studio.",
+  "idee_inclusione": "Cartelle con immagini al posto delle parole per chi non legge ancora.",
+  "ordini": [
+   "infanzia",
+   "primaria",
+   "secondaria"
+  ],
+  "uso": [
+   "docente-crea",
+   "alunni-usano",
+   "lim",
+   "stampa"
+  ],
+  "account_alunni": "non-verificato",
+  "costo": "gratuito",
+  "lingua_italiano": "parziale",
+  "note_privacy": "Usare l'account solo se serve salvare; per la stampa basta il docente.",
+  "verificato": false
+ },
+ {
+  "id": "ruota-della-fortuna",
+  "nome": "Ruota della Fortuna",
+  "url": "https://emilianomazzetti.github.io/ruotadellafortuna/",
+  "categoria": "quiz",
+  "cosa_e": "Ruota a estrazione, pagina del docente-autore del progetto.",
+  "cosa_fa": "Gira una ruota per estrarre domande, parole o attività.",
+  "uso_in_classe": "Estrazione di domande o turni alla LIM.",
+  "idee_inclusione": "Voce e pulsanti grandi; nessuna penalizzazione per l'estrazione.",
+  "ordini": [
+   "primaria",
+   "secondaria"
+  ],
+  "uso": [
+   "alunni-usano",
+   "lim"
+  ],
+  "account_alunni": "no",
+  "costo": "gratuito",
+  "lingua_italiano": "si",
+  "note_privacy": "Non richiede account né dati personali per l'uso base.",
+  "verificato": false
+ },
+ {
+  "id": "wheel-of-names",
+  "nome": "Wheel of Names",
+  "url": "https://wheelofnames.com/it",
+  "categoria": "gestione-classe",
+  "cosa_e": "Ruota per estrarre nomi o voci a caso.",
+  "cosa_fa": "Gira per scegliere un nome, un argomento o un turno.",
+  "uso_in_classe": "Scegliere chi parla o in che ordine si lavora.",
+  "idee_inclusione": "Tutti hanno la stessa probabilità e il turno è chiaro. Usare etichette neutre.",
+  "ordini": [
+   "primaria",
+   "secondaria"
+  ],
+  "uso": [
+   "lim"
+  ],
+  "account_alunni": "no",
+  "costo": "gratuito",
+  "lingua_italiano": "si",
+  "note_privacy": "Non inserire i nomi degli alunni: usare numeri, simboli o colori. Il docente evita di salvare elenchi di nomi.",
+  "verificato": false
+ },
+ {
+  "id": "sploder",
+  "nome": "Sploder",
+  "url": "http://www.sploder.com/",
+  "categoria": "creare-giochi-storie",
+  "cosa_e": "Sito per creare e giocare videogiochi semplici.",
+  "cosa_fa": "Offre un editor per costruire giochi a livelli.",
+  "uso_in_classe": "Progetto di classe: gli alunni progettano un livello a tema.",
+  "idee_inclusione": "Lavoro a coppie con ruoli distinti; il compito si adatta per livelli di difficoltà.",
+  "ordini": [
+   "secondaria"
+  ],
+  "uso": [
+   "alunni-usano"
+  ],
+  "account_alunni": "si",
+  "costo": "gratuito",
+  "lingua_italiano": "no",
+  "note_privacy": "Prevede un account e giochi di altri utenti con contenuti non controllati: usare con cautela e solo con la supervisione del docente. Evitare per i più piccoli.",
+  "verificato": false
+ },
+ {
+  "id": "draw-your-game",
+  "nome": "Draw Your Game",
+  "url": "https://play.google.com/store/apps/details?id=com.korrisoft.draw.your.game",
+  "categoria": "creare-giochi-storie",
+  "cosa_e": "App per Android che trasforma disegni in elementi di gioco.",
+  "cosa_fa": "Gli alunni disegnano personaggi e livelli e li fanno muovere in un gioco.",
+  "uso_in_classe": "Laboratorio creativo di disegno e gioco su tablet.",
+  "idee_inclusione": "Disegno libero: l'alunno si esprime senza dover scrivere.",
+  "ordini": [
+   "primaria",
+   "secondaria"
+  ],
+  "uso": [
+   "alunni-usano"
+  ],
+  "account_alunni": "non-verificato",
+  "costo": "non-verificato",
+  "lingua_italiano": "non-verificato",
+  "note_privacy": "App su store pubblico: l'installazione e gli acquisti restano al docente. Verificare l'informativa privacy prima dell'uso con minori.",
+  "verificato": false
+ },
+ {
+  "id": "dvolver-appinventory",
+  "nome": "Dvolver (AppInventory)",
+  "url": "https://appinventory.uniud.it/",
+  "categoria": "coding-robotica",
+  "cosa_e": "Catalogo di app didattiche dell'Università di Udine, tra cui il costruttore di storie e giochi.",
+  "cosa_fa": "Raccoglie app e blocchi per creare programmi e storie interattive.",
+  "uso_in_classe": "Il docente sceglie un'app del catalogo (es. i modelli «bolle») e la propone ai gruppi.",
+  "idee_inclusione": "Attività a blocchi con poca scrittura; lavoro a coppie.",
+  "ordini": [
+   "primaria",
+   "secondaria"
+  ],
+  "uso": [
+   "alunni-usano",
+   "lim"
+  ],
+  "account_alunni": "non-verificato",
+  "costo": "non-verificato",
+  "lingua_italiano": "si",
+  "note_privacy": "Verificare l'informativa privacy prima dell'uso con minori.",
+  "verificato": false
+ },
+ {
+  "id": "the-language-magician",
+  "nome": "The Language Magician",
+  "url": "https://www.thelanguagemagician.net/",
+  "categoria": "lingue",
+  "cosa_e": "Sito con giochi per imparare le lingue (inglese e altre).",
+  "cosa_fa": "Offre giochi di parole e quiz di vocabolario per studenti di lingua.",
+  "uso_in_classe": "Gioco di vocabolario in lingua straniera, singolo o a coppie.",
+  "idee_inclusione": "Vocabolario con immagini e ascolto della parola.",
+  "ordini": [
+   "primaria",
+   "secondaria"
+  ],
+  "uso": [
+   "alunni-usano",
+   "lim"
+  ],
+  "account_alunni": "non-verificato",
+  "costo": "non-verificato",
+  "lingua_italiano": "parziale",
+  "note_privacy": "Verificare l'informativa privacy prima dell'uso con minori.",
+  "verificato": false
+ },
+ {
+  "id": "zaplycode",
+  "nome": "Zaplycode",
+  "url": "https://www.zaplycode.it/",
+  "categoria": "coding-robotica",
+  "cosa_e": "Sito italiano di coding e pixel art.",
+  "cosa_fa": "Gli alunni programmano per colorare immagini a pixel.",
+  "uso_in_classe": "Primi passi di coding guidati, a coppie.",
+  "idee_inclusione": "Immagine come obiettivo concreto, ripetibile senza penalità.",
+  "ordini": [
+   "primaria",
+   "secondaria"
+  ],
+  "uso": [
+   "alunni-usano",
+   "lim"
+  ],
+  "account_alunni": "non-verificato",
+  "costo": "non-verificato",
+  "lingua_italiano": "si",
+  "note_privacy": "Verificare l'informativa privacy prima dell'uso con minori.",
+  "verificato": false
+ },
+ {
+  "id": "puzzlemaker",
+  "nome": "Puzzlemaker",
+  "url": "http://puzzlemaker.discoveryeducation.com/",
+  "categoria": "schede-puzzle",
+  "cosa_e": "Generatore di puzzle di Discovery Education.",
+  "cosa_fa": "Crea cruciverba, ricerca di parole e labirinti da stampare.",
+  "uso_in_classe": "Il docente genera una scheda di lessico o di ripasso per i gruppi.",
+  "idee_inclusione": "Adattare dimensione del carattere e numero di parole in base all'alunno.",
+  "ordini": [
+   "primaria",
+   "secondaria"
+  ],
+  "uso": [
+   "docente-crea",
+   "stampa"
+  ],
+  "account_alunni": "no",
+  "costo": "gratuito",
+  "lingua_italiano": "no",
+  "note_privacy": "Strumento solo per il docente; pagina in inglese. Nessun dato degli alunni.",
+  "verificato": false
+ },
+ {
+  "id": "maze-maker-teacher-s-corner",
+  "nome": "Maze Maker (Teacher's Corner)",
+  "url": "https://worksheets.theteacherscorner.net/make-your-own/maze/",
+  "categoria": "schede-puzzle",
+  "cosa_e": "Generatore di labirinti da stampare.",
+  "cosa_fa": "Crea labirinti di varie dimensioni e difficoltà.",
+  "uso_in_classe": "Scheda di prescrittura o di attenzione visiva.",
+  "idee_inclusione": "Labirinti larghi, spessore del tratto grande, per la motricità fine.",
+  "ordini": [
+   "infanzia",
+   "primaria",
+   "secondaria"
+  ],
+  "uso": [
+   "docente-crea",
+   "stampa"
+  ],
+  "account_alunni": "no",
+  "costo": "gratuito",
+  "lingua_italiano": "no",
+  "note_privacy": "Strumento solo per il docente.",
+  "verificato": false
+ },
+ {
+  "id": "maze-generator",
+  "nome": "Maze Generator",
+  "url": "https://www.mazegenerator.net/",
+  "categoria": "schede-puzzle",
+  "cosa_e": "Generatore di labirinti.",
+  "cosa_fa": "Crea labirinti a forme e difficoltà diverse.",
+  "uso_in_classe": "Scheda di prescrittura o di orientamento nello spazio.",
+  "idee_inclusione": "Scegliere forme semplici e percorsi larghi.",
+  "ordini": [
+   "infanzia",
+   "primaria",
+   "secondaria"
+  ],
+  "uso": [
+   "docente-crea",
+   "stampa"
+  ],
+  "account_alunni": "no",
+  "costo": "gratuito",
+  "lingua_italiano": "non-verificato",
+  "note_privacy": "Strumento solo per il docente.",
+  "verificato": false
+ },
+ {
+  "id": "multi-operation-math-maze",
+  "nome": "Multi-Operation Math Maze",
+  "url": "https://www.worksheetworks.com/puzzles/math-maze.html",
+  "categoria": "schede-puzzle",
+  "cosa_e": "Generatore di labirinti con operazioni (WorksheetWorks).",
+  "cosa_fa": "Produce labirinti in cui il percorso corretto è guidato da calcoli.",
+  "uso_in_classe": "Scheda di calcolo mentale a difficoltà regolabile.",
+  "idee_inclusione": "Versione facilitata con operazioni più semplici e tabelle d'aiuto.",
+  "ordini": [
+   "primaria",
+   "secondaria"
+  ],
+  "uso": [
+   "docente-crea",
+   "stampa"
+  ],
+  "account_alunni": "no",
+  "costo": "gratuito",
+  "lingua_italiano": "no",
+  "note_privacy": "Strumento solo per il docente.",
+  "verificato": false
+ },
+ {
+  "id": "super-teacher-tools",
+  "nome": "Super Teacher Tools",
+  "url": "https://www.superteachertools.us/",
+  "categoria": "gestione-classe",
+  "cosa_e": "Raccolta di strumenti per il docente: giochi, timer, ruote e generatori.",
+  "cosa_fa": "Offre giochi di ripasso, timer e strumenti per la gestione della classe.",
+  "uso_in_classe": "Strumenti pronti alla LIM per momenti di ripasso e routine.",
+  "idee_inclusione": "Timer visivi senza ansia da prestazione; evitare punteggi di classifica.",
+  "ordini": [
+   "primaria",
+   "secondaria"
+  ],
+  "uso": [
+   "docente-crea",
+   "alunni-usano",
+   "lim"
+  ],
+  "account_alunni": "non-verificato",
+  "costo": "freemium",
+  "lingua_italiano": "no",
+  "note_privacy": "Verificare l'informativa privacy prima dell'uso con minori.",
+  "verificato": false
+ },
+ {
+  "id": "scratch",
+  "nome": "Scratch",
+  "url": "https://scratch.mit.edu/",
+  "categoria": "coding-robotica",
+  "cosa_e": "Ambiente di programmazione a blocchi del MIT.",
+  "cosa_fa": "Permette di creare storie, giochi e animazioni a blocchi.",
+  "uso_in_classe": "Percorsi di coding, storie animate, progetti interdisciplinari a coppie.",
+  "idee_inclusione": "Blocchi, immagini e suoni: poca scrittura; attività a coppie con ruoli.",
+  "ordini": [
+   "primaria",
+   "secondaria"
+  ],
+  "uso": [
+   "docente-crea",
+   "alunni-usano",
+   "lim"
+  ],
+  "account_alunni": "si",
+  "costo": "gratuito",
+  "lingua_italiano": "si",
+  "note_privacy": "Gli alunni non devono usare nome, foto o scuola: il docente può creare account di classe con nickname. Evitare la condivisione pubblica dei progetti.",
+  "verificato": false
+ },
+ {
+  "id": "blockly-games",
+  "nome": "Blockly Games",
+  "url": "https://blockly.games/",
+  "categoria": "coding-robotica",
+  "cosa_e": "Giochi a livelli che insegnano a programmare a blocchi.",
+  "cosa_fa": "Gli alunni risolvono sfide di logica componendo blocchi.",
+  "uso_in_classe": "Coding a livelli, individuale o a coppie, con la LIM per la discussione.",
+  "idee_inclusione": "Livelli graduali; ripetibile senza penalità.",
+  "ordini": [
+   "primaria",
+   "secondaria"
+  ],
+  "uso": [
+   "alunni-usano",
+   "lim"
+  ],
+  "account_alunni": "no",
+  "costo": "gratuito",
+  "lingua_italiano": "si",
+  "note_privacy": "Non richiede account né dati personali per l'uso base.",
+  "verificato": false
+ },
+ {
+  "id": "codycolor",
+  "nome": "CodyColor",
+  "url": "https://codemooc.org/codycolor/",
+  "categoria": "coding-robotica",
+  "cosa_e": "Gioco italiano di coding per colorare tessere.",
+  "cosa_fa": "Gli alunni programmano un percorso per colorare una griglia, con frecce e comandi.",
+  "uso_in_classe": "Primo coding a coppie, anche con attività senza computer.",
+  "idee_inclusione": "Frecce e colori come simboli; consegne corte.",
+  "ordini": [
+   "primaria",
+   "secondaria"
+  ],
+  "uso": [
+   "alunni-usano",
+   "lim"
+  ],
+  "account_alunni": "no",
+  "costo": "gratuito",
+  "lingua_italiano": "si",
+  "note_privacy": "Non richiede account né dati personali per l'uso base.",
+  "verificato": false
+ },
+ {
+  "id": "online-python-compiler-programiz",
+  "nome": "Online Python Compiler (Programiz)",
+  "url": "https://www.programiz.com/python-programming/online-compiler/",
+  "categoria": "coding-robotica",
+  "cosa_e": "Editor online per scrivere ed eseguire programmi in Python.",
+  "cosa_fa": "Si scrive il codice nel browser e si vede subito il risultato.",
+  "uso_in_classe": "Esercizi di programmazione nelle classi più grandi.",
+  "idee_inclusione": "Modelli di codice già avviati per ridurre la scrittura.",
+  "ordini": [
+   "secondaria"
+  ],
+  "uso": [
+   "alunni-usano",
+   "lim"
+  ],
+  "account_alunni": "no",
+  "costo": "gratuito",
+  "lingua_italiano": "no",
+  "note_privacy": "Non servono account per eseguire il codice. Non scrivere dati personali nel programma.",
+  "verificato": false
+ },
+ {
+  "id": "mathigon",
+  "nome": "Mathigon",
+  "url": "https://it.mathigon.org/",
+  "categoria": "matematica",
+  "cosa_e": "Sito interattivo di matematica, in italiano.",
+  "cosa_fa": "Offre lezioni interattive, animazioni e strumenti di geometria.",
+  "uso_in_classe": "Lezioni e attività da proiettare o da svolgere a coppie.",
+  "idee_inclusione": "Visualizzazioni e manipolazione al posto di formule astratte.",
+  "ordini": [
+   "primaria",
+   "secondaria"
+  ],
+  "uso": [
+   "alunni-usano",
+   "lim"
+  ],
+  "account_alunni": "non-verificato",
+  "costo": "gratuito",
+  "lingua_italiano": "si",
+  "note_privacy": "Verificare l'informativa privacy prima dell'uso con minori.",
+  "verificato": false
+ },
+ {
+  "id": "math-learning-center-apps",
+  "nome": "Math Learning Center Apps",
+  "url": "https://www.mathlearningcenter.org/apps",
+  "categoria": "matematica",
+  "cosa_e": "Raccolta di app di matematica del Math Learning Center.",
+  "cosa_fa": "Offre manipolativi virtuali: cubetti, linee dei numeri, geoboard.",
+  "uso_in_classe": "Rappresentare numeri e operazioni con materiale virtuale alla LIM o a coppie.",
+  "idee_inclusione": "Materiale concreto sullo schermo: utile a chi ha bisogno di vedere e muovere.",
+  "ordini": [
+   "primaria",
+   "secondaria"
+  ],
+  "uso": [
+   "alunni-usano",
+   "lim"
+  ],
+  "account_alunni": "no",
+  "costo": "gratuito",
+  "lingua_italiano": "no",
+  "note_privacy": "Non richiede account né dati personali per l'uso base.",
+  "verificato": false
+ },
+ {
+  "id": "khan-academy",
+  "nome": "Khan Academy",
+  "url": "https://www.khanacademy.org/",
+  "categoria": "matematica",
+  "cosa_e": "Piattaforma di lezioni e esercizi su molte discipline.",
+  "cosa_fa": "Fornisce video, esercizi e percorsi guidati, soprattutto di matematica.",
+  "uso_in_classe": "Studio autonomo o recupero con esercizi graduati.",
+  "idee_inclusione": "Video e esercizi ripetibili; ritmo personale.",
+  "ordini": [
+   "primaria",
+   "secondaria"
+  ],
+  "uso": [
+   "alunni-usano",
+   "lim"
+  ],
+  "account_alunni": "non-verificato",
+  "costo": "gratuito",
+  "lingua_italiano": "parziale",
+  "note_privacy": "Richiede un account per salvare i progressi: per i minori serve l'autorizzazione dei genitori. Preferire l'uso senza account.",
+  "verificato": false
+ },
+ {
+  "id": "unifix-cubes-didax",
+  "nome": "Unifix Cubes (Didax)",
+  "url": "https://www.didax.com/apps/unifix/",
+  "categoria": "matematica",
+  "cosa_e": "Cubetti Unifix virtuali.",
+  "cosa_fa": "Permette di costruire torri di cubetti per numeri e operazioni.",
+  "uso_in_classe": "Calcolo concreto alla LIM o a coppie.",
+  "idee_inclusione": "Manipolazione al posto della sola scrittura.",
+  "ordini": [
+   "infanzia",
+   "primaria"
+  ],
+  "uso": [
+   "alunni-usano",
+   "lim"
+  ],
+  "account_alunni": "no",
+  "costo": "non-verificato",
+  "lingua_italiano": "non-verificato",
+  "note_privacy": "Non richiede account né dati personali per l'uso base.",
+  "verificato": false
+ },
+ {
+  "id": "toy-theater",
+  "nome": "Toy Theater",
+  "url": "https://toytheater.com/category/teacher-tools/virtual-manipulatives/",
+  "categoria": "matematica",
+  "cosa_e": "Collezione di giochi e manipolativi virtuali.",
+  "cosa_fa": "Offre materiali digitali di matematica e logica.",
+  "uso_in_classe": "Esercitazioni alla LIM o attività autonome.",
+  "idee_inclusione": "Manipolativi concreti e giochi senza limite di tempo.",
+  "ordini": [
+   "primaria",
+   "secondaria"
+  ],
+  "uso": [
+   "alunni-usano",
+   "lim"
+  ],
+  "account_alunni": "no",
+  "costo": "gratuito",
+  "lingua_italiano": "no",
+  "note_privacy": "Il sito contiene pubblicità: usare con attenzione.",
+  "verificato": false
+ },
+ {
+  "id": "tuxmath",
+  "nome": "TuxMath",
+  "url": "https://tuxmath.org/game.html?lvlId=add_sum_to_10",
+  "categoria": "matematica",
+  "cosa_e": "Gioco di calcolo a livelli.",
+  "cosa_fa": "Gli alunni risolvono somme per far procedere il gioco.",
+  "uso_in_classe": "Esercitazione sulle somme entro il 10.",
+  "idee_inclusione": "Livelli semplici e ripetibili; spegnere la parte a tempo se disponibile.",
+  "ordini": [
+   "primaria"
+  ],
+  "uso": [
+   "alunni-usano"
+  ],
+  "account_alunni": "no",
+  "costo": "gratuito",
+  "lingua_italiano": "non-verificato",
+  "note_privacy": "Non richiede account né dati personali per l'uso base.",
+  "verificato": false
+ },
+ {
+  "id": "maths-zone",
+  "nome": "Maths Zone",
+  "url": "https://mathszone.co.uk/",
+  "categoria": "matematica",
+  "cosa_e": "Sito inglese di giochi di matematica.",
+  "cosa_fa": "Offre giochi per esercitare calcolo e logica.",
+  "uso_in_classe": "Pratica autonoma o a coppie.",
+  "idee_inclusione": "Giochi brevi, ripetibili; pagina in inglese.",
+  "ordini": [
+   "primaria"
+  ],
+  "uso": [
+   "alunni-usano",
+   "lim"
+  ],
+  "account_alunni": "non-verificato",
+  "costo": "non-verificato",
+  "lingua_italiano": "no",
+  "note_privacy": "Verificare l'informativa privacy prima dell'uso con minori.",
+  "verificato": false
+ },
+ {
+  "id": "arcademics",
+  "nome": "Arcademics",
+  "url": "https://www.arcademics.com/",
+  "categoria": "matematica",
+  "cosa_e": "Giochi didattici di matematica e lingua.",
+  "cosa_fa": "Giochi di calcolo e di lettura, anche multigiocatore.",
+  "uso_in_classe": "Esercitazione a turni o in coppia.",
+  "idee_inclusione": "I giochi multigiocatore possono mettere pressione: preferire la modalità singola.",
+  "ordini": [
+   "primaria",
+   "secondaria"
+  ],
+  "uso": [
+   "alunni-usano",
+   "lim"
+  ],
+  "account_alunni": "non-verificato",
+  "costo": "freemium",
+  "lingua_italiano": "no",
+  "note_privacy": "Il multigiocatore può coinvolgere altri utenti sconosciuti: evitare per i minori. Verificare l'informativa privacy prima dell'uso con minori.",
+  "verificato": false
+ },
+ {
+  "id": "nrich",
+  "nome": "NRICH",
+  "url": "https://nrich.maths.org/",
+  "categoria": "matematica",
+  "cosa_e": "Banca di problemi e attività di matematica dell'Università di Cambridge.",
+  "cosa_fa": "Offre problemi ricchi per ragionare, con indicazioni per l'insegnante.",
+  "uso_in_classe": "Problemi di gruppo per il pensiero matematico.",
+  "idee_inclusione": "Problemi con più strade di soluzione e livelli.",
+  "ordini": [
+   "primaria",
+   "secondaria"
+  ],
+  "uso": [
+   "docente-crea",
+   "lim"
+  ],
+  "account_alunni": "no",
+  "costo": "gratuito",
+  "lingua_italiano": "no",
+  "note_privacy": "Pagine in inglese. Strumento per il docente.",
+  "verificato": false
+ },
+ {
+  "id": "mama-materiali-didattici",
+  "nome": "MaMa – Materiali didattici",
+  "url": "https://mama.edu.ti.ch/materiali-didattici/",
+  "categoria": "matematica",
+  "cosa_e": "Materiali di matematica di una scuola del Canton Ticino.",
+  "cosa_fa": "Raccoglie schede e attività di matematica.",
+  "uso_in_classe": "Spunti e schede da adattare.",
+  "idee_inclusione": "Adattare le schede, ridurre il testo e aumentare gli spazi.",
+  "ordini": [
+   "primaria",
+   "secondaria"
+  ],
+  "uso": [
+   "docente-crea",
+   "stampa"
+  ],
+  "account_alunni": "no",
+  "costo": "gratuito",
+  "lingua_italiano": "si",
+  "note_privacy": "Strumento solo per il docente.",
+  "verificato": false
+ },
+ {
+  "id": "oiler-scuola",
+  "nome": "Oiler Scuola",
+  "url": "https://oiler.education/",
+  "categoria": "matematica",
+  "cosa_e": "Piattaforma italiana di matematica e logica.",
+  "cosa_fa": "Propone materiali e software per l'insegnamento della matematica.",
+  "uso_in_classe": "Software per esplorare concetti matematici in classe.",
+  "idee_inclusione": "Da valutare.",
+  "ordini": [
+   "secondaria"
+  ],
+  "uso": [
+   "docente-crea",
+   "lim"
+  ],
+  "account_alunni": "non-verificato",
+  "costo": "non-verificato",
+  "lingua_italiano": "si",
+  "note_privacy": "Verificare l'informativa privacy prima dell'uso con minori.",
+  "verificato": false
+ },
+ {
+  "id": "logica-furfanti-e-cavalieri-focusjunior",
+  "nome": "Logica: furfanti e cavalieri (FocusJunior)",
+  "url": "https://www.focusjunior.it/giochi/indovinelli/indovinelli-logici/logica-matematica-gli-indovinelli-con-furfanti-e-cavalieri/",
+  "categoria": "logica-attenzione",
+  "cosa_e": "Pagina di indovinelli di logica.",
+  "cosa_fa": "Propone indovinelli in cui bisogna capire chi mente e chi dice la verità.",
+  "uso_in_classe": "Gioco di logica a coppie o a gruppi.",
+  "idee_inclusione": "Con carte e personaggi disegnati, il problema diventa concreto.",
+  "ordini": [
+   "secondaria"
+  ],
+  "uso": [
+   "lim"
+  ],
+  "account_alunni": "no",
+  "costo": "gratuito",
+  "lingua_italiano": "si",
+  "note_privacy": "Non richiede account né dati personali per l'uso base.",
+  "verificato": false
+ },
+ {
+  "id": "a-destra-di-a-sinistra-di",
+  "nome": "A destra di… a sinistra di…",
+  "url": "https://www.ivana.it/site/index.php/software-on-line?view=article&id=513:a-destra-di-a-sinistra-di&catid=10",
+  "categoria": "matematica",
+  "cosa_e": "Attività online sulla lateralità e sulle posizioni.",
+  "cosa_fa": "L'alunno individua le posizioni a destra e a sinistra.",
+  "uso_in_classe": "Attività su spazio e orientamento.",
+  "idee_inclusione": "Guida visiva con frecce e colori; ripetibile.",
+  "ordini": [
+   "infanzia",
+   "primaria"
+  ],
+  "uso": [
+   "alunni-usano",
+   "lim"
+  ],
+  "account_alunni": "no",
+  "costo": "gratuito",
+  "lingua_italiano": "si",
+  "note_privacy": "Non richiede account né dati personali per l'uso base.",
+  "verificato": false
+ },
+ {
+  "id": "phet",
+  "nome": "PhET",
+  "url": "https://phet.colorado.edu/",
+  "categoria": "scienze-simulazioni",
+  "cosa_e": "Simulazioni interattive di fisica, chimica, biologia e matematica.",
+  "cosa_fa": "Gli alunni esplorano fenomeni cambiando i parametri e osservando.",
+  "uso_in_classe": "Esplorazione guidata di un fenomeno alla LIM o a coppie.",
+  "idee_inclusione": "Simulazioni visive; molte hanno la traduzione in italiano.",
+  "ordini": [
+   "secondaria"
+  ],
+  "uso": [
+   "alunni-usano",
+   "lim"
+  ],
+  "account_alunni": "no",
+  "costo": "gratuito",
+  "lingua_italiano": "si",
+  "note_privacy": "Non richiede account né dati personali per l'uso base.",
+  "verificato": false
+ },
+ {
+  "id": "olabs",
+  "nome": "OLabs",
+  "url": "https://www.olabs.edu.in/?pg=topMenu&id=10",
+  "categoria": "scienze-simulazioni",
+  "cosa_e": "Laboratori virtuali di scienze di un portale indiano.",
+  "cosa_fa": "Offre esperimenti simulati di fisica, chimica e biologia.",
+  "uso_in_classe": "Simulazione di un esperimento quando non si può fare in aula.",
+  "idee_inclusione": "Interfaccia in inglese; utile con il supporto del docente.",
+  "ordini": [
+   "secondaria"
+  ],
+  "uso": [
+   "alunni-usano",
+   "lim"
+  ],
+  "account_alunni": "no",
+  "costo": "gratuito",
+  "lingua_italiano": "no",
+  "note_privacy": "Verificare l'informativa privacy prima dell'uso con minori.",
+  "verificato": false
+ },
+ {
+  "id": "spaceengine",
+  "nome": "SpaceEngine",
+  "url": "https://spaceengine.org/",
+  "categoria": "scienze-simulazioni",
+  "cosa_e": "Simulatore dell'universo.",
+  "cosa_fa": "Programma da installare per esplorare pianeti, stelle e galassie.",
+  "uso_in_classe": "Esplorazione dello spazio alla LIM, condotta dal docente.",
+  "idee_inclusione": "Immagini potenti per attirare l'attenzione. Richiede un computer capace.",
+  "ordini": [
+   "secondaria"
+  ],
+  "uso": [
+   "lim"
+  ],
+  "account_alunni": "no",
+  "costo": "freemium",
+  "lingua_italiano": "no",
+  "note_privacy": "Richiede installazione di un programma: il docente verifichi la fonte.",
+  "verificato": false
+ },
+ {
+  "id": "game-center-smithsonian",
+  "nome": "Game Center Smithsonian",
+  "url": "https://ssec.si.edu/game-center",
+  "categoria": "scienze-simulazioni",
+  "cosa_e": "Giochi di scienze dello Smithsonian.",
+  "cosa_fa": "Propone giochi per esplorare concetti scientifici.",
+  "uso_in_classe": "Gioco individuale o a coppie su un tema scientifico.",
+  "idee_inclusione": "Pagine in inglese; usare con il supporto del docente.",
+  "ordini": [
+   "primaria",
+   "secondaria"
+  ],
+  "uso": [
+   "alunni-usano",
+   "lim"
+  ],
+  "account_alunni": "no",
+  "costo": "gratuito",
+  "lingua_italiano": "no",
+  "note_privacy": "Non richiede account né dati personali per l'uso base.",
+  "verificato": false
+ },
+ {
+  "id": "stop-disasters",
+  "nome": "Stop Disasters!",
+  "url": "https://www.stopdisastersgame.org/game/",
+  "categoria": "cittadinanza-digitale",
+  "cosa_e": "Gioco educativo sulla prevenzione dei disastri naturali.",
+  "cosa_fa": "Gli alunni scelgono come preparare luoghi e persone ai rischi.",
+  "uso_in_classe": "Educazione civica e alla sicurezza.",
+  "idee_inclusione": "Consegne semplificate dal docente; discussione in classe.",
+  "ordini": [
+   "primaria",
+   "secondaria"
+  ],
+  "uso": [
+   "alunni-usano",
+   "lim"
+  ],
+  "account_alunni": "no",
+  "costo": "gratuito",
+  "lingua_italiano": "non-verificato",
+  "note_privacy": "Non richiede account né dati personali per l'uso base.",
+  "verificato": false
+ },
+ {
+  "id": "interland-torre-del-tesoro",
+  "nome": "Interland – Torre del tesoro",
+  "url": "https://beinternetawesome.withgoogle.com/it_it/interland/torre-del-tesoro",
+  "categoria": "cittadinanza-digitale",
+  "cosa_e": "Gioco di Google sulla sicurezza online.",
+  "cosa_fa": "Gli alunni imparano a proteggere le informazioni personali.",
+  "uso_in_classe": "Percorso di cittadinanza digitale in classe.",
+  "idee_inclusione": "Immagini e testi brevi; discutere le scelte.",
+  "ordini": [
+   "primaria",
+   "secondaria"
+  ],
+  "uso": [
+   "alunni-usano",
+   "lim"
+  ],
+  "account_alunni": "no",
+  "costo": "gratuito",
+  "lingua_italiano": "si",
+  "note_privacy": "Non richiede account né dati personali per l'uso base.",
+  "verificato": false
+ },
+ {
+  "id": "coniugatore-reverso",
+  "nome": "Coniugatore Reverso",
+  "url": "https://coniugazione.reverso.net/coniugazione-italiano.html",
+  "categoria": "lingue",
+  "cosa_e": "Tabelle di coniugazione dei verbi.",
+  "cosa_fa": "Mostra tutte le forme di un verbo italiano.",
+  "uso_in_classe": "Controllo delle forme verbali.",
+  "idee_inclusione": "Da usare dal docente o dagli alunni più grandi.",
+  "ordini": [
+   "primaria",
+   "secondaria"
+  ],
+  "uso": [
+   "docente-crea"
+  ],
+  "account_alunni": "no",
+  "costo": "gratuito",
+  "lingua_italiano": "si",
+  "note_privacy": "Il sito contiene pubblicità.",
+  "verificato": false
+ },
+ {
+  "id": "alfabetiere-mondadori-education",
+  "nome": "Alfabetiere (Mondadori Education)",
+  "url": "https://www.hubscuola.it/app_primaria/alfabetiere/index.html",
+  "categoria": "lingue",
+  "cosa_e": "Alfabetiere digitale per la primaria.",
+  "cosa_fa": "Mostra lettere, immagini e suoni.",
+  "uso_in_classe": "Primi passi di lettura e scrittura alla LIM.",
+  "idee_inclusione": "Immagine, suono e lettera insieme.",
+  "ordini": [
+   "infanzia",
+   "primaria"
+  ],
+  "uso": [
+   "alunni-usano",
+   "lim"
+  ],
+  "account_alunni": "non-verificato",
+  "costo": "non-verificato",
+  "lingua_italiano": "si",
+  "note_privacy": "Verificare l'informativa privacy prima dell'uso con minori.",
+  "verificato": false
+ },
+ {
+  "id": "vocaroo",
+  "nome": "Vocaroo",
+  "url": "https://vocaroo.com/",
+  "categoria": "lingue",
+  "cosa_e": "Registratore vocale online.",
+  "cosa_fa": "Registra la voce e crea un link per riascoltarla.",
+  "uso_in_classe": "Registrare letture e dettare risposte.",
+  "idee_inclusione": "Per chi scrive con fatica, la voce è un'alternativa.",
+  "ordini": [
+   "primaria",
+   "secondaria"
+  ],
+  "uso": [
+   "alunni-usano",
+   "lim"
+  ],
+  "account_alunni": "no",
+  "costo": "gratuito",
+  "lingua_italiano": "non-verificato",
+  "note_privacy": "La voce è un dato personale: registrare solo il docente, mai gli alunni, o usare registrazioni che non vengono condivise.",
+  "verificato": false
+ },
+ {
+  "id": "clyp-e-vocaroo-la-classe-online",
+  "nome": "Clyp e Vocaroo (La classe online)",
+  "url": "https://sites.google.com/view/la-classe-online/app-per-prof/clyp-e-vocaroo",
+  "categoria": "lingue",
+  "cosa_e": "Pagina di guida sul registrare e condividere l'audio.",
+  "cosa_fa": "Spiega come usare registratori online.",
+  "uso_in_classe": "Idee per audio in classe.",
+  "idee_inclusione": "Alternativa orale alla scrittura.",
+  "ordini": [
+   "primaria",
+   "secondaria"
+  ],
+  "uso": [
+   "docente-crea"
+  ],
+  "account_alunni": "non-verificato",
+  "costo": "non-verificato",
+  "lingua_italiano": "si",
+  "note_privacy": "Vedi nota su Vocaroo: la voce degli alunni non va condivisa.",
+  "verificato": false
+ },
+ {
+  "id": "ztype",
+  "nome": "ZType",
+  "url": "https://zty.pe/",
+  "categoria": "lingue",
+  "cosa_e": "Gioco di dattilografia.",
+  "cosa_fa": "Si digitano parole per colpire astronavi.",
+  "uso_in_classe": "Allenare la scrittura veloce alla tastiera.",
+  "idee_inclusione": "Gioco a tempo e con stimoli rapidi: non adatto a chi ha bisogno di calma o è sensibile agli stimoli.",
+  "ordini": [
+   "secondaria"
+  ],
+  "uso": [
+   "alunni-usano"
+  ],
+  "account_alunni": "no",
+  "costo": "gratuito",
+  "lingua_italiano": "no",
+  "note_privacy": "Contiene effetti e movimento rapido. Non adatto per alunni sensibili.",
+  "verificato": false
+ },
+ {
+  "id": "chrome-music-lab",
+  "nome": "Chrome Music Lab",
+  "url": "https://musiclab.chromeexperiments.com/Experiments",
+  "categoria": "musica",
+  "cosa_e": "Esperimenti musicali di Google.",
+  "cosa_fa": "Gli alunni giocano con ritmo, melodie e suoni.",
+  "uso_in_classe": "Esplorazione di suoni e ritmi alla LIM o con le cuffie.",
+  "idee_inclusione": "Interazione visiva e sonora, senza testo.",
+  "ordini": [
+   "infanzia",
+   "primaria",
+   "secondaria"
+  ],
+  "uso": [
+   "alunni-usano",
+   "lim"
+  ],
+  "account_alunni": "no",
+  "costo": "gratuito",
+  "lingua_italiano": "si",
+  "note_privacy": "Non richiede account né dati personali per l'uso base.",
+  "verificato": false
+ },
+ {
+  "id": "muted-io",
+  "nome": "Muted.io",
+  "url": "https://muted.io/",
+  "categoria": "musica",
+  "cosa_e": "Strumenti online per la teoria musicale.",
+  "cosa_fa": "Offre tastiere, scale e accordi interattivi.",
+  "uso_in_classe": "Esercizi di teoria musicale.",
+  "idee_inclusione": "Visualizzazione dei suoni sulla tastiera.",
+  "ordini": [
+   "secondaria"
+  ],
+  "uso": [
+   "alunni-usano",
+   "lim"
+  ],
+  "account_alunni": "no",
+  "costo": "gratuito",
+  "lingua_italiano": "no",
+  "note_privacy": "Non richiede account né dati personali per l'uso base.",
+  "verificato": false
+ },
+ {
+  "id": "autodraw",
+  "nome": "AutoDraw",
+  "url": "https://www.autodraw.com/",
+  "categoria": "arte-disegno",
+  "cosa_e": "Strumento di disegno di Google.",
+  "cosa_fa": "Suggerisce disegni semplici a partire da uno schizzo.",
+  "uso_in_classe": "Disegno libero o illustrazione di storie.",
+  "idee_inclusione": "Disegni semplici per chi ha difficoltà motorie.",
+  "ordini": [
+   "infanzia",
+   "primaria",
+   "secondaria"
+  ],
+  "uso": [
+   "alunni-usano",
+   "lim"
+  ],
+  "account_alunni": "no",
+  "costo": "gratuito",
+  "lingua_italiano": "non-verificato",
+  "note_privacy": "Non richiede account né dati personali per l'uso base.",
+  "verificato": false
+ },
+ {
+  "id": "draw-chat",
+  "nome": "Draw.chat",
+  "url": "https://draw.chat/it/index.html",
+  "categoria": "arte-disegno",
+  "cosa_e": "Strumento per disegnare e annotare su immagini e PDF.",
+  "cosa_fa": "Si disegna o si scrive sopra a foto, mappe o PDF.",
+  "uso_in_classe": "Annotare un testo o una mappa alla LIM.",
+  "idee_inclusione": "Segnalare con colori e frecce.",
+  "ordini": [
+   "primaria",
+   "secondaria"
+  ],
+  "uso": [
+   "alunni-usano",
+   "lim"
+  ],
+  "account_alunni": "no",
+  "costo": "gratuito",
+  "lingua_italiano": "si",
+  "note_privacy": "I file restano nel browser, ma non caricare documenti con dati personali.",
+  "verificato": false
+ },
+ {
+  "id": "padlet",
+  "nome": "Padlet",
+  "url": "https://padlet.com/",
+  "categoria": "gestione-classe",
+  "cosa_e": "Bacheca digitale collaborativa.",
+  "cosa_fa": "Raccoglie testi, immagini e link su una bacheca condivisa.",
+  "uso_in_classe": "Bacheca di classe per raccogliere idee e lavori.",
+  "idee_inclusione": "Immagini e voce al posto del testo.",
+  "ordini": [
+   "primaria",
+   "secondaria"
+  ],
+  "uso": [
+   "docente-crea",
+   "alunni-usano",
+   "lim"
+  ],
+  "account_alunni": "si",
+  "costo": "freemium",
+  "lingua_italiano": "parziale",
+  "note_privacy": "Richiede un account per il docente. Non pubblicare foto, nomi o lavori riconoscibili degli alunni; bacheca privata con link riservato.",
+  "verificato": false
+ },
+ {
+  "id": "symbaloo-mix-gamification-e-coding",
+  "nome": "Symbaloo (mix gamification e coding)",
+  "url": "https://edu.symbaloo.com/mix/gamification-coding",
+  "categoria": "gestione-classe",
+  "cosa_e": "Raccolta di link organizzata a tessere.",
+  "cosa_fa": "Raccoglie siti consigliati per coding e gioco.",
+  "uso_in_classe": "Pagina di partenza con i link dell'attività.",
+  "idee_inclusione": "Tessere con icona: orientamento visivo.",
+  "ordini": [
+   "primaria",
+   "secondaria"
+  ],
+  "uso": [
+   "docente-crea",
+   "lim"
+  ],
+  "account_alunni": "non-verificato",
+  "costo": "freemium",
+  "lingua_italiano": "non-verificato",
+  "note_privacy": "Verificare l'informativa privacy prima dell'uso con minori.",
+  "verificato": false
+ },
+ {
+  "id": "goosechase",
+  "nome": "GooseChase",
+  "url": "https://www.goosechase.com/",
+  "categoria": "gestione-classe",
+  "cosa_e": "App per caccia al tesoro digitali.",
+  "cosa_fa": "Il docente crea missioni, gli alunni inviano foto o risposte.",
+  "uso_in_classe": "Caccia al tesoro a tema nel cortile o a scuola.",
+  "idee_inclusione": "Missioni con consegne brevi e immagini.",
+  "ordini": [
+   "primaria",
+   "secondaria"
+  ],
+  "uso": [
+   "docente-crea",
+   "alunni-usano",
+   "lim"
+  ],
+  "account_alunni": "si",
+  "costo": "freemium",
+  "lingua_italiano": "parziale",
+  "note_privacy": "Le missioni possono richiedere foto: vietare foto di persone. Account docente.",
+  "verificato": false
+ },
+ {
+  "id": "classcraft",
+  "nome": "Classcraft",
+  "url": "https://www.classcraft.com/gamification/",
+  "categoria": "gestione-classe",
+  "cosa_e": "Piattaforma di gamification per la gestione della classe.",
+  "cosa_fa": "Trasforma i comportamenti in punti e ruoli di gioco.",
+  "uso_in_classe": "Sistema di premi della classe.",
+  "idee_inclusione": "Non adatto: i punti e le classifiche confrontano gli alunni e possono penalizzare chi ha difficoltà. Da non usare senza una revisione del docente.",
+  "ordini": [
+   "primaria",
+   "secondaria"
+  ],
+  "uso": [
+   "docente-crea"
+  ],
+  "account_alunni": "si",
+  "costo": "freemium",
+  "lingua_italiano": "no",
+  "note_privacy": "Gestisce dati degli alunni e punteggi individuali: sconsigliato. Verificare se il servizio è ancora attivo.",
+  "verificato": false
+ },
+ {
+  "id": "breakout-edu",
+  "nome": "Breakout EDU",
+  "url": "https://www.breakoutedu.com/",
+  "categoria": "gestione-classe",
+  "cosa_e": "Giochi di fuga a enigmi per la classe.",
+  "cosa_fa": "Propone enigmi e lucchetti da risolvere in squadra.",
+  "uso_in_classe": "Gioco di squadra per risolvere un problema legato al programma.",
+  "idee_inclusione": "Ruoli per tutti; enigmi con più livelli di aiuto.",
+  "ordini": [
+   "primaria",
+   "secondaria"
+  ],
+  "uso": [
+   "docente-crea",
+   "alunni-usano",
+   "lim"
+  ],
+  "account_alunni": "non-verificato",
+  "costo": "freemium",
+  "lingua_italiano": "no",
+  "note_privacy": "Verificare l'informativa privacy prima dell'uso con minori.",
+  "verificato": false
+ },
+ {
+  "id": "future-tools",
+  "nome": "Future Tools",
+  "url": "https://www.futuretools.io/",
+  "categoria": "intelligenza-artificiale",
+  "cosa_e": "Elenco di strumenti di intelligenza artificiale.",
+  "cosa_fa": "Elenca e classifica strumenti di IA per scopi diversi.",
+  "uso_in_classe": "Per il docente che vuole scoprire strumenti nuovi.",
+  "idee_inclusione": "Valutare con attenzione ogni strumento.",
+  "ordini": [
+   "secondaria"
+  ],
+  "uso": [
+   "docente-crea"
+  ],
+  "account_alunni": "non-verificato",
+  "costo": "gratuito",
+  "lingua_italiano": "no",
+  "note_privacy": "Strumenti per adulti: non per alunni minori senza verifica. Non inserire dati di alunni.",
+  "verificato": false
+ },
+ {
+  "id": "dall-e-2",
+  "nome": "DALL·E 2",
+  "url": "https://openai.com/dall-e-2/",
+  "categoria": "intelligenza-artificiale",
+  "cosa_e": "Generatore di immagini con intelligenza artificiale.",
+  "cosa_fa": "Crea immagini a partire da una descrizione.",
+  "uso_in_classe": "Solo il docente: creare illustrazioni originali.",
+  "idee_inclusione": "Immagini su misura per le attività.",
+  "ordini": [
+   "secondaria"
+  ],
+  "uso": [
+   "docente-crea"
+  ],
+  "account_alunni": "si",
+  "costo": "pagamento",
+  "lingua_italiano": "non-verificato",
+  "note_privacy": "Servizio con limiti d'età; il docente verifichi condizioni d'uso e licenza delle immagini prima di usarle. Può essere stato sostituito da versioni più recenti.",
+  "verificato": false
+ }
+]

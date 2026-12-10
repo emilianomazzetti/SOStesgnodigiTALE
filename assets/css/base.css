@@ -1,0 +1,135 @@
+/* ==========================================================================
+   base.css: stile comune del sito (CLAUDE.md sez. 7 e 9)
+   - I colori sono SOLO variabili, definite nei blocchi "Temi".
+   - Temi: chiaro (predefinito), alto contrasto, scuro. Scelta con l'attributo
+     data-theme su <html>; senza attributo segue prefers-color-scheme.
+   - Font: Atkinson Hyperlegible Next non è ancora nel repository. Fino a
+     quando non c'è, si usa uno stack di sistema (vedi --font-base).
+   ========================================================================== */
+
+/* ---- 1. Temi (coppie verificate con scripts/contrasto.py) ---- */
+:root {
+  --bg: #FFFDF5;          /* sfondo base */
+  --text: #1A1A1A;        /* testo base */
+  --text-soft: #3D3D3D;   /* testo secondario */
+  --surface: #FFFFFF;     /* schede e campi */
+  --border: #6B6B6B;      /* bordi e controlli (>= 3:1) */
+  --accent: #0B4F8A;      /* link, pulsanti */
+  --accent-text: #FFFFFF; /* testo sopra --accent */
+  --accent-soft: #E3EEF8; /* sfondo evidenziato */
+  --focus: #B35A00;       /* anello del focus */
+  --ok: #1B5E20;
+  --warn-bg: #FFF1C9;
+  --warn-text: #4A3300;
+}
+:root[data-theme="contrasto"] {
+  --bg: #FFFFFF; --text: #000000; --text-soft: #000000; --surface: #FFFFFF;
+  --border: #000000; --accent: #0000A0; --accent-text: #FFFFFF;
+  --accent-soft: #FFFFFF; --focus: #A04000; --ok: #004D00;
+  --warn-bg: #FFFFFF; --warn-text: #000000;
+}
+:root[data-theme="scuro"] {
+  --bg: #15171B; --text: #F4F1E6; --text-soft: #D6D3C8; --surface: #1F2227;
+  --border: #9AA0A8; --accent: #8FC4F5; --accent-text: #0B1C2C;
+  --accent-soft: #223244; --focus: #FFB454; --ok: #8FD694;
+  --warn-bg: #3A2F12; --warn-text: #FFE9B0;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) {
+    --bg: #15171B; --text: #F4F1E6; --text-soft: #D6D3C8; --surface: #1F2227;
+    --border: #9AA0A8; --accent: #8FC4F5; --accent-text: #0B1C2C;
+    --accent-soft: #223244; --focus: #FFB454; --ok: #8FD694;
+    --warn-bg: #3A2F12; --warn-text: #FFE9B0;
+  }
+}
+
+/* ---- 2. Base tipografica ---- */
+:root {
+  /* Ripiego di sistema. Quando Atkinson Hyperlegible Next sarà in assets/font/
+     basterà aggiungerlo in testa a questa lista con @font-face locale. */
+  --font-base: "Atkinson Hyperlegible Next", "Segoe UI", system-ui, -apple-system, Verdana, sans-serif;
+  --size: 1.125rem;            /* 18px minimo su schermo */
+  --space: 1rem;
+  --radius: 0.75rem;
+  --touch: 3rem;               /* 48px: area toccabile minima */
+  --gap: 0.5rem;               /* 8px: distanza minima tra aree toccabili */
+}
+html { font-size: 100%; }      /* rispetta l'impostazione del browser: zoom fino al 200% */
+html[data-size="grande"] { font-size: 125%; }
+html[data-size="enorme"] { font-size: 150%; }
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font-family: var(--font-base); font-size: var(--size);
+  line-height: 1.5; text-align: left;
+  font-style: normal;          /* niente corsivo */
+}
+em, i, cite, address, dfn { font-style: normal; font-weight: 700; }
+h1, h2, h3 { line-height: 1.25; margin: 0 0 var(--space); }
+h1 { font-size: 2rem; } h2 { font-size: 1.5rem; } h3 { font-size: 1.25rem; }
+p, li { max-width: 70ch; }     /* righe di massimo 70 caratteri */
+a { color: var(--accent); text-decoration: underline; text-underline-offset: 0.2em; }
+a:hover { text-decoration-thickness: 3px; }
+
+/* ---- 3. Focus, movimento, utilità ---- */
+:focus-visible { outline: 4px solid var(--focus); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+.solo-lettori { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.salta { position: absolute; left: var(--space); top: -4rem; background: var(--accent); color: var(--accent-text); padding: 0.75rem 1rem; border-radius: var(--radius); z-index: 10; }
+.salta:focus { top: var(--space); }
+
+/* ---- 4. Layout ---- */
+.contenitore { width: 100%; max-width: 72rem; margin: 0 auto; padding: 0 var(--space); }
+.testata { border-bottom: 2px solid var(--border); padding: var(--space) 0; }
+.testata .contenitore { display: flex; flex-wrap: wrap; gap: var(--gap) var(--space); align-items: center; justify-content: space-between; }
+main { padding: var(--space) 0 3rem; }
+.piede { border-top: 2px solid var(--border); padding: var(--space) 0; color: var(--text-soft); }
+
+/* ---- 5. Controlli (pulsanti, campi, selezioni) ---- */
+.btn, button, select, input[type="search"] {
+  font: inherit; color: var(--text); background: var(--surface);
+  border: 2px solid var(--border); border-radius: var(--radius);
+  min-height: var(--touch); padding: 0.5rem 1rem;
+}
+.btn, button { cursor: pointer; font-weight: 700; min-width: var(--touch); }
+button[aria-pressed="true"], .btn-primario {
+  background: var(--accent); color: var(--accent-text); border-color: var(--accent);
+}
+/* Il pulsante attivo ha anche un segno visibile (non solo il colore) */
+button[aria-pressed="true"]::before { content: "✓ "; }
+input[type="search"] { width: 100%; max-width: 40rem; }
+label { font-weight: 700; display: block; margin-bottom: 0.25rem; }
+.gruppo-controlli { display: flex; flex-wrap: wrap; gap: var(--gap); align-items: center; }
+.casella { display: inline-flex; align-items: center; gap: 0.75rem; min-height: var(--touch); padding: 0.25rem 0.5rem; }
+.casella input { width: 1.75rem; height: 1.75rem; accent-color: var(--accent); }
+.casella label { display: inline; margin: 0; font-weight: 400; }
+
+/* ---- 6. Schede, etichette, avvisi ---- */
+.elenco { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space);
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr)); }
+.scheda { background: var(--surface); border: 2px solid var(--border); border-radius: var(--radius); padding: var(--space); }
+.scheda h3 { margin-bottom: 0.25rem; }
+.scheda dl { margin: 0; }
+.scheda dt { font-weight: 700; margin-top: 0.5rem; }
+.scheda dd { margin: 0; }
+.etichette { display: flex; flex-wrap: wrap; gap: var(--gap); list-style: none; padding: 0; margin: 0.5rem 0; }
+.etichetta { border: 2px solid var(--border); border-radius: 999px; padding: 0.125rem 0.75rem; font-size: 0.9375rem; background: var(--bg); }
+.avviso { background: var(--warn-bg); color: var(--warn-text); border: 2px solid var(--border); border-radius: var(--radius); padding: 0.5rem var(--space); }
+.link-esterno::after { content: " ↗"; }  /* segno visibile; il testo per i lettori di schermo è nel markup */
+.piccolo { font-size: 0.9375rem; color: var(--text-soft); }
+
+/* ---- 7. Piccoli schermi (360px) ---- */
+@media (max-width: 480px) {
+  h1 { font-size: 1.625rem; }
+  .gruppo-controlli > * { flex: 1 1 100%; }
+  select { width: 100%; }
+}
+
+/* ---- 8. Stampa ---- */
+@media print {
+  .testata .gruppo-controlli, .filtri, .salta, button { display: none !important; }
+  body { background: #fff; color: #000; font-size: 14pt; }
+  .scheda { break-inside: avoid; border-color: #000; }
+}
