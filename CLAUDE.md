@@ -31,7 +31,7 @@ Lingua di sito e materiali: italiano (salvo le lingue straniere). Utenti: docent
   - *Haiku*: compiti semplici e ripetitivi (controlli con gli script, aggiornare il catalogo, rinominare, piccole correzioni di testo).
   - *Sonnet*: lavoro ordinario (nuovo materiale da un modello esistente, file JSON, modifiche puntuali a CSS o JS, ricerca serale).
   - *Opus*: compiti complessi o delicati (primo avvio, nuovi modelli, scelte di struttura, conversione e verifica delle Indicazioni, accessibilità difficile, revisione finale).
-  Se il modello in uso è più potente o più debole del necessario, dillo. Non cambiarlo da solo.
+  Se serve un modello diverso da quello in uso nella chat, apri una nuova sessione con quel modello, su un ramo dedicato, con un riassunto autosufficiente di cosa deve fare: obiettivo, file coinvolti, cosa tenere e cosa togliere, risultato atteso, ramo e pull request. Poi indica al docente il nome della sessione. Non lasciare modifiche a metà sullo stesso file e non cambiare il modello della chat in corso.
 - Tieni questo file sotto le 200 righe. I dettagli vanno in `docs/`, da leggere solo quando servono (non importarli con `@`).
 
 ## 4. Struttura
