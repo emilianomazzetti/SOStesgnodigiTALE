@@ -111,7 +111,8 @@ label { font-weight: 700; display: block; margin-bottom: 0.25rem; }
 .elenco { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space);
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr)); }
 .scheda { background: var(--surface); border: 2px solid var(--border); border-radius: var(--radius); padding: var(--space); }
-.scheda h3 { margin-bottom: 0.25rem; }
+.scheda h3, .scheda h4 { margin: 0 0 0.25rem; font-size: 1.25rem; line-height: 1.25; }
+h3.lingua { margin-top: 2rem; }
 .scheda dl { margin: 0; }
 .scheda dt { font-weight: 700; margin-top: 0.5rem; }
 .scheda dd { margin: 0; }

@@ -1,0 +1,36 @@
+# Ogni giorno scarica i feed dei blog e aggiorna contenuti/blog/notizie.json
+# (solo titolo, link, data e nome del blog). Il sito poi legge solo quel file:
+# i visitatori non contattano mai i blog. Nessun segreto richiesto.
+name: Aggiorna ultimi articoli dei blog
+
+on:
+  schedule:
+    - cron: '17 4 * * *'   # ogni giorno alle 4:17 UTC
+  workflow_dispatch:        # avvio a mano dalla scheda Actions
+
+permissions:
+  contents: write
+
+concurrency:
+  group: blog-notizie
+  cancel-in-progress: false
+
+jobs:
+  aggiorna:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Scarica i feed
+        run: python3 scripts/blog_notizie.py
+      - name: Salva se ci sono novità
+        run: |
+          git add contenuti/blog/notizie.json
+          if git diff --cached --quiet; then
+            echo "Nessuna novità."
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Aggiorna gli ultimi articoli dei blog"
+            git push
+          fi

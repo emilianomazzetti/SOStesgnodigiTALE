@@ -2,7 +2,7 @@
 """Genera site/blog.html e contenuti/blog/blog-didattici.opml dalla tabella qui sotto.
 Uso: python3 scripts/blog_genera.py
 Per aggiungere un blog: una riga in T, poi rilancia lo script.
-La pagina NON legge i feed: mostra solo i link. Nessun servizio esterno viene contattato dal sito."""
+La pagina non contatta i blog: i titoli recenti li scrive scripts/blog_notizie.py. Nessun servizio esterno viene contattato dal sito."""
 import pathlib
 from html import escape as e
 from xml.sax.saxutils import quoteattr as qa
@@ -47,12 +47,12 @@ def html():
         li = []
         for _, _, paese, n, s, f in voci:
             li.append(f'''    <li class="scheda">
-      <h3 lang="{cod}">{e(n)}</h3>
+      <h4 lang="{cod}">{e(n)}</h4>
       <ul class="etichette"><li class="etichetta">{e(paese)}</li><li class="etichetta">{e(lingua)}</li></ul>
       <p class="gruppo-controlli"><a class="btn link-esterno" href="{e(s)}" rel="noopener noreferrer">Sito<span class="solo-lettori"> di {e(n)} (apre un sito esterno)</span></a>
       <a class="btn link-esterno" href="{e(f)}" rel="noopener noreferrer">Feed RSS<span class="solo-lettori"> di {e(n)}</span></a></p>
     </li>''')
-        sez.append(f'  <h2 id="lingua-{cod}">{e(lingua)}</h2>\n  <ul class="elenco">\n' + '\n'.join(li) + '\n  </ul>')
+        sez.append(f'  <h3 id="lingua-{cod}" class="lingua">{e(lingua)}</h3>\n  <ul class="elenco">\n' + '\n'.join(li) + '\n  </ul>')
     pagina = PAGINA.replace('@@N@@', str(len(T))).replace('@@SEZIONI@@', '\n'.join(sez))
     (R / 'site/blog.html').write_text(pagina, encoding='utf-8')
 
@@ -90,12 +90,19 @@ PAGINA = '''<!DOCTYPE html>
     <li>Nel lettore di feed cerca la voce «Importa» o «Importa OPML» e scegli il file scaricato.</li>
     <li>In alternativa, copia il link «Feed RSS» di un solo blog e incollalo nel lettore.</li>
   </ol>
-  <p class="piccolo">Questa pagina non scarica gli articoli: così il sito non contatta altri siti e non passa dati a nessuno.</p>
+  <p class="piccolo">Mentre la consulti, questa pagina non contatta i blog e non passa dati a nessuno: i titoli più recenti li raccoglie una volta al giorno un'automazione del sito.</p>
 
+  <h2 id="ultimi-articoli">Ultimi articoli</h2>
+  <p>I titoli più recenti dei blog dell'elenco, aggiornati una volta al giorno. Sono testi dei rispettivi autori, nella loro lingua.</p>
+  <p id="ultimi-stato" role="status">Caricamento degli ultimi articoli…</p>
+  <ul id="ultimi" class="elenco"></ul>
+
+  <h2 id="elenco-blog">Elenco dei blog</h2>
 @@SEZIONI@@
 </main>
 <footer class="piede"><div class="contenitore"><p class="piccolo">I siti linkati sono di terzi: non li gestiamo e non ne siamo responsabili. Nomi e titoli dei blog sono dei rispettivi autori.</p></div></footer>
 <script src="../assets/js/preferenze.js"></script>
+<script src="../assets/js/blog.js"></script>
 </body>
 </html>
 '''
