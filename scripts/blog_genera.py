@@ -11,19 +11,17 @@ DATA = "Thu, 10 Dec 2026 09:59:00 GMT"
 # lingua (codice, nome), paese, nome, sito, feed
 T = [
 ("it","Italiano","Italia","Maestro Alberto","https://www.maestroalberto.it/","https://www.maestroalberto.it/feed/"),
-("it","Italiano","Italia","Blog di Davide Moreno","https://www.davidemoreno.it/blog/","https://www.davidemoreno.it/feed/"),
 ("en","Inglese","Stati Uniti","Ditch That Textbook (Matt Miller)","https://ditchthattextbook.com/","https://ditchthattextbook.com/feed/"),
 ("en","Inglese","Stati Uniti","Control Alt Achieve (Eric Curts)","https://www.controlaltachieve.com/","https://www.controlaltachieve.com/feeds/posts/default?alt=rss"),
 ("en","Inglese","Stati Uniti","Cult of Pedagogy (Jennifer Gonzalez)","https://www.cultofpedagogy.com/","https://www.cultofpedagogy.com/feed/"),
 ("en","Inglese","Regno Unito","TeacherToolkit (Ross Morrison McGill)","https://www.teachertoolkit.co.uk/blog/","https://www.teachertoolkit.co.uk/feed/"),
 ("fr","Francese","Francia","Charivari à l'école","https://www.charivarialecole.fr/","https://www.charivarialecole.fr/feed/"),
 ("fr","Francese","Francia","Outils Tice (Fidel Navamuel)","https://outilstice.com/","https://outilstice.com/feed/"),
-("es","Spagnolo","Spagna","El Blog de Manu Velasco","https://www.elblogdemanuvelasco.com/","https://www.elblogdemanuvelasco.com/feed/"),
+("es","Spagnolo","Spagna","El Blog de Manu Velasco","https://www.elblogdemanuvelasco.com/","https://www.elblogdemanuvelasco.com/feeds/posts/default"),
 ("de","Tedesco","Germania","Bob Blume - Unterricht digital","https://bobblume.de/","https://bobblume.de/feed/"),
 ("de","Tedesco","Germania","Joscha Falck","https://joschafalck.de/","https://joschafalck.de/feed/"),
 ("ja","Giapponese","Giappone","Fight Teacher (現役教員の実践ブログ)","https://fight-teacher.com/","https://fight-teacher.com/feed/"),
 ("fi","Finlandese","Finlandia","Digi-HAMK Blog","https://blog.hamk.fi/digi-hamk/","https://blog.hamk.fi/digi-hamk/feed/"),
-("no","Norvegese","Norvegia","Utdanningsnytt","https://www.utdanningsnytt.no/","https://www.utdanningsnytt.no/rss"),
 ]
 
 R = pathlib.Path(__file__).resolve().parent.parent
@@ -93,7 +91,7 @@ PAGINA = '''<!DOCTYPE html>
   <p class="piccolo">Mentre la consulti, questa pagina non contatta i blog e non passa dati a nessuno: i titoli più recenti li raccoglie una volta al giorno un'automazione del sito.</p>
 
   <h2 id="ultimi-articoli">Ultimi articoli</h2>
-  <p>I titoli più recenti dei blog dell'elenco, aggiornati una volta al giorno. Sono testi dei rispettivi autori, nella loro lingua.</p>
+  <p>I titoli più recenti dei blog dell'elenco, aggiornati una volta al giorno. I titoli in lingua straniera sono tradotti in italiano, con l'originale sotto. I titoli appena arrivati possono restare in lingua originale finché non vengono tradotti. Gli articoli sono nella lingua del blog.</p>
   <p id="ultimi-stato" role="status">Caricamento degli ultimi articoli…</p>
   <ul id="ultimi" class="elenco"></ul>
 

@@ -22,8 +22,13 @@
     return n;
   }
 
-  fetch('../contenuti/blog/notizie.json', { cache: 'no-cache' })
-    .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+  function json(u) {
+    return fetch(u, { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); });
+  }
+  // Traduzioni italiane dei titoli (link -> titolo): se mancano, si mostra l'originale.
+  var trad = {};
+  json('../contenuti/blog/traduzioni.json').catch(function () { return {}; })
+    .then(function (t) { trad = t || {}; return json('../contenuti/blog/notizie.json'); })
     .then(function (d) {
       var art = ((d && d.articoli) || []).filter(function (a) { return a && a.titolo && /^https?:\/\//i.test(a.link); });
       if (!art.length) { stato.textContent = 'Gli articoli non sono ancora disponibili: l’elenco si aggiorna una volta al giorno.'; return; }
@@ -33,10 +38,16 @@
         var h = crea('h3');
         var l = crea('a', '', 'link-esterno');
         l.href = a.link; l.rel = 'noopener noreferrer';
-        l.textContent = a.titolo;
-        if (a.lingua) l.lang = a.lingua;
+        var it = a.lingua !== 'it' && typeof trad[a.link] === 'string' ? trad[a.link] : '';
+        l.textContent = it || a.titolo;
+        if (!it && a.lingua) l.lang = a.lingua;
         l.appendChild(crea('span', ' (apre un sito esterno)', 'solo-lettori'));
         h.appendChild(l); li.appendChild(h);
+        if (it) {
+          var o = crea('p', 'Titolo originale: ', 'piccolo');
+          var os = crea('span', a.titolo); if (a.lingua) os.lang = a.lingua;
+          o.appendChild(os); li.appendChild(o);
+        }
         var p = crea('p', '', 'piccolo');
         var b = crea('span', a.blog); if (a.lingua) b.lang = a.lingua;
         p.appendChild(b);

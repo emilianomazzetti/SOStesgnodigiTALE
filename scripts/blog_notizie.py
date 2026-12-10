@@ -96,16 +96,70 @@ def scarica(url):
     return dati
 
 
+# Se l'indirizzo del feed non funziona, si cerca il feed partendo dal sito:
+# prima i link <link rel="alternate"> della home, poi gli indirizzi più comuni.
+DIAGNOSI = []
+COMUNI = ['feed/', 'feeds/posts/default?alt=rss', 'rss.xml', 'feed.xml', 'rss/', 'atom.xml', 'index.xml']
+
+
+def candidati(sito):
+    from urllib.parse import urljoin
+    trovati = []
+    DIAGNOSI.clear()
+    try:
+        pagina = scarica(sito).decode('utf-8', 'replace')
+        DIAGNOSI.append('home raggiungibile')
+        for tag in re.findall(r'<link\b[^>]*>', pagina, re.I):
+            if re.search(r'rel=["\']?alternate', tag, re.I) and re.search(r'(rss|atom)\+xml', tag, re.I):
+                h = re.search(r'href=["\']([^"\']+)', tag, re.I)
+                if h:
+                    trovati.append(urljoin(sito, html.unescape(h.group(1))))
+    except Exception as e:
+        DIAGNOSI.append(f'home: {type(e).__name__}: {testo(str(e), 80)}')
+    DIAGNOSI.append('link al feed nella home: ' + (', '.join(trovati) or 'nessuno'))
+    base = re.match(r'^https?://[^/]+/', sito).group(0)
+    for c in COMUNI:
+        trovati += [urljoin(sito, c), urljoin(base, c)]
+    visti = []
+    for u in trovati:
+        if link_ok(u) and u not in visti and 'comments' not in u:
+            visti.append(u)
+    return visti
+
+
+def leggi(feed, sito):
+    """Restituisce (articoli, indirizzo usato). Prova il feed indicato, poi cerca dal sito."""
+    try:
+        v = list(voci(scarica(feed)))
+        if v:
+            return v, feed
+    except Exception as e:
+        errore = e
+    else:
+        errore = ValueError('feed senza articoli')
+    for u in candidati(sito):
+        if u == feed:
+            continue
+        try:
+            v = list(voci(scarica(u)))
+            if v:
+                return v, u
+        except Exception:
+            continue
+    raise errore
+
+
 def main():
     articoli, esiti = [], []
     for cod, _, _, nome, sito, feed in T:
         try:
-            v = sorted(voci(scarica(feed)), key=lambda x: x[2], reverse=True)[:PER_BLOG]
+            v, usato = leggi(feed, sito)
+            v = sorted(v, key=lambda x: x[2], reverse=True)[:PER_BLOG]
             for tit, lnk, dt in v:
                 articoli.append({'titolo': tit, 'link': lnk, 'data': dt, 'blog': nome, 'lingua': cod})
-            esiti.append(f'ok   {len(v)}  {nome}')
+            esiti.append(f'ok   {len(v)}  {nome}' + ('' if usato == feed else f'  NUOVO FEED: {usato}'))
         except Exception as e:  # un feed rotto non ferma gli altri
-            esiti.append(f'ERRORE  {nome}: {type(e).__name__}: {testo(str(e), 120)}')
+            esiti.append(f'ERRORE  {nome}: {type(e).__name__}: {testo(str(e), 120)} | ' + '; '.join(DIAGNOSI))
     articoli.sort(key=lambda a: a['data'], reverse=True)
     print('\n'.join(esiti))
     if not articoli:
