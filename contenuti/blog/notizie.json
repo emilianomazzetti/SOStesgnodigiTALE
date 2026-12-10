@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-10T09:15:09Z",
+ "aggiornato": "2026-12-10T09:19:38Z",
  "articoli": [
   {
    "titolo": "Ricerche Maestre 2026: il motore di ricerca sicuro per bambini, con un motore per ogni disciplina della scuola primaria",
@@ -135,6 +135,13 @@
    "lingua": "en"
   },
   {
+   "titolo": "INNOVAR TIENE MÁS QUE VER CON PONER RUEDAS A UNA MALETA QUE CON INVENTAR LA RUEDA",
+   "link": "https://www.elblogdemanuvelasco.com/2026/10/innovar-tiene-mas-que-ver-con-poner.html",
+   "data": "2026-10-30T16:05:39Z",
+   "blog": "El Blog de Manu Velasco",
+   "lingua": "es"
+  },
+  {
    "titolo": "Rethinking Performance Assessment",
    "link": "https://www.cultofpedagogy.com/performance-assessments/",
    "data": "2026-10-29T12:56:39Z",
@@ -198,18 +205,11 @@
    "lingua": "de"
   },
   {
-   "titolo": "UNTERRICHT: Sinnvolle Tätigkeiten im Unterricht vor den Ferien",
-   "link": "https://bobblume.de/2026/07/10/unterricht-sinnvolle-taetigkeiten-im-unterricht-vor-den-ferien/",
-   "data": "2026-07-10T13:40:10Z",
-   "blog": "Bob Blume - Unterricht digital",
-   "lingua": "de"
-  },
-  {
-   "titolo": "Teacher on an AI journey – 5 tips for developing teaching",
-   "link": "https://blog.hamk.fi/digi-hamk/teacher-on-an-ai-journey-5-tips-for-developing-teaching/?utm_source=rss&utm_medium=rss&utm_campaign=teacher-on-an-ai-journey-5-tips-for-developing-teaching",
-   "data": "2026-05-25T13:43:31Z",
-   "blog": "Digi-HAMK Blog",
-   "lingua": "fi"
+   "titolo": "NO SON LOS NIÑOS QUIENES TIENEN QUE APRENDER A MIRAR COMO NOSOTROS; SOMOS NOSOTROS QUIENES NECESITAMOS VOLVER A MIRAR COMO NIÑOS",
+   "link": "https://www.elblogdemanuvelasco.com/2026/08/no-son-los-ninos-quienes-tienen-que.html",
+   "data": "2026-08-10T13:15:31Z",
+   "blog": "El Blog de Manu Velasco",
+   "lingua": "es"
   }
  ]
 }
