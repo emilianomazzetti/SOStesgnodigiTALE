@@ -1,63 +1,37 @@
 #!/usr/bin/env python3
-"""Verifica il contrasto WCAG delle coppie di colori in assets/css/base.css, per ogni tema.
-Soglie (CLAUDE.md §7): testo/sfondo 7:1 nelle attività (mai sotto 4,5:1); bordi, icone e controlli 3:1.
-Uso: python3 scripts/contrasto.py   (esce con codice 1 se una coppia non passa)"""
+"""Calcola il rapporto di contrasto WCAG tra le coppie di colori dei temi in assets/css/base.css.
+Uso: python3 scripts/contrasto.py   (esce con 1 se una coppia non rispetta la soglia)"""
 import re, sys, pathlib
 
-R = pathlib.Path(__file__).resolve().parent.parent
-CSS = (R / "assets/css/base.css").read_text(encoding="utf-8")
-
-# (primo piano, sfondo, soglia, descrizione)
-COPPIE = [
-    ("--testo", "--sfondo", 7, "testo su sfondo"),
-    ("--testo", "--superficie", 7, "testo su riquadri"),
-    ("--testo", "--superficie-2", 7, "testo su barra e mazzo"),
-    ("--testo", "--evidenza", 7, "testo su parola evidenziata"),
-    ("--testo", "--sfondo-successo", 7, "testo su posto completato"),
-    ("--primario", "--sfondo", 7, "link e pulsanti secondari su sfondo"),
-    ("--primario", "--superficie", 7, "pulsanti secondari su riquadri"),
-    ("--primario", "--superficie-2", 4.5, "pulsanti nella barra"),
-    ("--testo-su-primario", "--primario", 7, "pulsanti principali"),
-    ("--successo", "--sfondo-successo", 7, "messaggio giusto"),
-    ("--successo", "--superficie", 4.5, "esito giusto nella scheda"),
-    ("--riprova", "--sfondo-riprova", 7, "messaggio riprova"),
-    ("--riprova", "--superficie", 4.5, "esito riprova nella scheda"),
-    ("--bordo", "--sfondo", 3, "bordi su sfondo"),
-    ("--bordo", "--superficie", 3, "bordi su riquadri"),
-    ("--bordo", "--superficie-2", 3, "bordi su barra"),
-    ("--focus", "--sfondo", 3, "contorno del focus"),
-    ("--focus", "--superficie", 3, "contorno del focus su riquadri"),
-    ("--figura-tratto", "--figura-vuoto", 3, "tratto delle figure"),
-    ("--figura-pieno", "--figura-vuoto", 3, "parti colorate delle frazioni"),
-]
-
-def blocchi():
-    temi = {}
-    for sel, corpo in re.findall(r"([^{}]+)\{([^{}]*)\}", CSS):
-        sel = sel.strip().split("\n")[-1].strip()
-        nome = {":root": "chiaro", '[data-tema="alto-contrasto"]': "alto-contrasto", '[data-tema="scuro"]': "scuro"}.get(sel)
-        if nome:
-            temi[nome] = dict(re.findall(r"(--[\w-]+)\s*:\s*(#[0-9A-Fa-f]{6})", corpo))
-    for n in ("alto-contrasto", "scuro"):
-        temi[n] = {**temi["chiaro"], **temi[n]}
-    return temi
+CSS = pathlib.Path(__file__).resolve().parent.parent / "assets/css/base.css"
+# (testo, sfondo, soglia minima): 7 per testo normale, 3 per bordi e controlli
+COPPIE = [("text","bg",7),("text","surface",7),("text-soft","bg",7),("accent","bg",4.5),
+          ("accent-text","accent",4.5),("text","accent-soft",7),("warn-text","warn-bg",7),
+          ("border","bg",3),("border","surface",3),("focus","bg",3),("ok","bg",4.5)]
 
 def lum(h):
-    c = [int(h[i:i + 2], 16) / 255 for i in (1, 3, 5)]
-    c = [x / 12.92 if x <= 0.03928 else ((x + 0.055) / 1.055) ** 2.4 for x in c]
-    return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2]
+    h = h.lstrip('#'); r, g, b = (int(h[i:i+2], 16)/255 for i in (0, 2, 4))
+    f = lambda c: c/12.92 if c <= 0.03928 else ((c+0.055)/1.055)**2.4
+    return 0.2126*f(r) + 0.7152*f(g) + 0.0722*f(b)
 
-def rapporto(a, b):
-    la, lb = sorted([lum(a), lum(b)], reverse=True)
-    return (la + 0.05) / (lb + 0.05)
+def rapp(a, b):
+    la, lb = sorted((lum(a), lum(b)), reverse=True)
+    return (la+0.05)/(lb+0.05)
+
+def temi(css):
+    out = {}
+    for sel, body in re.findall(r'((?::root[^{]*))\{([^}]*)\}', css):
+        v = dict(re.findall(r'--([\w-]+)\s*:\s*(#[0-9A-Fa-f]{6})', body))
+        if 'bg' not in v: continue
+        nome = 'scuro' if 'scuro' in sel or 'not([data-theme])' in sel else 'contrasto' if 'contrasto' in sel else 'chiaro'
+        out.setdefault(nome, {}).update(v)
+    return out
 
 errori = 0
-for tema, v in blocchi().items():
-    print(f"Tema {tema}")
-    for fg, bg, soglia, descr in COPPIE:
-        r = rapporto(v[fg], v[bg])
-        ok = r >= soglia
-        errori += not ok
-        print(f"  {'OK ' if ok else 'NO '} {r:5.2f}:1 (min {soglia}) {descr}: {fg} {v[fg]} su {bg} {v[bg]}")
-print(f"\n{errori} coppie sotto soglia.")
+for nome, v in temi(CSS.read_text()).items():
+    for t, s, soglia in COPPIE:
+        if t in v and s in v:
+            r = rapp(v[t], v[s]); ok = r >= soglia
+            errori += not ok
+            print(f"{'OK ' if ok else 'ERR'} {nome:10} {t:12} su {s:12} {r:5.2f} (min {soglia})")
 sys.exit(1 if errori else 0)

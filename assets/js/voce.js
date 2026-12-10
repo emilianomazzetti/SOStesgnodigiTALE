@@ -1,6 +1,6 @@
 // Sintesi vocale del browser. Mai audio automatico: parla solo dopo un gesto.
 import { el } from "./dom.js";
-import { leggi } from "./preferenze.js";
+import { leggi } from "./preferenze-attivita.js";
 
 const sintesi = "speechSynthesis" in window ? window.speechSynthesis : null;
 let avvisoMostrato = false;

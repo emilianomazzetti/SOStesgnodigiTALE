@@ -1,7 +1,7 @@
 // Suoni brevi e morbidi con Web Audio API (nessun file esterno).
 // Ogni suono ha anche un segnale visivo (messaggio scritto con icona).
 import { el } from "./dom.js";
-import { leggi } from "./preferenze.js";
+import { leggi } from "./preferenze-attivita.js";
 
 let ctx = null;
 function contesto() {

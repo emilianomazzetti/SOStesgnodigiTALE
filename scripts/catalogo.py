@@ -14,7 +14,7 @@ def senza_accenti(s):
 
 def crea():
     mat = []
-    for f in sorted((R / "contenuti").rglob("*.json")):
+    for f in sorted([f for o in ("infanzia", "primaria", "secondaria") for f in (R / "contenuti" / o).rglob("*.json")]):
         m = json.loads(f.read_text(encoding="utf-8"))
         v = {k: m.get(k) for k in CAMPI}
         v["uso"] = sorted({s["uso"] for s in m.get("scenari", [])})

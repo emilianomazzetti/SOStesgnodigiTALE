@@ -33,7 +33,9 @@ def documento_atteso(ordine, classe, anno, disciplina):
 
 def norm(s, togli_trattini):
     s = s.replace("\u2019", "'").replace("\u2018", "'").replace("\u00ad", "")
-    s = re.sub(r"<!-- pag\. \d+ -->", " ", s)
+    s = re.sub(r"<!-- pagina \d+ \(pdf \d+\) -->", " ", s)
+    s = re.sub(r"(?m)^#+\s*", "", s)
+    s = re.sub(r"(?m)^>.*$", " ", s)
     s = re.sub(r"\d\d/\d\d/\d\d \d\d:\d\d", " ", s)
     if togli_trattini:
         s = re.sub(r"(\w)-\s*\n\s*(\w)", r"\1\2", s)
@@ -42,13 +44,13 @@ def norm(s, togli_trattini):
     return re.sub(r"\s+", " ", s).strip()
 
 def pagina_di(testo_md, obiettivo):
-    """Restituisce la pagina (<!-- pag. N -->) in cui inizia l'obiettivo, o None."""
+    """Restituisce la pagina (<!-- pagina N (pdf M) -->) in cui inizia l'obiettivo, o None."""
     for togli in (False, True):
-        pezzi = re.split(r"(<!-- pag\. \d+ -->)", testo_md)
+        pezzi = re.split(r"(<!-- pagina \d+ \(pdf \d+\) -->)", testo_md)
         cumul, pagine = "", []
         pag = None
         for p in pezzi:
-            m = re.match(r"<!-- pag\. (\d+) -->", p)
+            m = re.match(r"<!-- pagina (\d+) \(pdf \d+\) -->", p)
             if m: pag = int(m.group(1)); continue
             pagine.append((pag, p))
         tutto = norm(testo_md, togli)
@@ -119,7 +121,7 @@ def main():
     anno = "2026/27"
     if "--anno" in sys.argv: anno = sys.argv[sys.argv.index("--anno") + 1]
     ids, totale_err = set(), 0
-    files = sorted((R / "contenuti").rglob("*.json"))
+    files = sorted([f for o in ("infanzia", "primaria", "secondaria") for f in (R / "contenuti" / o).rglob("*.json")])
     for f in files:
         e = valida(f, anno, ids)
         stato = "OK " if not e else "ERR"

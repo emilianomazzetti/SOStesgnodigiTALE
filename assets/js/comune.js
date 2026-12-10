@@ -1,6 +1,6 @@
 // Parti comuni a tutti i modelli: caricamento del materiale, barra, note per il docente, figure, stampa.
 import { el } from "./dom.js";
-import { leggi, imposta, impostaMaiuscoloAuto, pannello } from "./preferenze.js";
+import { leggi, imposta, impostaMaiuscoloAuto, pannello } from "./preferenze-attivita.js";
 import { bottoneAscolta, bottoneFerma } from "./voce.js";
 
 export const RADICE = new URL("../../", import.meta.url);
