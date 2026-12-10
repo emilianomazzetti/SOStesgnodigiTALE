@@ -1,0 +1,45 @@
+# Musica – Introduzione
+
+> **BOZZA – non è il testo ufficiale.** Fonte: `indicazioni/originali/Nuove indicazioni 2025 - bozza marzo 2025.pdf`, “Nuove Indicazioni 2025 – Materiali per il dibattito pubblico” (marzo 2025), pagine 116–121. Conversione automatica: prima di citare un obiettivo, confrontalo con il PDF e con il testo del D.M. 221/2025.
+
+<!-- pagina 116 del documento (pdf 117) -->
+
+
+## MUSICA
+
+
+L’educazione musicale nelle scuole è un elemento fondamentale per la formazione integrale dei giovani e per la conservazione del nostro patrimonio culturale. È essenziale riconoscere l'importanza della musica e garantire a tutti gli studenti un’educazione musicale di qualità. Solo così potremo assicurare che le future generazioni non siano private del piacere e dei benefici che la musica può offrire, e allo stesso tempo che il nostro straordinario patrimonio musicale continui a vivere e a prosperare (Uto Ughi).
+
+
+## PERCHÈ SI STUDIA LA MUSICA
+
+
+Il nostro Paese vanta un patrimonio musicale di inestimabile valore, con compositori e interpreti che hanno segnato la storia della musica classica innanzitutto (ma non solo). Pertanto è di fondamentale importanza formare a un’adeguata conoscenza musicale le nuove generazioni. La musica è veicolo di valori, emozioni e storia, capace di influenzare positivamente il benessere emotivo e sociale degli individui. Va insegnata e fatta apprendere sin dai primi passi della scolarizzazione perché non si può amare ciò che non si conosce. Investire nella musica e valorizzarne l’insegnamento a scuola già nel primo ciclo è essenziale per preparare una nuova generazione di appassionati sostenitori della musica in generale e conoscitori della classica in particolare. Senza, con questo, voler escludere i vari generi.
+
+Per queste ragioni anche la Musica ha ritrovato una sua centralità nella revisione delle Indicazioni. Un’educazione musicale appropriata dovrebbe iniziare sin dai primi istanti di vita, persino durante la gestazione, per contribuire alla formazione di una comunità di individui pienamente realizzati. Questo perché, ad esempio, l’ascolto di brani classici può produrre “impressioni che dureranno tutta una vita” ed è risaputo che nella prima età possono agire sul bambino influenze benefiche, sia sotto l’aspetto psicologico che biologico. Non c’è dubbio che l’educazione all’ascolto e lo sviluppo di molteplici competenze connesse alla disciplina musicale (es. produzione, esecuzione, interpretazione, improvvisazione, lettura e decodifica) possa dare ai bambini e ai giovani poi, un’impressione duratura, creare una significativa relazione, migliorare le abilità cognitive e di memorizzazione, oltre che orientare al bello. Il primo incontro di un bambino con la musica dovrebbe avvenire con il canto, modello di ogni strumento. Ogni scuola dovrebbe organizzare un coro. Quando si dice che il violino o il violoncello “cantano”, è perché il suono di questi strumenti si avvicina alla timbrica, all’espressività e all’efficacia della voce umana. A contatto con il canto, il bambino è stimolato nella sua immaginazione, nelle sue emozioni, nei suoi sogni e forse anche nelle sue aspirazioni. Inoltre si dovrebbero creare a scuola delle occasioni per far vivere a bambini e preadolescenti esperienze di contatto diretto con i ‘mondi’ della musica: portare le scolaresche a teatro, far loro incontrare i musicisti, ascoltare le prove, i loro racconti e instaurare un dialogo diretto tra artisti e ragazzi. La scuola italiana con le Nuove Indicazioni ambisce ad un progetto, quello di un’educazione musicale per tutti e al rafforzamento della conoscenza, descrizione e interpretazione di opere d’arte musicali in diversi contesti storico culturali. Si propone il rafforzamento della pratica del canto e dello studio di base degli strumenti musicali offrendo agli studenti, attraverso l’esperienza scolastica, una formazione integrale e inclusiva.
+
+L’educazione musicale di base, ben distinta da quella specialistica, va pensata come una non differenziata educazione alla musica ed educazione con la musica. Si deve conciliare l’alfabetizzazione musicale con la dimensione semantica musicale tenendo conto delle differenti esigenze formative, accordando abilità, conoscenze estetiche, concettuali, competenze e metaconoscenze. La musica è insegnabile e non deve essere considerata come un linguaggio chiuso e incomprensibile: occorre porre l’attenzione alla duplice dimensione, quella del senso-significato e quella della forma-struttura.
+
+La revisione delle Indicazioni è stata realizzata seguendo un’ottica verticale, con l’obiettivo di valorizzare la musica sin dalla scuola primaria e di accompagnare lo studente lungo tutto il suo percorso educativo. Nello specifico, le Nuove Indicazioni propizieranno l’attuazione delle seguenti azioni trasformative: a) promozione di azioni orientative di concerto con il Ministero dell’Università e della Ricerca (MUR), l’Alta Formazione Artistica, Musicale e Coreutica (AFAM) e il Ministero della Cultura (MiC), oltre che l’attivazione di partenariati con il territorio (teatri, radio, accademie). Questa rete di sinergie tra istituzioni educative e culturali consentirà di promuovere iniziative comuni, scambi di esperienze e un più ampio accesso a risorse e competenze specialistiche. Inoltre, potenzierà la capacità degli studenti di interagire con enti, associazioni
+
+<!-- pagina 117 del documento (pdf 118) -->
+
+culturali e di categoria, nonché con luoghi dell’arte; b) cura della mediazione plurale del sapere musicale, integrando sapientemente la promozione della vocalità, dell’ascolto, dell’interazione con lo strumento musicale e di diversi mezzi di rappresentazione della conoscenza, fra cui anche mediatori tecnologici a supporto dei processi di insegnamento-apprendimento musicale. Questo approccio plurale mira a formare cittadini consapevoli e culturalmente arricchiti, garantendo un’educazione musicale culturalmente rilevante, accessibile a tutti, inclusi gli studenti con disabilità, grazie a metodologie e strumenti adeguati; c) valorizzazione della dimensione intrinsecamente interdisciplinare del linguaggio musicale, con particolare attenzione ai raccordi con altre discipline artistiche e motorie (soprattutto nelle dimensioni coreuticoperformative), al fine di migliorare l’acquisizione delle competenze espressive e creative degli studenti.
+
+
+## FINALITÀ DELL’INSEGNAMENTO
+
+
+L’educazione musicale svolge un ruolo fondamentale nello sviluppo delle competenze sensoriali, cognitive, espressive e relazionali degli studenti. Attraverso l’ascolto attivo, l’esecuzione strumentale e vocale, il movimento e la produzione creativa, la musica favorisce la conoscenza di sé e degli altri, valorizzando la diversità culturale e promuovendo l’inclusione. Essa contribuisce alla maturazione del senso estetico e alla capacità di comprensione dei linguaggi sonori, sviluppando al tempo stesso abilità cognitive, sociali e affettive. In chiave interdisciplinare, la musica dialoga con le altre discipline – dall’arte alla matematica, dalla tecnologia alla storia – supportando il pensiero critico e la creatività. L’educazione musicale aiuta a prevenire il disagio e la dispersione scolastica, favorisce il rispetto delle regole e stimola la cooperazione, soprattutto in contesti di ensemble e orchestre scolastiche. Un’attenzione particolare va data all’esperienza diretta con la musica: l’ascolto guidato, il contatto con i musicisti, la partecipazione a concerti e attività laboratoriali permettono agli studenti di sviluppare una consapevolezza più profonda del patrimonio musicale. L’introduzione allo studio degli strumenti contribuisce a rendere la pratica musicale un’esperienza formativa completa, capace di educare al bello, al gusto estetico e al dialogo interculturale.
+
+Nella scuola del I ciclo, l’insegnamento della musica mira al perseguimento dei seguenti obiettivi generali:
+
+- Promuovere lo sviluppo integrale dello studente attraverso la sensibilità musicale e l’ascolto consapevole. La musica rappresenta un linguaggio che facilita la crescita emotiva, cognitiva e relazionale, creando connessioni profonde tra emozioni e pensiero critico.
+
+- Educare al gusto estetico e alla bellezza, avvicinando gli studenti al patrimonio musicale classico. Partecipare a concerti, incontrare musicisti e visitare luoghi culturali stimola un apprezzamento della musica come forma d’arte e mezzo di espressione universale.
+
+- Favorire il giudizio critico e la comprensione storica attraverso l’analisi musicale, contestualizzando le opere nel loro periodo storico e culturale.
+
+- Stimolare il lavoro di squadra e la collaborazione attraverso pratiche di ensemble, come orchestre scolastiche e cori, che promuovono il rispetto reciproco, l’ascolto attivo e la condivisione dei ruoli.
+
+- Favorire l’inclusione e il benessere tramite l’esperienza musicale corale e strumentale, che aiuta gli studenti a gestire le emozioni, migliorare la concentrazione e sviluppare una consapevolezza interculturale.
