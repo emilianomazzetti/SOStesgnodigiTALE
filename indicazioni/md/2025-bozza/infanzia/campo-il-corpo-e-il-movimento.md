@@ -1,18 +1,16 @@
-# Scuola dell’infanzia: campi di esperienza – CAMPO DI ESPERIENZA Il corpo e il movimento
+# Campo di esperienza: Il corpo e il movimento
 
-> **BOZZA – non è il testo ufficiale.** Fonte: `indicazioni/originali/Nuove indicazioni 2025 - bozza marzo 2025.pdf`, “Nuove Indicazioni 2025 – Materiali per il dibattito pubblico” (marzo 2025), pagine 22–34. Conversione automatica: prima di citare un obiettivo, confrontalo con il PDF e con il testo del D.M. 221/2025.
+> Fonte: `indicazioni/originali/Nuove indicazioni 2025 - bozza marzo 2025.pdf`, Nuove Indicazioni 2025 – Materiali per il dibattito pubblico (marzo 2025), pagine 26–28. **BOZZA superata dal testo definitivo 2025: non citare.** Conservata solo come confronto. Conversione automatica: per citare un obiettivo copia il testo da qui e controllalo sul PDF.
 
-<!-- pagina 26 del documento (pdf 27) -->
+<!-- pagina 26 (pdf 27) -->
 
 CAMPO DI ESPERIENZA Il corpo e il movimento
 
-
 ## FINALITÀ
-
 
 Il corpo rappresenta, fin dall’età neonatale, il principale canale di comunicazione con il mondo e di conoscenza
 
-<!-- pagina 27 del documento (pdf 28) -->
+<!-- pagina 27 (pdf 28) -->
 
 di sé, attraverso le percezioni ricavate dai cinque sensi e un uso sempre più raffinato della mano come strumento di esplorazione e di sperimentazione, in quanto organo dell’intelligenza. Il movimento rappresenta il primo fattore di apprendimento e di costruzione del proprio benessere psico-fisico, attraverso il ricercare, lo scoprire, il giocare, il saltare e il correre, in situazioni di vita quotidiana e in attività proposte durante la giornata scolastica.
 
@@ -22,9 +20,7 @@ L’odierna società non sempre è in grado di mette a disposizione dei più pic
 
 Una vita sempre più sedentaria e l’uso spesso incontrollato, fin dalla tenera età, di dispositivi digitali rappresentano un ostacolo a imparare a conoscere e ad esplorare il proprio ambiente di vita attraverso una molteplicità di esperienze, in grado di contribuire allo sviluppo di una maggiore consapevolezza dei fattori volti a garantire il benessere psicofisico e la costruzione di una reale immagine di sé e del proprio corpo. Apprendere l’utilizzo di strumenti e di piccoli attrezzi nello svolgimento di attività di vita pratica in forma ludica, anche in contesti educativi outdoor, consente l’acquisizione di una maggiore padronanza dei propri movimenti e una loro adeguata finalizzazione al compito affidato. Inoltre, favorisce l’adozione di corretti stili di vita, a cui possono contribuire anche le occasioni di educazione alla salute offerte dalla scuola dell’infanzia e dalle formazioni sociali del territorio, in termini di sensibilizzazione ad una corretta alimentazione, all’igiene personale e all’esperienza delle pause attive per la necessaria distensione. Bambine e bambini sono, in questo modo, messi nella condizione di imparare a leggere e a interpretare segni e messaggi provenienti dal proprio corpo e da quello altrui, per prendersi cura di sé e degli altri, averne rispetto, prevenire malattie o infortuni.
 
-
 ## COMPETENZE ATTESE
-
 
 - Maturare una prima padronanza della propria corporeità, nella consapevolezza delle sue potenzialità espressive, comunicative ed artistiche.
 
@@ -38,15 +34,13 @@ Una vita sempre più sedentaria e l’uso spesso incontrollato, fin dalla tenera
 
 - Riconoscere i segnali e i ritmi di funzionamento del proprio corpo, le differenze sessuali e di sviluppo.
 
-
 ## OBIETTIVI SPECIFICI
-
 
 - Sapersi esprimere e comunicare attraverso il corpo, per migliorare le proprie capacità percettive e la conoscenza di sé, degli altri e dell’ambiente.
 
 - Orientarsi nello spazio, sapersi muovere e coordinare con gli altri, provando gusto e piacere per il
 
-<!-- pagina 28 del documento (pdf 29) -->
+<!-- pagina 28 (pdf 29) -->
 
 movimento fisico e coreutico.
 
@@ -60,9 +54,7 @@ movimento fisico e coreutico.
 
 - Percepire e saper comunicare i propri malesseri, dolori e difficoltà legati al corpo.
 
-
 ## SUGGERIMENTI METODOLOGICI
-
 
 Le attività didattiche inerenti il campo d’esperienza “Il corpo e il movimento” richiedono, per le specifiche caratteristiche della fascia d’età 3-6 anni, un loro svolgimento in modalità ludica, con importanti ricadute anche sul piano cognitivo, della socializzazione e dell’espressività.
 

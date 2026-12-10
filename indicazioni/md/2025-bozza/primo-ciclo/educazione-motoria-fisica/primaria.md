@@ -1,15 +1,12 @@
-# Educazione motoria – Educazione fisica – SCUOLA PRIMARIA
+# Educazione motoria – Educazione fisica – Scuola primaria
 
-> **BOZZA – non è il testo ufficiale.** Fonte: `indicazioni/originali/Nuove indicazioni 2025 - bozza marzo 2025.pdf`, “Nuove Indicazioni 2025 – Materiali per il dibattito pubblico” (marzo 2025), pagine 133–140. Conversione automatica: prima di citare un obiettivo, confrontalo con il PDF e con il testo del D.M. 221/2025.
+> Fonte: `indicazioni/originali/Nuove indicazioni 2025 - bozza marzo 2025.pdf`, Nuove Indicazioni 2025 – Materiali per il dibattito pubblico (marzo 2025), pagine 135–136. **BOZZA superata dal testo definitivo 2025: non citare.** Conservata solo come confronto. Conversione automatica: per citare un obiettivo copia il testo da qui e controllalo sul PDF.
 
-<!-- pagina 135 del documento (pdf 136) -->
+<!-- pagina 135 (pdf 136) -->
 
 ## SCUOLA PRIMARIA
 
-
-
 ## COMPETENZE ATTESE AL TERMINE DELLA CLASSE QUINTA
-
 
 - Avere cura e rispetto di sé, degli altri e dell’ambiente come presupposto di uno stile di vita sano.
 
@@ -25,9 +22,7 @@
 
 - Esprimersi nell’ambito motorio valorizzando le proprie potenzialità.
 
-
 ## OBIETTIVI SPECIFICI DI APPRENDIMENTO AL TERMINE DELLA CLASSE TERZA
-
 
 Gli obiettivi, suddivisi in dimensioni, sono rappresentati da comportamenti osservabili in termini di competenze (abilità, conoscenze, attitudini) di riferimento da adeguare in relazione al contesto in cui si opera e ai diversi funzionamenti presenti nella classe.
 
@@ -45,9 +40,7 @@ Dimensione motoria:
 
 - Esercitare abilità ed elementari tattiche praticabili nelle attività di gioco.
 
-- Assumere progressiva consapevolezza delle modalità espressive e comunicative del corpo.
-
-Dimensione cognitiva:
+- Assumere progressiva consapevolezza delle modalità espressive e comunicative del corpo. Dimensione cognitiva:
 
 - Ricordare e comprendere regole e tattiche delle attività proposte.
 
@@ -67,15 +60,13 @@ Dimensione emotivo-relazionale:
 
 Gli strumenti più adeguati alla valutazione del conseguimento delle competenze sono rappresentati dall’osservazione finalizzata anche attraverso l’uso di griglie, rubriche valutative, integrate da test, questionari, check list, diari, prestando particolare attenzione al processo di apprendimento di ciascuno.
 
-
 ## OBIETTIVI SPECIFICI DI APPRENDIMENTO AL TERMINE DELLA CLASSE QUINTA
-
 
 Gli obiettivi, suddivisi in dimensioni, sono rappresentati da comportamenti osservabili in termini di competenze (abilità, conoscenze, attitudini) di riferimento da adeguare al contesto in cui si opera e ai diversi funzionamenti presenti nella classe.
 
 Dimensione dei comportamenti e stili di vita attivi e sani:
 
-<!-- pagina 136 del documento (pdf 137) -->
+<!-- pagina 136 (pdf 137) -->
 
 - Partecipare attivamente alle differenti tipologie di attività motorie e sportive proposte.
 
@@ -99,9 +90,7 @@ Dimensione cognitiva:
 
 - Strutturare una relazione costruttiva con l’ambiente di apprendimento.
 
-- Conoscere i principî di una sana alimentazione e la relazione con l’attività motoria.
-
-Dimensione sociale:
+- Conoscere i principî di una sana alimentazione e la relazione con l’attività motoria. Dimensione sociale:
 
 - Interagire in maniera collaborativa e rispettosa con tutti i compagni valorizzando le diversità. Dimensione emotivo-relazionale:
 
@@ -111,9 +100,7 @@ Dimensione sociale:
 
 Gli strumenti più adeguati alla valutazione e autovalutazione del conseguimento delle competenze sono rappresentati dall’osservazione finalizzata anche attraverso l’uso di griglie, rubriche valutative, integrate da test, questionari, check list, diari prestando particolare attenzione al processo di apprendimento del singolo.
 
-
 ## CONOSCENZE
-
 
 •
 

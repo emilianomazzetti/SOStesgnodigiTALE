@@ -1,16 +1,12 @@
 # Scienze – Introduzione
 
-> **BOZZA – non è il testo ufficiale.** Fonte: `indicazioni/originali/Nuove indicazioni 2025 - bozza marzo 2025.pdf`, “Nuove Indicazioni 2025 – Materiali per il dibattito pubblico” (marzo 2025), pagine 108–115. Conversione automatica: prima di citare un obiettivo, confrontalo con il PDF e con il testo del D.M. 221/2025.
+> Fonte: `indicazioni/originali/Nuove indicazioni 2025 - bozza marzo 2025.pdf`, Nuove Indicazioni 2025 – Materiali per il dibattito pubblico (marzo 2025), pagine 108–109. **BOZZA superata dal testo definitivo 2025: non citare.** Conservata solo come confronto. Conversione automatica: per citare un obiettivo copia il testo da qui e controllalo sul PDF.
 
-<!-- pagina 108 del documento (pdf 109) -->
-
+<!-- pagina 108 (pdf 109) -->
 
 ## SCIENZE
 
-
-
 ## PERCHÈ SI STUDIANO LE SCIENZE
-
 
 Le materie scientifiche costituiscono il fondamento della conoscenza del mondo naturale e rappresentano un pilastro essenziale per il progresso tecnologico e culturale della società. La scienza si basa sull’osservazione sistematica della realtà, sulla formulazione di ipotesi e sulla loro verifica attraverso esperimenti e modelli teorici, fornendo un metodo rigoroso per comprendere e interpretare i fenomeni che ci circondano. L’importanza dello studio delle discipline scientifiche risiede nella loro capacità di sviluppare il pensiero critico, di stimolare la curiosità verso la natura e i suoi meccanismi e di fornire strumenti per risolvere problemi concreti su piccola e grande scala.
 
@@ -20,9 +16,7 @@ L’educazione scientifica è inoltre uno strumento imprescindibile per formare 
 
 Le scienze, infine, non si limitano a un sapere statico, ma sono un campo in continua evoluzione, aperto a nuove scoperte e paradigmi. Lo studio delle discipline scientifiche, pertanto, non è solo un esercizio di acquisizione di conoscenze, ma un percorso di formazione continua che permette di comprendere il mondo e di partecipare attivamente al suo sviluppo, con la consapevolezza che la scienza è una costruzione collettiva, fondata sul rigore del metodo e sulla condivisione della conoscenza.
 
-
 ## FINALITÀ DELL’INSEGNAMENTO
-
 
 L'insegnamento delle Scienze nel primo ciclo di istruzione è caratterizzato da un approccio intrinsecamente interdisciplinare, attento al ruolo della creatività e dell'immaginazione e aperto agli ambiti artistici e musicali, volto a stimolare l'interesse e la curiosità verso l'esplorazione, lo studio, e la comprensione dei fenomeni naturali, delle modalità di vita animali e vegetali; della organizzazione generale del corpo umano, con particolare riguardo agli organi di senso; della struttura dei minerali.
 
@@ -46,7 +40,7 @@ Attraverso un approccio di tipo esperienziale e laboratoriale, gli obiettivi gen
 
 - Acquisire la capacità di argomentare, spiegare e motivare, in forma scritta e orale e con linguaggio
 
-<!-- pagina 109 del documento (pdf 110) -->
+<!-- pagina 109 (pdf 110) -->
 
 •
 
@@ -56,8 +50,6 @@ Attraverso un approccio di tipo esperienziale e laboratoriale, gli obiettivi gen
 
 appropriato.
 
-Acquisire consapevolezza dell'importanza della diversificazione delle fonti energetiche e
-
-dell'ottimizzazione dell'uso delle risorse.
+Acquisire consapevolezza dell'importanza della diversificazione delle fonti energetiche e dell'ottimizzazione dell'uso delle risorse.
 
 Acquisire consapevolezza del ruolo sociale, economico e culturale delle scienze e della tecnologia. Acquisire una visione positiva della scienza e della tecnologia e la fiducia nelle capacità degli esseri umani di superare le sfide di una società in rapida evoluzione.

@@ -1,12 +1,10 @@
-# Scuola dell’infanzia: campi di esperienza – Introduzione
+# Scuola dell’infanzia
 
-> **BOZZA – non è il testo ufficiale.** Fonte: `indicazioni/originali/Nuove indicazioni 2025 - bozza marzo 2025.pdf`, “Nuove Indicazioni 2025 – Materiali per il dibattito pubblico” (marzo 2025), pagine 22–34. Conversione automatica: prima di citare un obiettivo, confrontalo con il PDF e con il testo del D.M. 221/2025.
+> Fonte: `indicazioni/originali/Nuove indicazioni 2025 - bozza marzo 2025.pdf`, Nuove Indicazioni 2025 – Materiali per il dibattito pubblico (marzo 2025), pagine 22–25. **BOZZA superata dal testo definitivo 2025: non citare.** Conservata solo come confronto. Conversione automatica: per citare un obiettivo copia il testo da qui e controllalo sul PDF.
 
-<!-- pagina 22 del documento (pdf 23) -->
-
+<!-- pagina 22 (pdf 23) -->
 
 ## INDICAZIONI NAZIONALI PER LA SCUOLA DELL’INFANZIA
-
 
 La centralità della scuola dell’infanzia
 
@@ -28,7 +26,7 @@ La scuola dell’infanzia si trova oggi ad operare in una società complessa e i
 
 Fra i cambiamenti avvenuti negli ultimi decenni, si segnalano l’istituzione della scuola materna statale ai sensi della Legge 444 del 18 marzo 1968 e la delineazione delle finalità della scuola dell’infanzia nella Legge-delega n. 53/2003. Il D.Lgs. n.65/2017 ha introdotto il Sistema integrato di educazione e di istruzione dalla nascita ai 6 anni (Sistema integrato “zerosei”), che comprende i servizi educativi per la prima infanzia e le scuole dell’infanzia statali e paritarie, a cui si rivolgono le Linee pedagogiche per il Sistema integrato “zerosei”, approvate con Decreto Ministeriale n. 334 del 22 novembre 2021.
 
-<!-- pagina 23 del documento (pdf 24) -->
+<!-- pagina 23 (pdf 24) -->
 
 nuove povertà, dell’inclusione, dell’interculturalità e del plurilinguismo, della diffusione dei nuovi media, della cultura digitale e dell’intelligenza artificiale, di un mercato del lavoro sempre più mutevole. Per questo motivo, non può esimersi dal riconoscere la centralità di ogni bambina e di ogni bambino nei loro peculiari bisogni formativi, così come dei valori della partecipazione, dell’accoglienza e del rispetto dell’unicità di tutti e di ciascuno. L’esercizio di un’azione inclusiva, quale dimensione strutturale e funzionale della scuola dell’infanzia, avviene nella consapevolezza dei processi di coevoluzione dei contesti educativi, scolastici e sociali, dell’importanza di gestire con intenzionalità pedagogica gli inevitabili rischi e tensioni insiti nella negoziazione quotidiana delle differenze.
 
@@ -46,7 +44,7 @@ Il mantenimento del costrutto di “campi di esperienza”, introdotto per la pr
 
 Le Nuove Indicazioni offrono, per ciascun campo di esperienza, tracciati aperti di finalità, competenze attese, obiettivi specifici e suggerimenti metodologici, mettendo a disposizione degli insegnanti ‘quadri culturali per interpretare e amplificare le esperienze dei bambini’ (Linee pedagogiche per il sistema integrato “zerosei”). Si tratta di riferimenti simbolico-culturali, ritenuti fondamentali per progettare attività didattiche finalizzate a
 
-<!-- pagina 24 del documento (pdf 25) -->
+<!-- pagina 24 (pdf 25) -->
 
 favorire l’espressione personale, la scoperta e l’acquisizione di conoscenze, il gioco, la creatività e la curiosità, gli scambi sociali, l’avvio ad una prima competenza riflessiva, lo svolgimento di semplici attività manuali anche in contatto diretto con la natura, in stretta continuità con quanto realizzato nei servizi educativi per la prima infanzia e nei più ampi ecosistemi formativi, secondo quanto suggerito dalle Linee pedagogiche per il sistema integrato “zerosei”.
 
@@ -70,7 +68,7 @@ Come affermato dalle Linee pedagogiche per il sistema integrato “zerosei”, l
 
 Gli insegnanti, così preparati, sanno trasformare anche gli imprevisti e i momenti critici in occasioni significative di educazione e di formazione, perché sono consapevoli della natura dell’infanzia come fase
 
-<!-- pagina 25 del documento (pdf 26) -->
+<!-- pagina 25 (pdf 26) -->
 
 cruciale della vita di ogni essere umano su una molteplicità di piani (fisico, psichico, morale, ecc.), ma anche delle principali questioni educative e sociali ad essa connesse. L’attuale contesto storico e culturale si caratterizza, nel nostro Paese, per un forte decremento demografico, un innalzamento dell’età in cui si diventa genitori, la nascita di nuove forme di famiglia, lo sviluppo di una società interculturale e plurilingue e una sempre maggiore diffusione degli strumenti digitali e dell’intelligenza artificiale.
 

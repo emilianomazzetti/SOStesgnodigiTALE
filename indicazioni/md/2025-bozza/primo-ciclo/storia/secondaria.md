@@ -1,15 +1,12 @@
-# Storia – SCUOLA SECONDARIA DI PRIMO GRADO
+# Storia – Scuola secondaria di primo grado
 
-> **BOZZA – non è il testo ufficiale.** Fonte: `indicazioni/originali/Nuove indicazioni 2025 - bozza marzo 2025.pdf`, “Nuove Indicazioni 2025 – Materiali per il dibattito pubblico” (marzo 2025), pagine 68–77. Conversione automatica: prima di citare un obiettivo, confrontalo con il PDF e con il testo del D.M. 221/2025.
+> Fonte: `indicazioni/originali/Nuove indicazioni 2025 - bozza marzo 2025.pdf`, Nuove Indicazioni 2025 – Materiali per il dibattito pubblico (marzo 2025), pagine 73–77. **BOZZA superata dal testo definitivo 2025: non citare.** Conservata solo come confronto. Conversione automatica: per citare un obiettivo copia il testo da qui e controllalo sul PDF.
 
-<!-- pagina 73 del documento (pdf 74) -->
+<!-- pagina 73 (pdf 74) -->
 
 ## SCUOLA SECONDARIA DI PRIMO GRADO
 
-
-
 ## COMPETENZE ATTESE AL TERMINE DELLA CLASSE TERZA
-
 
 - Conoscenza storica. Acquisire una buona conoscenza dei principali fatti, processi e personaggi storici, comprendendo il loro ruolo e significato nel contesto storico.
 
@@ -19,9 +16,7 @@
 
 - Orientamento nel presente e cittadinanza attiva. Utilizzare le proprie conoscenze del passato per avvicinare i problemi del mondo contemporaneo; avere una prima consapevolezza delle diversità culturali attuali.
 
-
 ## OBIETTIVI SPECIFICI DI APPRENDIMENTO AL TERMINE DELLA CLASSE TERZA
-
 
 - Comprendere e analizzare i principali fatti ed eventi storici. Conoscere i principali fatti storici e i loro nessi interni, cogliendone le differenze anche in riferimento alla realtà europea e mondiale.
 
@@ -37,13 +32,11 @@
 
 - Padroneggiare un'adeguata capacità di esposizione. Sapere esporre oralmente le proprie conoscenze storiche utilizzando linguaggio e terminologia appropriati.
 
-
 ## CONOSCENZE
-
 
 I contenuti seguenti assegnano uno spazio largamente prevalente alla storia europea e degli Stati Uniti per una precisa ragione. Pur essendo sempre più venute alla nostra attenzione le vicende dell’intero pianeta, resta il fatto che le finalità indicate sopra possono essere raggiunte solo rinunciando preliminarmente all’ambizione enciclopedica di parlare della storia universale, che vorrebbe dire necessariamente occuparsi un poco, o pochissimo, di ogni cosa. Per contro tali finalità implicano la centralità della storia occidentale, ed europea in
 
-<!-- pagina 74 del documento (pdf 75) -->
+<!-- pagina 74 (pdf 75) -->
 
 particolare, storia che ha rappresentato in misura decisiva il contesto in cui affonda le sue radici la secolare vicenda italiana. Contesto solo intendendo il quale si può capire il processo di formazione della nostra cultura e delle nostre istituzioni democratiche.
 
@@ -167,9 +160,7 @@ L’Italia in guerra.
 
 La disintegrazione dell’Europa liberale: comunismo, fascismo, nazismo.
 
-L’Italia fascista: la conquista del potere, la costruzione del regime, gli oppositori.
-
-La società di massa e il secolo americano.
+L’Italia fascista: la conquista del potere, la costruzione del regime, gli oppositori. La società di massa e il secolo americano.
 
 La Seconda guerra mondiale, lo sterminio degli ebrei.
 
@@ -185,15 +176,13 @@ Verso l’unità europea e la fine dei regimi comunisti.
 
 L’esperienza politica dell’Italia repubblicana dalla Costituzione alle inchieste di Mani pulite. Box 1
 
-
 ## ESEMPIO DI MODULI INTERDISCIPLINARI DI APPRENDIMENTO
-
 
 Titolo: La mia città, il mio paese, il mio quartiere: esplorare il passato e il presente del territorio Classe: quinto anno della scuola primaria
 
 Gli studenti esploreranno il loro territorio per comprenderne la storia, l’evoluzione e il valore culturale. Attraverso il confronto con fonti storiche, mappe e testimonianze, impareranno a leggere il paesaggio urbano
 
-<!-- pagina 75 del documento (pdf 76) -->
+<!-- pagina 75 (pdf 76) -->
 
 e a collegarlo agli eventi del passato. L'attività include l'osservazione diretta, la rappresentazione grafica e la narrazione scritta, stimolando un apprendimento attivo e interdisciplinare.
 
@@ -253,13 +242,11 @@ Prerequisiti
 
 - Attitudine al lavoro in gruppo.
 
-<!-- pagina 76 del documento (pdf 77) -->
+<!-- pagina 76 (pdf 77) -->
 
 Box 2
 
-
 ## SUGGERIMENTI METODOLOGICO-DIDATTICI PER I DOCENTI
-
 
 Per favorire la capacità di orientarsi nella ‘linea del tempo’ e di comprendere almeno alcune semplici periodizzazioni, già nell’ultimo biennio della scuola primaria appare necessario promuovere la conoscenza e la memorizzazione di date, fatti, personaggi, anche tramite esercizi da svolgere collettivamente. Una volta acquisiti tali contenuti fondanti, gli alunni saranno guidati a riconoscere i rapporti di causa-effetto e di interrelazione tra eventi, processi e fenomeni. In questa prospettiva, sarà fondamentale privilegiare, da parte dell’insegnante, la dimensione della narrazione, particolarmente efficace in questa età di formazione. Non abbia timore l’insegnante di ricorrere nella sua esposizione al coinvolgimento anche emotivo e sentimentale dei giovani allievi, facendo uso di episodi particolari anche aneddotici, che fanno ancora parte della cultura del nostro paese (per la storia romana, ad esempio, il sacrificio di Muzio Scevola o l’apologo di Menenio Agrippa). Così come non escluda la possibilità di animare la sua lezione invitando gli alunni a comporre testi letterari propri o a sceneggiare un particolare avvenimento storico che sarà poi rappresentato dalla classe. Lo studio della storia nella scuola primaria può incentrarsi su alcuni snodi storico-cronologici di particolare rilievo per la loro portata epocale, traducibili in specifiche unità didattiche (ad esempio: la nascita e la diffusione del modello greco di città, l’eredità di Roma nei paesaggi rurali e urbani d’Italia; l’Impero Romano come sistema statuale “sovranazionale”).
 
@@ -267,17 +254,13 @@ L’insegnamento potrà avvalersi naturalmente di approcci metodologici tradizio
 
 Altrettanto validi sono i materiali tratti dalle fonti audiovisive: sono disponibili ottimi programmi della RAI (RAI Scuola, sezione ‘Storia’; RAI Storia; RAI 5) e in Rete o in internet sono reperibili documentari e lezioni di argomento storico. Spetterà ovviamente all’insegnante scegliere attentamente quali di questi sussidi, e in quale misura, sia opportuno utilizzare nelle unità didattiche.
 
-È necessario ribadire l’importanza centrale che nell’insegnamento/apprendimento della storia hanno i fatti, gli eventi, le date, nonché l’importanza che in alcuni snodi essenziali ha avuto la singola personalità umana. In questa prospettiva, sarà fondamentale privilegiare, da parte dell’insegnante, la dimensione della narrazione, particolarmente coinvolgente in questa fase di formazione. Sempre più, poi, le vicende mondiali attuali, smentendo ogni sopravvalutazione degli elementi economici e strutturali, indicano l’indubbio rilievo che hanno storicamente i valori e gli aspetti in senso lato culturali (tra cui principale è quello religioso), che quindi dovranno essere portati all’attenzione degli studenti. Da ultimo, l’insegnante non abbia timore di ricorrere nella sua esposizione al coinvolgimento dei giovani allievi, facendo ricorso a fonti particolarmente suggestive (ad esempio, una novella di Boccaccio sulla vita quotidiana nel comune, la pagina della Storia d’Italia di Guicciardini sul modo nuovo di combattere dei francesi guidati da Carlo VIII in Italia, qualche lettera di soldati italiani nella prima guerra mondiale o di partigiani durante la Resistenza).Per guidare gli alunni, e magari appassionarli alla conoscenza del passato, un ruolo importante può giocare la dimestichezza con il patrimonio culturale presente su tutto il territorio italiano. Particolarmente proficue, partendo dalla dimensione locale, possono essere le visite a luoghi, siti, monumenti di esemplarità storica.
-
-Box 3
-
+È necessario ribadire l’importanza centrale che nell’insegnamento/apprendimento della storia hanno i fatti, gli eventi, le date, nonché l’importanza che in alcuni snodi essenziali ha avuto la singola personalità umana. In questa prospettiva, sarà fondamentale privilegiare, da parte dell’insegnante, la dimensione della narrazione, particolarmente coinvolgente in questa fase di formazione. Sempre più, poi, le vicende mondiali attuali, smentendo ogni sopravvalutazione degli elementi economici e strutturali, indicano l’indubbio rilievo che hanno storicamente i valori e gli aspetti in senso lato culturali (tra cui principale è quello religioso), che quindi dovranno essere portati all’attenzione degli studenti. Da ultimo, l’insegnante non abbia timore di ricorrere nella sua esposizione al coinvolgimento dei giovani allievi, facendo ricorso a fonti particolarmente suggestive (ad esempio, una novella di Boccaccio sulla vita quotidiana nel comune, la pagina della Storia d’Italia di Guicciardini sul modo nuovo di combattere dei francesi guidati da Carlo VIII in Italia, qualche lettera di soldati italiani nella prima guerra mondiale o di partigiani durante la Resistenza).Per guidare gli alunni, e magari appassionarli alla conoscenza del passato, un ruolo importante può giocare la dimestichezza con il patrimonio culturale presente su tutto il territorio italiano. Particolarmente proficue, partendo dalla dimensione locale, possono essere le visite a luoghi, siti, monumenti di esemplarità storica. Box 3
 
 ## SUGGERIMENTI DI POSSIBILI IBRIDAZIONI TECNOLOGICHE
 
-
 L'insegnamento della storia, nell'era digitale, si arricchisce di una vasta gamma di opportunità didattiche innovative e stimolanti. L'integrazione delle tecnologie non solo potenzia l'accesso a risorse e materiali, ma trasforma anche il modo con cui gli studenti interagiscono con il passato, permettendo loro di esplorare la storia in modi dinamici, coinvolgenti e partecipativi, affiancando i tradizionali metodi frontali che restano tuttavia fondamentali.
 
-<!-- pagina 77 del documento (pdf 78) -->
+<!-- pagina 77 (pdf 78) -->
 
 Alcuni programmi gratuiti offrono la possibilità di esplorare mappe storiche in modo visivo, permettendo agli studenti di navigare attraverso territori ed eventi passati da una prospettiva spaziale. Le mappe interattive, in particolare, evidenziano le trasformazioni nel tempo di città, confini e paesaggi, rendendo le dinamiche storiche visibili e immediatamente comprensibili, mentre la visualizzazione dei cambiamenti geospaziali stimola una riflessione sul passato.
 

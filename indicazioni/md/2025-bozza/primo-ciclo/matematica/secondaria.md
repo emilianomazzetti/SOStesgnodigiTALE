@@ -1,15 +1,12 @@
-# Matematica – SCUOLA SECONDARIA DI PRIMO GRADO
+# Matematica – Scuola secondaria di primo grado
 
-> **BOZZA – non è il testo ufficiale.** Fonte: `indicazioni/originali/Nuove indicazioni 2025 - bozza marzo 2025.pdf`, “Nuove Indicazioni 2025 – Materiali per il dibattito pubblico” (marzo 2025), pagine 90–100. Conversione automatica: prima di citare un obiettivo, confrontalo con il PDF e con il testo del D.M. 221/2025.
+> Fonte: `indicazioni/originali/Nuove indicazioni 2025 - bozza marzo 2025.pdf`, Nuove Indicazioni 2025 – Materiali per il dibattito pubblico (marzo 2025), pagine 94–100. **BOZZA superata dal testo definitivo 2025: non citare.** Conservata solo come confronto. Conversione automatica: per citare un obiettivo copia il testo da qui e controllalo sul PDF.
 
-<!-- pagina 94 del documento (pdf 95) -->
+<!-- pagina 94 (pdf 95) -->
 
 ## SCUOLA SECONDARIA DI PRIMO GRADO
 
-
-
 ## COMPETENZE ATTESE AL TERMINE DELLA CLASSE TERZA
-
 
 Nella scuola secondaria di primo grado, le competenze sviluppate nella scuola primaria vengono consolidate e approfondite, consentendo agli studenti di applicare il ragionamento logico in contesti via via più complessi. Il processo di astrazione si rafforza permettendo agli studenti di riconoscere schemi logici e di confrontarsi con le prime dimostrazioni matematiche, come il Teorema di Pitagora. In questa fase l’accento è posto sull’analisi critica e sulla capacità di formulare ipotesi, verificandole attraverso metodi scientifici. L’approccio diventa più sistematico, Si parte da un processo induttivo che ha origine nell’esperienza pratica per elaborare regole astratte, e si prosegue con un processo deduttivo per applicare le regole generali precedentemente trovate anche in contesti differenti. Questo approccio fa sviluppare agli studenti capacità di porre problemi, di problem solving e di saper organizzare le conoscenze acquisite in modo originale e produttivo. La conoscenza scientifica diventa un elemento fondamentale per formare cittadini responsabili.
 
@@ -17,7 +14,7 @@ Nella scuola secondaria di primo grado, le competenze sviluppate nella scuola pr
 
 - Muoversi con sicurezza nel calcolo anche con i numeri razionali, padroneggiandone le diverse
 
-<!-- pagina 95 del documento (pdf 96) -->
+<!-- pagina 95 (pdf 96) -->
 
 rappresentazioni e stima la grandezza di un numero e il risultato di operazioni.
 
@@ -65,9 +62,7 @@ Per Informatica:
 
 - Rielaborare, per migliorarli, i programmi strutturandoli in componenti modulari come funzioni e procedure.
 
-
 ## OBIETTIVI SPECIFICI DI APPRENDIMENTO AL TERMINE DELLA CLASSE TERZA
-
 
 Numeri
 
@@ -83,7 +78,7 @@ Numeri
 
 - Utilizzare frazioni equivalenti e numeri decimali per denotare uno stesso numero razionale in diversi modi,
 
-<!-- pagina 96 del documento (pdf 97) -->
+<!-- pagina 96 (pdf 97) -->
 
 essendo consapevole di vantaggi e svantaggi delle diverse rappresentazioni.
 
@@ -167,7 +162,7 @@ Per Informatica:
 
 - Riconoscere se due rappresentazioni alternative semplici della stessa informazione sono intercambiabili per
 
-<!-- pagina 97 del documento (pdf 98) -->
+<!-- pagina 97 (pdf 98) -->
 
 i propri scopi.
 
@@ -199,9 +194,7 @@ i propri scopi.
 
 - Ristrutturare programmi per migliorarne la comprensibilità.
 
-
 ## CONOSCENZE
-
 
 - Numeri. Numeri naturali, numeri interi, frazioni e numeri decimali e loro rappresentazione sulla retta. Operazioni con i numeri conosciuti: addizioni, sottrazioni, moltiplicazioni, divisioni, ordinamenti e confronti tra i numeri, e loro proprietà; rapporto fra numeri o misure e sua rappresentazione in forma decimale e mediante frazione; frazioni equivalenti e numeri decimali per denotare uno stesso numero razionale in diversi modi; percentuale e variazione percentuale; numeri primi e scomposizione di numeri naturali in fattori primi; divisibilità: multipli e divisori di un numero naturale, e multipli e divisori comuni a più numeri, minimo comune multiplo e massimo comune divisore; potenze, proprietà e operazioni con le potenze; radice quadrata come operatore inverso dell’elevamento al quadrato e problema dell’incommensurabilità; impossibilità di trovare una frazione o un numero decimale che elevato al quadrato dà 2, o altri numeri interi; scale graduate in contesti significativi per le scienze e per la tecnica.
 
@@ -213,13 +206,11 @@ i propri scopi.
 
 - Informatica: Sistemi di codifica; rappresentazione di dati strutturati; strutture di dati fondamentali (vettore, lista, coda, pila, albero, grafo); dati complessi (immagini, video, musica); esecutore/interprete di un algoritmo; verifica della correttezza degli algoritmi; scomposizione di problemi; modelli algoritmici di semplici fenomeni e processi naturali e artificiali; algoritmi di scansione, ricerca e ordinamento; linguaggio di programmazione (sintassi e semantica); funzioni con parametri; procedure; variabili e assegnazione; condizioni logiche; annidamento di strutture di controllo; stato dell’esecuzione; realizzazione, modifica e miglioramento di programmi informatici.
 
-<!-- pagina 98 del documento (pdf 99) -->
+<!-- pagina 98 (pdf 99) -->
 
 Box 1
 
-
 ## ESEMPIO DI MODULO INTERDISCIPLINARE DI APPRENDIMENTO
-
 
 Titolo: L’irrazionalità: un ponte tra Matematica, Musica, Arte e Letteratura
 
@@ -281,9 +272,7 @@ Risultati attesi
 
 - Maggiore consapevolezza dell’influenza della Matematica nella musica, nell’arte e nella letteratura.
 
-- Capacità di applicare concetti matematici in contesti creativi e interdisciplinari.
-
-Raccordi interdisciplinari
+- Capacità di applicare concetti matematici in contesti creativi e interdisciplinari. Raccordi interdisciplinari
 
 - Musica: intonazione, armonia e matematica della scala musicale.
 
@@ -297,7 +286,7 @@ Prerequisiti
 
 - Conoscenza dei numeri razionali e delle frazioni.
 
-<!-- pagina 99 del documento (pdf 100) -->
+<!-- pagina 99 (pdf 100) -->
 
 •
 
@@ -313,9 +302,7 @@ Interesse per collegamenti tra discipline scientifiche e umanistiche
 
 Box 2
 
-
 ## SUGGERIMENTI METODOLOGICO-DIDATTICI PER I DOCENTI
-
 
 - Definire e proporre percorsi strutturati, basati sulla concatenazione logica dei concetti e sulla relazione •
 
@@ -339,17 +326,11 @@ Box 2
 
 tra obiettivi di apprendimento e le corrispondenti esplorazioni e attività sperimentali. Considerare le attività di laboratorio come parte integrante della didattica che facilita i processi di apprendimento. Definire attività che contrastino lo stereotipo che la scienza come disciplina per pochi e incoraggiare gli alunni che mostrano difficoltà. Prevedere, ove possibile, seminari divulgativi, anche da parte di esperti, in presenza o in streaming, finalizzati a stimolare l’interesse degli alunni per le materie scientifiche, mettendo in evidenza anche i successi delle donne in campo scientifico.
 
-Concentrarsi e soffermarsi sui concetti fondamentali, senza lasciarsi condizionare dalla necessità di terminare il “programma”. È molto più utile che gli alunni abbiano compreso a fondo tutte le idee fondamentali, piuttosto che abbiamo studiato molti concetti senza assimilarli completamente.
+Concentrarsi e soffermarsi sui concetti fondamentali, senza lasciarsi condizionare dalla necessità di terminare il “programma”. È molto più utile che gli alunni abbiano compreso a fondo tutte le idee fondamentali, piuttosto che abbiamo studiato molti concetti senza assimilarli completamente. È importante che l’insegnante definisca e realizzi contesti didattici adeguati: in tali contesti saranno privilegiate attività di soluzione e di costruzione di problemi, nonché attività di matematizzazione e di modellizzazione.
 
-È importante che l’insegnante definisca e realizzi contesti didattici adeguati: in tali contesti saranno privilegiate attività di soluzione e di costruzione di problemi, nonché attività di matematizzazione e di modellizzazione.
+Dare grande importanza ai contesti ludici e agli strumenti, dai più semplici, come i materiali poveri manipolabili, fino agli strumenti tecnologici digitali più complessi che possono per esempio facilitare la visualizzazione, perché fungono da mediatori nei processi di acquisizione della conoscenza e supportano la comprensione del nesso tra idee matematiche, informatiche, scientifiche, tecnologiche e umanistiche. Le metodologie didattiche basate sulla gamification possono aumentare il coinvolgimento e la partecipazione attiva degli allievi.
 
-Dare grande importanza ai contesti ludici e agli strumenti, dai più semplici, come i materiali poveri manipolabili, fino agli strumenti tecnologici digitali più complessi che possono per esempio facilitare la visualizzazione, perché fungono da mediatori nei processi di acquisizione della conoscenza e supportano la comprensione del nesso tra idee matematiche, informatiche, scientifiche, tecnologiche e umanistiche. Le metodologie didattiche basate sulla gamification possono aumentare il coinvolgimento e la
-
-partecipazione attiva degli allievi.
-
-In un contesto didattico ispirato al “nuovo umanesimo”, l’unità dei saperi e l’approccio trasversale alle discipline risultano strategici per l’evoluzione armonica della personalità dello studente, soggetto principale di ogni azione culturale. Perciò è importante definire percorsi di orientamento
-
-interdisciplinare, in cui la Matematica è intesa come metodo di approccio alla realtà e ai problemi e come strumento per sviluppare la capacità di prendere decisioni consapevoli.
+In un contesto didattico ispirato al “nuovo umanesimo”, l’unità dei saperi e l’approccio trasversale alle discipline risultano strategici per l’evoluzione armonica della personalità dello studente, soggetto principale di ogni azione culturale. Perciò è importante definire percorsi di orientamento interdisciplinare, in cui la Matematica è intesa come metodo di approccio alla realtà e ai problemi e come strumento per sviluppare la capacità di prendere decisioni consapevoli.
 
 Promuovere l’utilizzo di diversi registri semiotici per rappresentare gli stessi concetti matematici, passando da un ambito ad un altro, attraverso l’uso di esempi e controesempi. Insegnare a diventare rigorosi. Condurre l’alunno verso la costruzione delle idee matematiche astratte attraverso un processo di evoluzione dei significati, che da personali ed intuitivi, diventano significati matematici. Tenere sempre presente la duplice valenza culturale e strumentale della Matematica, anche attraverso la prospettiva storica dei contenuti in atto.
 
@@ -359,19 +340,15 @@ Un aspetto fondamentale nella pratica didattica è quello di lavorare sul concet
 
 Particolare attenzione va dedicata all’attuazione del percorso formativo sull’Informatica, che a questo livello di istruzione deve esplorare e sperimentare come questa disciplina consenta di: modellare problemi, raccoglierne, rappresentare e organizzare i dati, usare linguaggi artificiali per la descrizione di problemi e dati, e per elaborazioni automatiche degli stessi, e riconoscere come alcune soluzioni possano essere riusate e applicate a problemi simili.
 
-Da un lato, la pratica laboratoriale è centrale per sviluppare e consolidare le competenze
+Da un lato, la pratica laboratoriale è centrale per sviluppare e consolidare le competenze dell’Informatica. Dall’altro, è importante che la comprensione dei concetti fondamentali alla base di questa disciplina non sia subordinata a una loro incarnazione digitale, circostanza che ne ridurrebbe il
 
-dell’Informatica. Dall’altro, è importante che la comprensione dei concetti fondamentali alla base di questa disciplina non sia subordinata a una loro incarnazione digitale, circostanza che ne ridurrebbe il
-
-<!-- pagina 100 del documento (pdf 101) -->
+<!-- pagina 100 (pdf 101) -->
 
 valore educativo generale. Ciò può essere realizzato anche esaminando tali concetti nel vissuto concreto e senza tecnologia digitale (modalità cosiddetta "unplugged"), eventualmente ispirandosi allo sviluppo storico delle idee stesse.
 
 Box 3
 
-
 ## SUGGERIMENTI DI POSSIBILI IBRIDAZIONI TECNOLOGICHE
-
 
 Per la Matematica
 

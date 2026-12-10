@@ -1,15 +1,12 @@
-# Italiano – SCUOLA PRIMARIA
+# Italiano – Scuola primaria
 
-> **BOZZA – non è il testo ufficiale.** Fonte: `indicazioni/originali/Nuove indicazioni 2025 - bozza marzo 2025.pdf`, “Nuove Indicazioni 2025 – Materiali per il dibattito pubblico” (marzo 2025), pagine 36–47. Conversione automatica: prima di citare un obiettivo, confrontalo con il PDF e con il testo del D.M. 221/2025.
+> Fonte: `indicazioni/originali/Nuove indicazioni 2025 - bozza marzo 2025.pdf`, Nuove Indicazioni 2025 – Materiali per il dibattito pubblico (marzo 2025), pagine 38–41. **BOZZA superata dal testo definitivo 2025: non citare.** Conservata solo come confronto. Conversione automatica: per citare un obiettivo copia il testo da qui e controllalo sul PDF.
 
-<!-- pagina 38 del documento (pdf 39) -->
+<!-- pagina 38 (pdf 39) -->
 
 ## SCUOLA PRIMARIA
 
-
-
 ## COMPETENZE ATTESE AL TERMINE DELLA CLASSE QUINTA
-
 
 Lingua e Letteratura
 
@@ -23,15 +20,13 @@ Lingua e Letteratura
 
 - Scrivere, riassumere. Essere in grado di scrivere testi che illustrino le proprie esperienze di vita, gli oggetti, i luoghi e le persone che popolano il proprio ambiente, anche prendendo spunto da testi elementari (serie di immagini, trafiletti, aforismi, brevissimi racconti) che potranno essere sintetizzati e rielaborati; essere in grado di riassumere testi semplici in maniera chiara e ordinata; essersi abituati ad essere precisi: la naturale creatività è un’attitudine da difendere e coltivare, ma è bene che, quando un testo diventa ‘pubblico’, cioè quando viene condiviso con l’insegnante e i compagni, aderisca a certe elementari norme formali (grafia comprensibile, chiara strutturazione del testo, rispetto dei margini eccetera), delle quali è bene appropriarsi sin dai primi anni dell’istruzione.
 
-
 ## OBIETTIVI SPECIFICI DI APPRENDIMENTO AL TERMINE DELLA CLASSE TERZA
-
 
 Lingua e letteratura
 
 - Alfabeto. Conoscere l’ordine alfabetico delle 21 lettere dell’italiano e quello esteso a 26 lettere con i caratteri
 
-<!-- pagina 39 del documento (pdf 40) -->
+<!-- pagina 39 (pdf 40) -->
 
 assunti da altre lingue (J, K, W, X, Y).
 
@@ -47,9 +42,7 @@ assunti da altre lingue (J, K, W, X, Y).
 
 - Scrittura. Saper registrare e organizzare dati e istruzioni; saper produrre facili testi di tipo descrittivo, narrativo, argomentativo (per esempio una breve lettera o una e-mail), esprimendo in modo corretto le proprie idee.
 
-
 ## OBIETTIVI SPECIFICI DI APPRENDIMENTO AL TERMINE DELLA CLASSE QUINTA
-
 
 Lingua e Letteratura
 
@@ -63,13 +56,11 @@ Lingua e Letteratura
 
 - Lettura e interpretazione dei testi letterari. Essere in grado di leggere sia silenziosamente sia ad alta voce; comprendere il significato di semplici testi scritti riconoscendone la funzione (descrivere, narrare, fornire istruzioni, eccetera) e individuandone gli elementi essenziali (personaggi, luoghi, tempi); aver acquisito familiarità con semplici testi letterari, in prosa e in versi, che attivino la propria competenza interpretativa; comprendere l’importanza della componente sonora del linguaggio (timbro, intonazione, accentazione, pause) e delle figure di suono nei testi poetici (rime, assonanze e consonanze, ritmo), e sapersi servire dell’una e delle altre nella produzione di testi creativi (uno slogan, un breve testo in versi); essere in grado di sfruttare le informazioni contenute nella titolazione, nelle immagini e nelle didascalie per farsi un’idea del testo che si intende leggere; saper leggere e confrontare informazioni provenienti da testi diversi per farsi un’idea di un argomento e per trovare spunti a partire dai quali parlare o scrivere.
 
-<!-- pagina 40 del documento (pdf 41) -->
+<!-- pagina 40 (pdf 41) -->
 
 - Scrittura di testi argomentativi e creativi. Essere in grado di produrre semplici testi scritti coesi e coerenti che riferiscano esperienze proprie o altrui (autobiografia, biografia, racconto, eccetera), esprimano opinioni o stati d’animo, espongano temi nella forma della relazione o del riassunto, diano informazioni, per esempio nella forma di una lettera o di una e-mail; saper scrivere una lettera indirizzata a destinatari noti, adeguando le forme espressive al destinatario e alla situazione comunicativa; saper esprimere per iscritto esperienze, emozioni, stati d’animo, idee sotto forma di diario; essere in grado di collaborare alla redazione di testi scritti a più mani in cui si fanno resoconti di esperienze scolastiche, si illustra un procedimento, si registrano opinioni su un argomento trattato in classe.
 
-
 ## CONOSCENZE
-
 
 Lingua
 
@@ -81,4 +72,4 @@ Per fare in modo che gli studenti imparino a leggere e a scrivere correttamente 
 
 Perché gli studenti si familiarizzino con la lettura, è opportuno che l’insegnante incoraggi alla lettura integrale di almeno due brevi libri l’anno, eventualmente in parte letti in classe o nella biblioteca scolastica, organizzando a lettura finita una discussione collettiva, anche aiutandosi con immagini e brevi filmati, ed evitando invece forme coercitive di rielaborazione scritta o ‘scheda’. La lettura integrale deve sviluppare negli studenti l’allenamento alla lettura di testi lunghi e, soprattutto, la curiosità di vedere come va a finire la storia (una curiosità che evapora nella lettura antologica). In quest’ottica, sono strumenti ideali la fiaba, il fumetto, il racconto lungo, il romanzo breve o lungo di avventura o di magia (da Zanna bianca a Harry Potter). Per far sì che vengano acquisiti i primi strumenti di analisi del testo, l’insegnante proporrà la lettura di brevi testi a piccoli gruppi di studenti, avviando poi una discussione sugli aspetti del testo (inclusi il ritmo, la musicalità, le rime nella poesia) che stimolano la riflessione, che piacciono di più, che evocano altre immagini o situazioni familiari agli studenti, o che viceversa creano incertezza o difficoltà, aprendosi a diverse possibilità di interpretazione. Il confronto tra i gruppi avrà anche una specifica funzione inclusiva, incoraggiando il cooperative learning e il superamento delle difficoltà grazie all’aiuto degli altri.
 
-<!-- pagina 41 del documento (pdf 42) -->
+<!-- pagina 41 (pdf 42) -->

@@ -1,15 +1,12 @@
-# Educazione motoria – Educazione fisica – SCUOLA SECONDARIA DI PRIMO GRADO
+# Educazione motoria – Educazione fisica – Scuola secondaria di primo grado
 
-> **BOZZA – non è il testo ufficiale.** Fonte: `indicazioni/originali/Nuove indicazioni 2025 - bozza marzo 2025.pdf`, “Nuove Indicazioni 2025 – Materiali per il dibattito pubblico” (marzo 2025), pagine 133–140. Conversione automatica: prima di citare un obiettivo, confrontalo con il PDF e con il testo del D.M. 221/2025.
+> Fonte: `indicazioni/originali/Nuove indicazioni 2025 - bozza marzo 2025.pdf`, Nuove Indicazioni 2025 – Materiali per il dibattito pubblico (marzo 2025), pagine 136–140. **BOZZA superata dal testo definitivo 2025: non citare.** Conservata solo come confronto. Conversione automatica: per citare un obiettivo copia il testo da qui e controllalo sul PDF.
 
-<!-- pagina 136 del documento (pdf 137) -->
+<!-- pagina 136 (pdf 137) -->
 
 ## SCUOLA SECONDARIA DI PRIMO GRADO
 
-
-
 ## COMPETENZE ATTESE AL TERMINE DELLA CLASSE TERZA
-
 
 - Riconoscere i principî relativi al proprio benessere psico-fisico.
 
@@ -19,13 +16,11 @@
 
 - Orientarsi nello spazio e nel tempo in modo autonomo.
 
-<!-- pagina 137 del documento (pdf 138) -->
+<!-- pagina 137 (pdf 138) -->
 
 - Impegnarsi nell’ambito motorio valorizzando e ampliando le proprie potenzialità.
 
-
 ## OBIETTIVI SPECIFICI DI APPRENDIMENTO AL TERMINE DELLA CLASSE TERZA
-
 
 Gli obiettivi, suddivisi in dimensioni, sono rappresentati da comportamenti osservabili in termini di competenze (abilità, conoscenze, attitudini) di riferimento da adeguare al contesto in cui si opera e ai diversi funzionamenti presenti nella classe.
 
@@ -67,9 +62,7 @@ Dimensione emotivo-relazionale:
 
 Gli strumenti più adeguati alla valutazione e autovalutazione del conseguimento delle competenze sono rappresentati dall’osservazione finalizzata anche attraverso l’uso di griglie, rubriche valutative, integrate da test, questionari, check list, diari prestando particolare attenzione al processo di apprendimento del singolo.
 
-
 ## CONOSCENZE
-
 
 •
 
@@ -89,15 +82,13 @@ Attività in ambiente naturale e urbano finalizzate ad apprendimenti motori e al
 
 Le attività saranno sempre proposte con specifica attenzione ai bisogni educativi speciali presenti nel gruppo classe. Le abilità motorie fondamentali, intese nei termini di movimenti che forniscono le basi per l’apprendimento di azioni complesse nei diversi contesti dell’attività motoria, richieste per la pratica dei contenuti sono quelle locomotorie, posturali (con particolare riferimento all’equilibrio), espressive, relative al rapporto con gli altri e con gli oggetti (con particolare riferimento alla coordinazione spaziale e temporale). Box 1
 
-
 ## ESEMPIO DI MODULO INTERDISCIPLINARE DI APPRENDIMENTO
-
 
 Titolo: La corsa campestre
 
 Classe: seconda, scuola Secondaria di I Grado
 
-<!-- pagina 138 del documento (pdf 139) -->
+<!-- pagina 138 (pdf 139) -->
 
 Il modulo è progettato per sviluppare la consapevolezza dell’impegno fisico in un contesto sportivo reale, la corsa campestre, coinvolgendo gli studenti come parte attiva nella pianificazione e nella sperimentazione dei percorsi. Integra competenze scientifiche, osservative, analitiche, geografiche e motorie. Gli studenti sono invitati ad individuare, anche attraverso l’uso di cartine geografiche, luoghi e percorsi in cui organizzare la corsa, permettendo agli studenti di mettere in relazione il movimento e lo sport con l’ambiente circostante. Durante la fase di sperimentazione, gli studenti mettono in pratica le loro scelte, adattando il ritmo e la resistenza alle condizioni del terreno. Al termine, riflettono sui risultati e sulle strategie utilizzate, collegando l’esperienza fisica alla lettura della mappa e all’orientamento geografico.
 
@@ -107,9 +98,7 @@ Come e quanto cambia l’intensità dell’impegno fisico in relazione alla conf
 
 Come adattare il ritmo di corsa rispetto alle condizioni del terreno?
 
-Come l’impegno fisico sperimentato condiziona la scelta del percorso per la corsa campestre?
-
-Quali alternative risultano più idonee per l’individuazione del percorso in relazione alle capacità dei compagni, che sia quindi adatto a tutti?
+Come l’impegno fisico sperimentato condiziona la scelta del percorso per la corsa campestre? Quali alternative risultano più idonee per l’individuazione del percorso in relazione alle capacità dei compagni, che sia quindi adatto a tutti?
 
 In che modo il percorso può essere progettato e gestito per garantire la sostenibilità ambientale, minimizzando l’impatto sull’ecosistema locale?
 
@@ -117,9 +106,7 @@ Fasi operative
 
 1. Lettura della mappa: studio e interpretazione dei simboli geografici
 
-2. Osservazione: uscita didattica finalizzata al sopralluogo e all’osservazione dell’area.
-
-3. Sperimentazione: gli studenti corrono per saggiare le caratteristiche dei percorsi (altimetria, tipi di terreno etc.)
+2. Osservazione: uscita didattica finalizzata al sopralluogo e all’osservazione dell’area. 3. Sperimentazione: gli studenti corrono per saggiare le caratteristiche dei percorsi (altimetria, tipi di terreno etc.)
 
 4. Individuazione dei percorsi: scelta dei percorsi più adatti.
 
@@ -135,9 +122,7 @@ Raccordi interdisciplinari. Scienze: Collegare le conoscenze di fisiologia, biom
 
 Box 2
 
-
 ## SUGGERIMENTI METODOLOGICO-DIDATTICI PER I DOCENTI
-
 
 La scuola primaria rappresenta un periodo decisivo per la strutturazione di abilità, capacità, competenze e, in una prospettiva di lunga durata, di stili di vita attivi e sostenibili. L’attenzione metodologica dei docenti verrà posta sulla positività dell’esperienza corporea e motoria dello studente che incontra situazioni di gioco, di attività, compiti motori, cognitivi, sociali che presentano finalità più specifiche rispetto a quanto sperimentato nella scuola dell’infanzia.
 
@@ -145,7 +130,7 @@ La didattica sarà orientata verso una prospettiva di lungo termine, pensando al
 
 Lo stile di insegnamento si incentrerà prioritariamente sul motivare i bambini a creare e sperimentare movimenti e gesti adeguati alla competenza di ciascuno, stimolando così la capacità di riflettere e trovare
 
-<!-- pagina 139 del documento (pdf 140) -->
+<!-- pagina 139 (pdf 140) -->
 
 soluzioni a problemi in modo creativo. Nel corso dei cinque anni, le richieste diverranno più definite e i movimenti e i gesti verranno maggiormente finalizzati a specifici compiti motori.
 
@@ -157,9 +142,7 @@ Le esperienze outdoor sia in ambiente naturale che urbano, assicurando l’acces
 
 Box 3
 
-
 ## SUGGERIMENTI DI POSSIBILI IBRIDAZIONI TECNOLOGICHE
-
 
 I bambini, opportunamente accompagnati nell’esperienza, esplorano il proprio corpo e le sue possibilità motorie attraverso il gioco grazie all’utilizzo di supporti digitali e virtuali che arricchiscono la dimensione fisica ampliando le possibilità di partecipazione di ciascuno in prospettiva inclusiva. Il movimento diventa strumento di interazione tra pari e con l’ambiente, mentre gli strumenti digitali possono supportare forme di gioco cooperativo, inclusivo e socializzante. L’integrazione dell’ambiente tecnologico si costituisce quale confronto con il reale, educando i bambini a un uso consapevole e positivo della tecnologia anche nei processi percettivi e nella costruzione dell’identità corporea. L'uso della tecnologia può integrarsi in modo naturale con il movimento e la corporeità, favorendo la costruzione di un’esperienza del corpo nella sua relazione con l’ambiente e gli altri sempre più autonoma e riflessiva. L'uso delle tecnologie dovrà essere teso a potenziare, in modo equilibrato, l'esperienza educativa nel senso della prospettiva inclusiva, della relazione e della reciprocità.
 
@@ -169,7 +152,7 @@ Esempio per il biennio: i bambini partecipano a un'attività ludico-motoria in c
 
 Nella scuola secondaria di primo grado la disciplina si concentra sul consolidamento delle abilità motorie acquisite e sull’approfondimento della relazione equilibrata tra corpo e tecnologie, con un’attenzione crescente alla riflessione critica.
 
-<!-- pagina 140 del documento (pdf 141) -->
+<!-- pagina 140 (pdf 141) -->
 
 Le attività motorie aumentano in complessità richiedendo un’attenzione più puntuale sull’organizzazione del corpo in movimento anche attraverso l’uso di strumenti digitali per monitorare le proprie prestazioni e quelle dei compagni (ad esempio, app e dispositivi per il conteggio dei passi e per la geolocalizzazione, cardiofrequenzimetri) e per stimolare la capacità di pianificare e valutare il proprio progresso. Gli studenti sono incoraggiati a utilizzare le tecnologie per analizzare i propri parametri fisiologici, riflettendo su come il digitale possa influire sulla propria salute e benessere, anche integrando l’intelligenza artificiale con cui assistenti virtuali possono fornire riscontri rispetto alle attività e ai risultati. L’esperienza in ambiente tecnologico è sempre confrontata con l’esperienza in ambiente analogico (ad es. confronto tra frequenza cardiaca misurata dal dispositivo e quella misurata sentendo il battito carotideo). Si introduce la pratica del gioco sportivo in ambienti virtuali semi-immersivi di realtà aumentata che consentono, altresì, di ampliare le possibilità di partecipazione a ciascuno, in prospettiva inclusiva.
 

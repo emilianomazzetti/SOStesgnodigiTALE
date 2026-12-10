@@ -1,14 +1,12 @@
 # Italiano – Introduzione
 
-> **BOZZA – non è il testo ufficiale.** Fonte: `indicazioni/originali/Nuove indicazioni 2025 - bozza marzo 2025.pdf`, “Nuove Indicazioni 2025 – Materiali per il dibattito pubblico” (marzo 2025), pagine 36–47. Conversione automatica: prima di citare un obiettivo, confrontalo con il PDF e con il testo del D.M. 221/2025.
+> Fonte: `indicazioni/originali/Nuove indicazioni 2025 - bozza marzo 2025.pdf`, Nuove Indicazioni 2025 – Materiali per il dibattito pubblico (marzo 2025), pagine 36–38. **BOZZA superata dal testo definitivo 2025: non citare.** Conservata solo come confronto. Conversione automatica: per citare un obiettivo copia il testo da qui e controllalo sul PDF.
 
-<!-- pagina 36 del documento (pdf 37) -->
+<!-- pagina 36 (pdf 37) -->
 
 ITALIANO (Lingua e Letteratura)
 
-
 ## PERCHÉ SI STUDIA L’ITALIANO
-
 
 Lingua
 
@@ -24,23 +22,17 @@ Lo scopo dell’insegnamento della letteratura, nel primo ciclo scolastico, è f
 
 Non occorre dunque che gli studenti, in ogni ordine di scuola, diventino piccoli critici letterari, né che siano informati su tutti gli snodi della storia letteraria; occorre che leggano, scrivano, imparino ad apprezzare testi scritti da altri, in epoche e luoghi anche remoti, e ne parlino con buona competenza, e se possibile anche con piacere, persino con amore. Imparare a leggere e a interpretare testi letterari anche complessi è del resto il modo migliore per affrontare in modo consapevole i tanti testi non letterari – trasmessi attraverso la scrittura ma anche oralmente – con cui gli studenti entreranno in contatto durante la loro esistenza: per capire per esempio che cosa dice davvero un articolo di giornale, o una relazione commerciale, o il discorso di un esponente politico. La conoscenza della letteratura è insomma, tra le altre cose, anche un buon viatico per una
 
-<!-- pagina 37 del documento (pdf 38) -->
+<!-- pagina 37 (pdf 38) -->
 
 cittadinanza matura.
 
 Questa formazione prenderà dunque spunto da testi di varia natura (narrativi, argomentativi, poetici, drammatici) e di varia provenienza, ma è chiaro che una parte cospicua delle letture degli studenti dovrà avere per oggetto opere della tradizione culturale italiana: familiarizzarsi con questa tradizione li metterà nella condizione di conoscere più a fondo il Paese nel quale vivono e la lingua nella quale si esprimono.
 
-
 ## FINALITÀ DELL’INSEGNAMENTO
-
 
 Lingua
 
-Scopo primario della scuola è insegnare a leggere, a comprendere, e a scrivere in modo corretto. Nel primo ciclo di istruzione devono necessariamente essere acquisiti gli strumenti di quella che abbiamo definito ‘alfabetizzazione funzionale’. È importante che l’ortografia sia acquisita in modo sicuro e naturale nei primi anni di scuola, senza cedere a eccessi di spontaneismo per giustificare errori e usi impropri, poi difficili da eliminare. La chiarezza deve essere presentata anche come un modo di avere rispetto degli altri: dunque anche come un dovere sociale, oltre che un vantaggio per chi comunica in maniera appropriata.
-
-Il patrimonio orale già posseduto dagli apprendenti può essere valorizzato come punto di partenza, anche se in certi casi andrà poi corretto o modificato. Ne deriverà un crescente arricchimento del lessico. Gli alunni di origine straniera devono comunque acquisire la conoscenza della lingua italiana: è assolutamente evidente che l’integrazione passa in primo luogo dal poter parlare italiano, e dal piacere di farlo.
-
-Lo sviluppo delle capacità linguistiche continua per tutto il primo ciclo di istruzione, ma le basi si gettano nella scuola primaria. Gli obiettivi generali da raggiungere al termine del primo ciclo sono:
+Scopo primario della scuola è insegnare a leggere, a comprendere, e a scrivere in modo corretto. Nel primo ciclo di istruzione devono necessariamente essere acquisiti gli strumenti di quella che abbiamo definito ‘alfabetizzazione funzionale’. È importante che l’ortografia sia acquisita in modo sicuro e naturale nei primi anni di scuola, senza cedere a eccessi di spontaneismo per giustificare errori e usi impropri, poi difficili da eliminare. La chiarezza deve essere presentata anche come un modo di avere rispetto degli altri: dunque anche come un dovere sociale, oltre che un vantaggio per chi comunica in maniera appropriata. Il patrimonio orale già posseduto dagli apprendenti può essere valorizzato come punto di partenza, anche se in certi casi andrà poi corretto o modificato. Ne deriverà un crescente arricchimento del lessico. Gli alunni di origine straniera devono comunque acquisire la conoscenza della lingua italiana: è assolutamente evidente che l’integrazione passa in primo luogo dal poter parlare italiano, e dal piacere di farlo. Lo sviluppo delle capacità linguistiche continua per tutto il primo ciclo di istruzione, ma le basi si gettano nella scuola primaria. Gli obiettivi generali da raggiungere al termine del primo ciclo sono:
 
 - Acquisire in maniera sicura l’alfabetizzazione funzionale. La capacità di leggere e scrivere è obiettivo fondamentale da tutti riconosciuto come prioritario.
 
@@ -58,7 +50,7 @@ Quanto appunto ai testi, l’insegnante dovrà essere in grado di valutare quali
 
 - Leggere. Saper leggere silenziosamente testi di varia natura e provenienza adottando semplici tecniche di
 
-<!-- pagina 38 del documento (pdf 39) -->
+<!-- pagina 38 (pdf 39) -->
 
 aiuto alla comprensione (sottolineature, note a margine, appunti); saper leggere ad alta voce in modo espressivo testi noti, adoperando l’intonazione e le pause in maniera tale da permettere a chi ascolta di capire.
 

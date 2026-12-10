@@ -1,15 +1,12 @@
-# Tecnologia – SCUOLA PRIMARIA
+# Tecnologia – Scuola primaria
 
-> **BOZZA – non è il testo ufficiale.** Fonte: `indicazioni/originali/Nuove indicazioni 2025 - bozza marzo 2025.pdf`, “Nuove Indicazioni 2025 – Materiali per il dibattito pubblico” (marzo 2025), pagine 101–107. Conversione automatica: prima di citare un obiettivo, confrontalo con il PDF e con il testo del D.M. 221/2025.
+> Fonte: `indicazioni/originali/Nuove indicazioni 2025 - bozza marzo 2025.pdf`, Nuove Indicazioni 2025 – Materiali per il dibattito pubblico (marzo 2025), pagine 102–103. **BOZZA superata dal testo definitivo 2025: non citare.** Conservata solo come confronto. Conversione automatica: per citare un obiettivo copia il testo da qui e controllalo sul PDF.
 
-<!-- pagina 102 del documento (pdf 103) -->
+<!-- pagina 102 (pdf 103) -->
 
 ## SCUOLA PRIMARIA
 
-
-
 ## COMPETENZE ATTESE AL TERMINE DELLA CLASSE QUINTA
-
 
 •
 
@@ -57,9 +54,7 @@ Per Informatica:
 
 - Sviluppare un atteggiamento positivo nei confronti delle applicazioni informatiche riconoscendone le potenzialità come strumenti di espressione personale nella vita quotidiana.
 
-
 ## OBIETTIVI SPECIFICI DI APPRENDIMENTO AL TERMINE DELLA CLASSE TERZA
-
 
 Vedere e osservare
 
@@ -67,7 +62,7 @@ Vedere e osservare
 
 - Conoscere alcuni processi di trasformazione di risorse e di consumo di energia, e del relativo impatto ambientale.
 
-<!-- pagina 103 del documento (pdf 104) -->
+<!-- pagina 103 (pdf 104) -->
 
 Prevedere e immaginare
 
@@ -95,9 +90,7 @@ Intervenire e trasformare
 
 - Selezionare ed utilizzare contenuti digitali a fini espressivi, usando in modo semplice applicazioni e tecnologie informatiche.
 
-
 ## CONOSCENZE
-
 
 •
 

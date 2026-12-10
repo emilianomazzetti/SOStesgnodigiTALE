@@ -1,16 +1,12 @@
 # Educazione motoria – Educazione fisica – Introduzione
 
-> **BOZZA – non è il testo ufficiale.** Fonte: `indicazioni/originali/Nuove indicazioni 2025 - bozza marzo 2025.pdf`, “Nuove Indicazioni 2025 – Materiali per il dibattito pubblico” (marzo 2025), pagine 133–140. Conversione automatica: prima di citare un obiettivo, confrontalo con il PDF e con il testo del D.M. 221/2025.
+> Fonte: `indicazioni/originali/Nuove indicazioni 2025 - bozza marzo 2025.pdf`, Nuove Indicazioni 2025 – Materiali per il dibattito pubblico (marzo 2025), pagine 133–135. **BOZZA superata dal testo definitivo 2025: non citare.** Conservata solo come confronto. Conversione automatica: per citare un obiettivo copia il testo da qui e controllalo sul PDF.
 
-<!-- pagina 133 del documento (pdf 134) -->
-
+<!-- pagina 133 (pdf 134) -->
 
 ## EDUCAZIONE MOTORIA-EDUCAZIONE FISICA
 
-
-
 ## PERCHÉ SI STUDIA L’EDUCAZIONE MOTORIA-EDUCAZIONE FISICA
-
 
 Le scienze motorie e sportive rappresentano un ambito scientifico di per sé interdisciplinare che riguarda lo studio del corpo e del movimento umano nel contesto delle complesse interazioni – fisiche, cognitive, emotive e sociali – del corpo in azione in relazione con diversi ambienti.
 
@@ -24,15 +20,13 @@ Con l’intento di valorizzare queste caratteristiche dell’educazione motoria 
 
 L’attenzione posta dalle nuove Indicazioni nei confronti degli stili di vita attivi come aspetto educativo e culturale, come habitus, deriva da una priorità che emerge dai dati statistici: nonostante la cospicua partecipazione alle attività sportive, gli studenti italiani risultano, infatti, tra i più sedentari, in termini di attività fisica quotidiana, a livello europeo. La scuola e la disciplina scolastica rappresentano, pertanto, l’unico luogo e tempo in cui le attività motorie intenzionalmente educative sono accessibili a tutti. Per questa ragione, offre a ciascuno –indipendentemente dalle proprie capacità o dalla partecipazione ad attività extrascolastiche – l’opportunità di acquisire abilità, conoscenze e competenze nell’ottica dello sviluppo di stili di vita attivi e salutari orientati al benessere e alla sostenibilità. Proprio in quest’ottica, la disciplina, con riguardo alle diverse
 
-<!-- pagina 134 del documento (pdf 135) -->
+<!-- pagina 134 (pdf 135) -->
 
 abilità e al funzionamento di ciascuno, consente a bambini e ragazzi di acquisire buone competenze motorie, di apprendere muovendosi, di praticare attività in interazione con altri, di gestire le proprie emozioni. Ognuno di questi obiettivi, pur rappresentando specifiche caratterizzazioni, è prodromico al raggiungimento di un equilibrato rapporto con il proprio corpo e alla percezione di un benessere che faccia affidamento anche su stili di vita attivi e sani.
 
 Le indicazioni interrogano, altresì, il rapporto tra i tempi, gli spazi scolastici e il corpo nell’ottica di una valorizzazione della corporeità anche al di fuori delle ore disciplinari. Il suggerimento di pause e intervalli attivi, l’incentivazione della mobilità scolastica attiva, la valorizzazione dell’outdoor education in ambiente urbano e naturale, la figura dell’activity manager scolastico, la fertile relazione con le altre discipline, configurano una dimensione di scuola “attiva” che promuove benessere e salute anche attraverso il movimento.
 
-
 ## FINALITÀ DELL’INSEGNAMENTO
-
 
 L’educazione motoria (nella Scuola Primaria), educazione fisica (nella Scuola Secondaria di I Grado) rappresentano la declinazione educativa delle scienze motorie e sportive, ambito scientifico di per sé interdisciplinare che riguarda lo studio del corpo e del movimento umano nell’ambito delle complesse interazioni – fisiche, cognitive, emotive e sociali – del corpo in azione nei diversi contesti ambientali e culturali. Nella scuola del primo ciclo, la disciplina assume una dimensione eminentemente esperienziale, da cui dedurre e proporre riflessioni teoriche.
 
@@ -60,6 +54,6 @@ Al tempo stesso, la disciplina contribuisce, insieme con altre, allo sviluppo di
 
 - connesse con la modulazione di risposte comportamentali e con l’adattamento del sistema percezione134
 
-<!-- pagina 135 del documento (pdf 136) -->
+<!-- pagina 135 (pdf 136) -->
 
 azione nella flessibilità cognitiva, nella capacità di passare rapidamente da un compito a un altro e nella memoria di lavoro (funzioni esecutive).

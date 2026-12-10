@@ -1,15 +1,12 @@
-# Matematica – SCUOLA PRIMARIA
+# Matematica – Scuola primaria
 
-> **BOZZA – non è il testo ufficiale.** Fonte: `indicazioni/originali/Nuove indicazioni 2025 - bozza marzo 2025.pdf`, “Nuove Indicazioni 2025 – Materiali per il dibattito pubblico” (marzo 2025), pagine 90–100. Conversione automatica: prima di citare un obiettivo, confrontalo con il PDF e con il testo del D.M. 221/2025.
+> Fonte: `indicazioni/originali/Nuove indicazioni 2025 - bozza marzo 2025.pdf`, Nuove Indicazioni 2025 – Materiali per il dibattito pubblico (marzo 2025), pagine 91–94. **BOZZA superata dal testo definitivo 2025: non citare.** Conservata solo come confronto. Conversione automatica: per citare un obiettivo copia il testo da qui e controllalo sul PDF.
 
-<!-- pagina 91 del documento (pdf 92) -->
+<!-- pagina 91 (pdf 92) -->
 
 ## SCUOLA PRIMARIA
 
-
-
 ## COMPETENZE ATTESE AL TERMINE DELLA CLASSE QUINTA
-
 
 - Applicare il pensiero logico per porre e risolvere problemi matematici di adeguata complessità, descrivendo e discutendo le strategie risolutive adottate e valutando soluzioni alternative.
 
@@ -23,7 +20,7 @@
 
 - Utilizzare correttamente e consapevolmente strumenti per il disegno geometrico (riga, compasso, squadra)
 
-<!-- pagina 92 del documento (pdf 93) -->
+<!-- pagina 92 (pdf 93) -->
 
 e i più comuni strumenti di misura, operando scelte appropriate.
 
@@ -53,9 +50,7 @@ e i più comuni strumenti di misura, operando scelte appropriate.
 
 - Spiegare, usando il ragionamento logico, perché un programma strutturalmente semplice raggiunge i suoi obiettivi.
 
-
 ## OBIETTIVI SPECIFICI DI APPRENDIMENTO AL TERMINE DELLA CLASSE TERZA
-
 
 La scuola primaria, nei primi tre anni, si occupa di formalizzare le conoscenze acquisite in modo intuitivo nella prima infanzia, insegnando procedure e concetti fondamentali.
 
@@ -69,9 +64,7 @@ Numeri
 
 - Eseguire le operazioni con i numeri naturali.
 
-- Conoscere con sicurezza le tabelline della moltiplicazione dei numeri fino a dieci.
-
-Spazio e figure
+- Conoscere con sicurezza le tabelline della moltiplicazione dei numeri fino a dieci. Spazio e figure
 
 - Percepire la propria posizione nello spazio e stima distanze e volume a partire dal proprio corpo.
 
@@ -93,7 +86,7 @@ Spazio e figure
 
 - Scegliere ed utilizzare oggetti per rappresentare informazioni familiari semplici (ad es., colori, parole ...).
 
-<!-- pagina 93 del documento (pdf 94) -->
+<!-- pagina 93 (pdf 94) -->
 
 - Definire l'interpretazione degli oggetti utilizzati per rappresentare l'informazione (ad esempio, con una legenda).
 
@@ -109,9 +102,7 @@ Spazio e figure
 
 - Utilizzare la selezione a una via per prendere decisioni all'interno di programmi semplici.
 
-
 ## OBIETTIVI SPECIFICI DI APPRENDIMENTO AL TERMINE DELLA CLASSE QUINTA
-
 
 Lo sviluppo del pensiero logico e i processi di astrazione prendono forma grazie alla particolare plasticità del cervello in questa età. L'alunno inizia ad affrontare concetti più complessi e utilizza un linguaggio tecnicoscientifico sempre più preciso. Numeri
 
@@ -169,7 +160,7 @@ Relazioni, dati e previsioni
 
 - Riconoscere e descrivere regolarità in una sequenza di numeri o di figure.
 
-<!-- pagina 94 del documento (pdf 95) -->
+<!-- pagina 94 (pdf 95) -->
 
 Per Informatica:
 
@@ -191,9 +182,7 @@ Per Informatica:
 
 - Esplorare l'uso della selezione a due vie per attuare azioni mutuamente esclusive all'interno di programmi semplici.
 
-
 ## CONOSCENZE
-
 
 - Numeri. Il numero naturale nei tre aspetti cardinale, ordinale e ricorsivo e sua scrittura in notazione posizionale decimale; numeri naturali e decimali e loro rappresentazione sulla retta; i numeri razionali; sistemi di notazione dei numeri che sono o sono stati in uso in luoghi, tempi e culture diverse dalla nostra; tabelline della moltiplicazione fino al numero 10; operazioni aritmetiche (addizione, sottrazione, moltiplicazione, divisione) con numeri naturali, interi e razionali e loro proprietà; divisibilità e criteri di divisibilità: multipli e divisori; i numeri primi.
 
