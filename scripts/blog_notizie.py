@@ -98,21 +98,25 @@ def scarica(url):
 
 # Se l'indirizzo del feed non funziona, si cerca il feed partendo dal sito:
 # prima i link <link rel="alternate"> della home, poi gli indirizzi più comuni.
+DIAGNOSI = []
 COMUNI = ['feed/', 'feeds/posts/default?alt=rss', 'rss.xml', 'feed.xml', 'rss/', 'atom.xml', 'index.xml']
 
 
 def candidati(sito):
     from urllib.parse import urljoin
     trovati = []
+    DIAGNOSI.clear()
     try:
         pagina = scarica(sito).decode('utf-8', 'replace')
+        DIAGNOSI.append('home raggiungibile')
         for tag in re.findall(r'<link\b[^>]*>', pagina, re.I):
             if re.search(r'rel=["\']?alternate', tag, re.I) and re.search(r'(rss|atom)\+xml', tag, re.I):
                 h = re.search(r'href=["\']([^"\']+)', tag, re.I)
                 if h:
                     trovati.append(urljoin(sito, html.unescape(h.group(1))))
-    except Exception:
-        pass
+    except Exception as e:
+        DIAGNOSI.append(f'home: {type(e).__name__}: {testo(str(e), 80)}')
+    DIAGNOSI.append('link al feed nella home: ' + (', '.join(trovati) or 'nessuno'))
     base = re.match(r'^https?://[^/]+/', sito).group(0)
     for c in COMUNI:
         trovati += [urljoin(sito, c), urljoin(base, c)]
@@ -155,7 +159,7 @@ def main():
                 articoli.append({'titolo': tit, 'link': lnk, 'data': dt, 'blog': nome, 'lingua': cod})
             esiti.append(f'ok   {len(v)}  {nome}' + ('' if usato == feed else f'  NUOVO FEED: {usato}'))
         except Exception as e:  # un feed rotto non ferma gli altri
-            esiti.append(f'ERRORE  {nome}: {type(e).__name__}: {testo(str(e), 120)}')
+            esiti.append(f'ERRORE  {nome}: {type(e).__name__}: {testo(str(e), 120)} | ' + '; '.join(DIAGNOSI))
     articoli.sort(key=lambda a: a['data'], reverse=True)
     print('\n'.join(esiti))
     if not articoli:

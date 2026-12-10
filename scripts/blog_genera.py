@@ -18,7 +18,7 @@ T = [
 ("en","Inglese","Regno Unito","TeacherToolkit (Ross Morrison McGill)","https://www.teachertoolkit.co.uk/blog/","https://www.teachertoolkit.co.uk/feed/"),
 ("fr","Francese","Francia","Charivari à l'école","https://www.charivarialecole.fr/","https://www.charivarialecole.fr/feed/"),
 ("fr","Francese","Francia","Outils Tice (Fidel Navamuel)","https://outilstice.com/","https://outilstice.com/feed/"),
-("es","Spagnolo","Spagna","El Blog de Manu Velasco","https://www.elblogdemanuvelasco.com/","https://www.elblogdemanuvelasco.com/feed/"),
+("es","Spagnolo","Spagna","El Blog de Manu Velasco","https://www.elblogdemanuvelasco.com/","https://www.elblogdemanuvelasco.com/feeds/posts/default"),
 ("de","Tedesco","Germania","Bob Blume - Unterricht digital","https://bobblume.de/","https://bobblume.de/feed/"),
 ("de","Tedesco","Germania","Joscha Falck","https://joschafalck.de/","https://joschafalck.de/feed/"),
 ("ja","Giapponese","Giappone","Fight Teacher (現役教員の実践ブログ)","https://fight-teacher.com/","https://fight-teacher.com/feed/"),
