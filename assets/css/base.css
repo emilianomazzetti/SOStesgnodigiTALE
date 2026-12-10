@@ -94,6 +94,7 @@ main { padding: var(--space) 0 3rem; }
   min-height: var(--touch); padding: 0.5rem 1rem;
 }
 .btn, button { cursor: pointer; font-weight: 700; min-width: var(--touch); }
+a.btn { display: inline-flex; align-items: center; }   /* i link-pulsante rispettano l'area minima di 48px */
 button[aria-pressed="true"], .btn-primario {
   background: var(--accent); color: var(--accent-text); border-color: var(--accent);
 }

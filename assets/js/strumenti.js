@@ -113,22 +113,6 @@
     el('q').value = ''; mostra();
   }
 
-  /* Preferenze di visualizzazione: sono l'unica cosa salvata nel browser */
-  function pref(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
-  var DIM = ['', 'grande', 'enorme'];
-  function applicaTema(t) {
-    var r = document.documentElement;
-    if (t) r.setAttribute('data-theme', t);
-    Array.prototype.forEach.call(document.querySelectorAll('[data-tema]'), function (b) {
-      b.setAttribute('aria-pressed', String(b.getAttribute('data-tema') === t));
-    });
-  }
-  function applicaDim(i) {
-    i = Math.max(0, Math.min(2, i));
-    if (DIM[i]) document.documentElement.setAttribute('data-size', DIM[i]); else document.documentElement.removeAttribute('data-size');
-    return i;
-  }
-
   function avvia() {
     riempi(el('f-categoria'), CATEGORIE); riempi(el('f-ordine'), ORD);
     riempi(el('f-uso'), USI); riempi(el('f-costo'), COSTI);
@@ -146,17 +130,6 @@
     el('togli-filtro').addEventListener('click', togliFiltro);
     mostra();
   }
-
-  /* Tema e dimensione: attivi anche se i dati non si caricano */
-  var temaSalvato = pref('tema');
-  applicaTema(temaSalvato);
-  var dim = applicaDim(parseInt(pref('dim') || '0', 10) || 0);
-  document.addEventListener('click', function (e) {
-    var b = e.target.closest && e.target.closest('button');
-    if (!b) return;
-    if (b.dataset.tema) { applicaTema(b.dataset.tema); pref('tema', b.dataset.tema); }
-    if (b.dataset.dim) { dim = applicaDim(dim + (b.dataset.dim === 'piu' ? 1 : -1)); pref('dim', String(dim)); }
-  });
 
   fetch('../contenuti/strumenti/strumenti.json')
     .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
