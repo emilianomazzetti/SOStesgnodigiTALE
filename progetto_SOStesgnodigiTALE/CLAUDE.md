@@ -27,6 +27,11 @@ Lingua di sito e materiali: italiano (salvo le lingue straniere). Utenti: docent
 - Risposte chiare, concise, dirette, tecniche e operative, senza ripetizioni: cosa hai fatto, cosa manca, cosa devo decidere.
 - Prima di un refactoring complesso o di un output lungo, proponi una strada più leggera, con una stima dello sforzo (file toccati, righe, token indicativi), e attendi la scelta. Nelle esecuzioni serali, senza nessuno che risponda, segui la strada leggera e annotalo nella pull request.
 - Non installare librerie né aggiungere dipendenze senza chiedere.
+- **Scelta del modello.** Prima di iniziare un compito, consiglia in una riga quale modello usare e perché:
+  - *Haiku*: compiti semplici e ripetitivi (controlli con gli script, aggiornare il catalogo, rinominare, piccole correzioni di testo).
+  - *Sonnet*: lavoro ordinario (nuovo materiale da un modello esistente, file JSON, modifiche puntuali a CSS o JS, ricerca serale).
+  - *Opus*: compiti complessi o delicati (primo avvio, nuovi modelli, scelte di struttura, conversione e verifica delle Indicazioni, accessibilità difficile, revisione finale).
+  Se il modello in uso è più potente o più debole del necessario, dillo. Non cambiarlo da solo.
 - Tieni questo file sotto le 200 righe. I dettagli vanno in `docs/`, da leggere solo quando servono (non importarli con `@`).
 
 ## 4. Struttura
