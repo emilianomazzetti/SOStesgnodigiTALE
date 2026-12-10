@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Strumenti digitali per la didattica</title>
+<link rel="stylesheet" href="../assets/css/base.css">
+</head>
+<body>
+<a class="salta" href="#contenuto">Vai al contenuto</a>
+<header class="testata">
+  <div class="contenitore">
+    <strong>Materiali didattici inclusivi</strong>
+    <div class="gruppo-controlli" role="group" aria-label="Aspetto della pagina">
+      <button type="button" data-tema="chiaro" aria-pressed="false">Chiaro</button>
+      <button type="button" data-tema="contrasto" aria-pressed="false">Alto contrasto</button>
+      <button type="button" data-tema="scuro" aria-pressed="false">Scuro</button>
+      <button type="button" data-dim="piu" aria-label="Ingrandisci il testo">A+</button>
+      <button type="button" data-dim="meno" aria-label="Riduci il testo">A−</button>
+    </div>
+  </div>
+</header>
+<main id="contenuto" class="contenitore">
+  <h1>Strumenti digitali per la didattica</h1>
+  <p>Una guida a siti e app che i docenti possono usare in classe: cosa sono, cosa fanno e come usarli senza dati personali degli alunni. Sono <strong>informazioni, non raccomandazioni</strong>: ogni strumento va provato dal docente prima dell'uso.</p>
+  <p class="avviso" id="avviso-verifica">I link non sono ancora stati controllati uno a uno: il campo «verificato» è vuoto finché non lo si fa. Siti e condizioni d'uso possono cambiare.</p>
+
+  <form class="filtri" role="search" aria-label="Cerca strumenti" onsubmit="return false">
+    <label for="q">Cerca per parola</label>
+    <input type="search" id="q" autocomplete="off">
+    <div class="gruppo-controlli" style="margin-top:1rem">
+      <div><label for="f-categoria">Categoria</label><select id="f-categoria"><option value="">Tutte</option></select></div>
+      <div><label for="f-ordine">Ordine di scuola</label><select id="f-ordine"><option value="">Tutti</option></select></div>
+      <div><label for="f-uso">Uso</label><select id="f-uso"><option value="">Tutti</option></select></div>
+      <div><label for="f-costo">Costo</label><select id="f-costo"><option value="">Tutti</option></select></div>
+    </div>
+    <div class="casella">
+      <input type="checkbox" id="f-senza"><label for="f-senza">Solo strumenti senza account per gli alunni</label>
+    </div>
+    <button type="button" id="azzera">Azzera i filtri</button>
+  </form>
+
+  <p id="conteggio" role="status" aria-live="polite"></p>
+  <div id="vuoto" class="avviso" hidden>
+    <p>Nessuno strumento trovato.</p>
+    <button type="button" id="togli-filtro">Togli un filtro</button>
+  </div>
+  <ul id="elenco" class="elenco"></ul>
+</main>
+<footer class="piede"><div class="contenitore"><p class="piccolo">Le descrizioni sono nostre. I siti linkati sono di terzi: non li gestiamo e non ne siamo responsabili. Non inserire mai nomi, foto o dati degli alunni.</p></div></footer>
+<script src="../assets/js/strumenti.js"></script>
+</body>
+</html>
