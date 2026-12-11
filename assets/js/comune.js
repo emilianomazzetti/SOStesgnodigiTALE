@@ -70,8 +70,12 @@ export function titolo(m) {
   const b = el("button", { type: "button", class: "no-stampa", "aria-pressed": "false" });
   const attivo = () => !!(document.fullscreenElement || document.webkitFullscreenElement);
   const aggiorna = () => {
-    b.setAttribute("aria-pressed", String(attivo()));
-    b.replaceChildren(el("span", { class: "icona", "aria-hidden": "true" }, attivo() ? "🗗" : "⛶"), attivo() ? "Esci da tutto schermo" : "A tutto schermo");
+    const on = attivo();
+    b.setAttribute("aria-pressed", String(on));
+    b.classList.toggle("esci-schermo", on);   // a tutto schermo: solo l'icona, in un angolo
+    if (on) b.setAttribute("aria-label", "Esci da tutto schermo"); else b.removeAttribute("aria-label");
+    b.title = on ? "Esci da tutto schermo" : "";
+    b.replaceChildren(el("span", { class: "icona", "aria-hidden": "true" }, on ? "✕" : "⛶"), on ? "" : "A tutto schermo");
   };
   b.addEventListener("click", () => {
     const r = document.documentElement;
