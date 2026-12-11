@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Manina che saluta">
+  <g stroke="#1A1A1A" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="17" y="6" width="8" height="26" rx="4" fill="#FFC94D" transform="rotate(-8 21 30)"/>
+    <rect x="26" y="3" width="8" height="28" rx="4" fill="#FFC94D"/>
+    <rect x="35" y="5" width="8" height="27" rx="4" fill="#FFC94D" transform="rotate(6 39 30)"/>
+    <rect x="43" y="12" width="7.5" height="22" rx="3.75" fill="#FFC94D" transform="rotate(14 46 32)"/>
+    <rect x="5" y="30" width="9" height="20" rx="4.5" fill="#FFC94D" transform="rotate(-48 10 40)"/>
+    <path d="M15 28 h34 v16 a16 16 0 0 1 -16 16 h-2 a16 16 0 0 1 -16 -16 z" fill="#FFC94D"/>
+  </g>
+  <circle cx="26" cy="40" r="2.6" fill="#1A1A1A"/>
+  <circle cx="38" cy="40" r="2.6" fill="#1A1A1A"/>
+  <path d="M26 47 q6 6 12 0" fill="none" stroke="#1A1A1A" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="21.5" cy="46" r="2.4" fill="#FF8A80"/>
+  <circle cx="42.5" cy="46" r="2.4" fill="#FF8A80"/>
+</svg>
