@@ -3,36 +3,42 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Materiali didattici inclusivi</title>
+<title>Materiali didattici interattivi per la didattica con il monitor digitale e gli strumenti della scuola</title>
 <link rel="stylesheet" href="assets/css/base.css">
 </head>
 <body>
 <a class="salta" href="#contenuto">Vai al contenuto</a>
-<header class="testata"><div class="contenitore"><strong>Materiali didattici inclusivi</strong></div></header>
+<header class="testata">
+  <nav class="contenitore" aria-label="Sezioni del sito">
+    <ul class="menu-sezioni">
+      <li><a href="site/index.html" aria-describedby="tip-attivita">Attività per gli alunni</a>
+        <span class="tooltip" role="tooltip" id="tip-attivita">Attività interattive, di classe e schede da stampare, dall'infanzia alla terza media, con ricerca e filtri. In bozza: da approvare da parte di un docente.</span></li>
+      <li><a href="site/strumenti.html" aria-describedby="tip-strumenti">Strumenti digitali per la didattica</a>
+        <span class="tooltip" role="tooltip" id="tip-strumenti">Guida a siti e app da usare in classe: cosa sono, cosa fanno, come usarli senza dati degli alunni. Con ricerca e filtri.</span></li>
+      <li><a href="site/blog.html" aria-describedby="tip-blog">Blog didattici e feed RSS</a>
+        <span class="tooltip" role="tooltip" id="tip-blog">Blog di docenti italiani e stranieri su didattica digitale e pratica in classe, da seguire con un lettore di feed.</span></li>
+      <li><a href="site/idee.html" aria-describedby="tip-idee">Idee del progetto (riservato)</a>
+        <span class="tooltip" role="tooltip" id="tip-idee">Raccolta delle idee di lavoro, protetta da password.</span></li>
+    </ul>
+  </nav>
+</header>
 <main id="contenuto" class="contenitore">
-  <h1>Materiali didattici inclusivi</h1>
+  <h1>Materiali didattici interattivi per la didattica con il monitor digitale e gli strumenti della scuola</h1>
   <p>Materiali e guide per docenti di sostegno e curricolari di infanzia, primaria e secondaria di primo grado.</p>
-  <h2>Sezioni</h2>
-  <ul class="elenco">
-    <li class="scheda">
-      <h3><a href="site/index.html">Attività per gli alunni</a></h3>
-      <p>Attività interattive, di classe e schede da stampare, dall'infanzia alla terza media. Con <a href="site/ricerca.html">ricerca e filtri</a>. In bozza: da approvare da parte di un docente.</p>
-    </li>
-    <li class="scheda">
-      <h3><a href="site/idee.html">Idee del progetto (riservato)</a></h3>
-      <p>Raccolta delle idee di lavoro, protetta da password.</p>
-    </li>
-    <li class="scheda">
-      <h3><a href="site/strumenti.html">Strumenti digitali per la didattica</a></h3>
-      <p>Guida a siti e app da usare in classe: cosa sono, cosa fanno, come usarli senza dati degli alunni. Con ricerca e filtri.</p>
-    </li>
-    <li class="scheda">
-      <h3><a href="site/blog.html">Blog didattici e feed RSS</a></h3>
-      <p>Blog di docenti italiani e stranieri su didattica digitale e pratica in classe, da seguire con un lettore di feed.</p>
-    </li>
-  </ul>
+  <section class="sezione-home" aria-label="Contenuti in arrivo">
+    <!-- Sezione da completare -->
+  </section>
   <p class="avviso">Sito in costruzione: i materiali per gli alunni arriveranno dopo l'approvazione di un docente.</p>
 </main>
 <footer class="piede"><div class="contenitore"><p class="piccolo">Nessun dato di alunni, nessun cookie, nessun servizio esterno.</p></div></footer>
+<script>
+/* Il tasto Esc nasconde il suggerimento aperto (WCAG 1.4.13) */
+document.addEventListener('keydown', function (e) {
+  if (e.key === 'Escape') document.querySelectorAll('.menu-sezioni li').forEach(function (li) { li.classList.add('tip-chiuso'); });
+});
+document.querySelectorAll('.menu-sezioni li').forEach(function (li) {
+  ['mouseleave', 'focusout'].forEach(function (ev) { li.addEventListener(ev, function () { li.classList.remove('tip-chiuso'); }); });
+});
+</script>
 </body>
 </html>

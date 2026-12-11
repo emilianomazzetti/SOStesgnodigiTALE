@@ -135,3 +135,15 @@ h3.lingua { margin-top: 2rem; }
   body { background: #fff; color: #000; font-size: 14pt; }
   .scheda { break-inside: avoid; border-color: #000; }
 }
+
+/* ---- 9. Menu delle sezioni con suggerimento (home) ---- */
+.menu-sezioni { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--gap); }
+.menu-sezioni li { position: relative; }
+.menu-sezioni a { display: inline-flex; align-items: center; min-height: var(--touch); padding: 0.25rem 0.75rem; font-weight: 700; }
+.tooltip { display: none; position: absolute; top: 100%; left: 0; z-index: 10; width: max-content; max-width: min(22rem, 90vw);
+  margin-top: 0.25rem; padding: 0.5rem 0.75rem; background: var(--surface); color: var(--text);
+  border: 2px solid var(--border); border-radius: var(--radius); font-weight: 400; line-height: 1.5; }
+.menu-sezioni li:hover .tooltip, .menu-sezioni li:focus-within .tooltip { display: block; }
+.menu-sezioni li.tip-chiuso .tooltip { display: none; }
+.sezione-home { min-height: 12rem; }
+@media print { .menu-sezioni { display: none; } }
