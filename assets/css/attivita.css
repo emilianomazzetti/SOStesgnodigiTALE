@@ -174,3 +174,8 @@ input[type="range"] { width: 100%; min-height: 48px; accent-color: var(--primari
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
+
+/* Titolo dell'attività con pulsante "A tutto schermo" a destra */
+.riga-titolo { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 1rem; }
+.riga-titolo h1 { margin-right: auto; }
+.finestra-docente { max-width: min(720px, 95vw); }
