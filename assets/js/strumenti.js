@@ -19,7 +19,7 @@
     'intelligenza-artificiale': 'Intelligenza artificiale',
     'realta-virtuale': 'Realtà virtuale'
   };
-  var USI = { 'docente-crea': 'Il docente crea', 'alunni-usano': 'Lo usano gli alunni', 'lim': 'Alla LIM', 'stampa': 'Da stampare' };
+  var USI = { 'docente-crea': 'Il docente crea', 'alunni-usano': 'Lo usano gli alunni', 'lim': 'Al monitor digitale', 'stampa': 'Da stampare' };
   var COSTI = { 'gratuito': 'Gratuito', 'freemium': 'Gratuito con parti a pagamento', 'pagamento': 'A pagamento', 'non-verificato': 'Costo da verificare' };
   var ACCOUNT = { 'no': 'Senza account', 'si': 'Richiede account', 'non-verificato': 'Account da verificare' };
   var ITA = { 'si': 'In italiano', 'parziale': 'In parte in italiano', 'no': 'Non in italiano', 'non-verificato': 'Lingua da verificare' };

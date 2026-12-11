@@ -18,7 +18,7 @@
   "durata_minuti": 10,
   "dispositivi": [
     "tablet",
-    "LIM o monitor",
+    "Monitor digitale",
     "computer",
     "stampa"
   ],
@@ -55,8 +55,8 @@
     },
     {
       "uso": "B",
-      "dispositivi": "LIM + lavagnette o quaderni",
-      "svolgimento": "Un alunno alla LIM sposta una parola; gli altri al posto la scrivono in stampatello sul quaderno e disegnano la figura."
+      "dispositivi": "Monitor digitale + lavagnette o quaderni",
+      "svolgimento": "Un alunno al monitor digitale sposta una parola; gli altri al posto la scrivono in stampatello sul quaderno e disegnano la figura."
     },
     {
       "uso": "D",

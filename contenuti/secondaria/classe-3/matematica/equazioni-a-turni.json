@@ -1,7 +1,7 @@
 {
   "id": "equazioni-a-turni",
   "titolo": "Equazioni di primo grado a turni",
-  "descrizione": "Allenamento di classe sulle equazioni di primo grado: un gruppo alla volta risolve alla LIM, gli altri sulla scheda al posto; si chiude con due problemi.",
+  "descrizione": "Allenamento di classe sulle equazioni di primo grado: un gruppo alla volta risolve al monitor digitale, gli altri sulla scheda al posto; si chiude con due problemi.",
   "ordine": "secondaria",
   "classi": [
     "3ª"
@@ -17,7 +17,7 @@
   ],
   "durata_minuti": 30,
   "dispositivi": [
-    "LIM o monitor",
+    "Monitor digitale",
     "computer",
     "stampa"
   ],
@@ -48,8 +48,8 @@
   "scenari": [
     {
       "uso": "B",
-      "dispositivi": "LIM + scheda al posto",
-      "svolgimento": "A turno un alunno del gruppo indicato risolve alla LIM spiegando i passaggi; gli altri risolvono sulla scheda e confrontano con «Mostra la risposta»."
+      "dispositivi": "Monitor digitale + scheda al posto",
+      "svolgimento": "A turno un alunno del gruppo indicato risolve al monitor digitale spiegando i passaggi; gli altri risolvono sulla scheda e confrontano con «Mostra la risposta»."
     },
     {
       "uso": "C",

@@ -1,4 +1,4 @@
-// Modello: attività di classe a turni (LIM o monitor).
+// Modello: attività di classe a turni (monitor digitale).
 // Uno alla volta al monitor, gli altri al posto rispondono sulla scheda o alzano la carta-risposta.
 // Dati: contenuto.carte[] = { domanda: stimolo, voce?, risposta: stimolo, risposta_voce?, accetta?: [] }
 import { el, mescola, normalizza } from "../assets/js/dom.js";

@@ -20,7 +20,7 @@
    "durata_minuti": 10,
    "dispositivi": [
     "tablet",
-    "LIM o monitor",
+    "Monitor digitale",
     "computer",
     "stampa"
    ],
@@ -54,7 +54,7 @@
   {
    "id": "come-mi-sento",
    "titolo": "Come mi sento? Le emozioni",
-   "descrizione": "La LIM racconta una piccola situazione; ogni bambino alza la carta con la faccia che mostra come si sentirebbe. Poi si parla insieme del perché.",
+   "descrizione": "Il monitor digitale racconta una piccola situazione; ogni bambino alza la carta con la faccia che mostra come si sentirebbe. Poi si parla insieme del perché.",
    "ordine": "infanzia",
    "classi": [
     "5 anni"
@@ -69,7 +69,7 @@
    ],
    "durata_minuti": 20,
    "dispositivi": [
-    "LIM o monitor",
+    "Monitor digitale",
     "stampa"
    ],
    "facilitazioni": [
@@ -118,7 +118,7 @@
    "durata_minuti": 10,
    "dispositivi": [
     "tablet",
-    "LIM o monitor",
+    "Monitor digitale",
     "computer",
     "stampa"
    ],
@@ -167,7 +167,7 @@
     "stampa",
     "tablet",
     "computer",
-    "LIM o monitor"
+    "Monitor digitale"
    ],
    "facilitazioni": [
     "livello semplificato",
@@ -196,7 +196,7 @@
   {
    "id": "tabelline-a-turni",
    "titolo": "Tabelline a turni",
-   "descrizione": "Ripasso delle tabelline con la classe: un gruppo alla volta risponde alla LIM, tutti gli altri scrivono il risultato sulla scheda al posto.",
+   "descrizione": "Ripasso delle tabelline con la classe: un gruppo alla volta risponde al monitor digitale, tutti gli altri scrivono il risultato sulla scheda al posto.",
    "ordine": "primaria",
    "classi": [
     "3ª"
@@ -211,7 +211,7 @@
    ],
    "durata_minuti": 20,
    "dispositivi": [
-    "LIM o monitor",
+    "Monitor digitale",
     "tablet",
     "stampa"
    ],
@@ -258,7 +258,7 @@
    "dispositivi": [
     "tablet",
     "computer",
-    "LIM o monitor",
+    "Monitor digitale",
     "stampa"
    ],
    "facilitazioni": [
@@ -290,7 +290,7 @@
   {
    "id": "parti-del-discorso",
    "titolo": "Che parola è? Le parti del discorso",
-   "descrizione": "Alla LIM compare una frase con una parola nel riquadro: la classe riconosce se è nome, articolo, aggettivo, verbo o congiunzione, alzando le carte-risposta o scrivendo sulla scheda.",
+   "descrizione": "Al monitor digitale compare una frase con una parola nel riquadro: la classe riconosce se è nome, articolo, aggettivo, verbo o congiunzione, alzando le carte-risposta o scrivendo sulla scheda.",
    "ordine": "primaria",
    "classi": [
     "5ª"
@@ -305,7 +305,7 @@
    ],
    "durata_minuti": 25,
    "dispositivi": [
-    "LIM o monitor",
+    "Monitor digitale",
     "tablet",
     "stampa"
    ],
@@ -356,7 +356,7 @@
    "dispositivi": [
     "tablet",
     "computer",
-    "LIM o monitor",
+    "Monitor digitale",
     "stampa"
    ],
    "facilitazioni": [
@@ -405,7 +405,7 @@
     "stampa",
     "computer",
     "tablet",
-    "LIM o monitor"
+    "Monitor digitale"
    ],
    "facilitazioni": [
     "livello semplificato",
@@ -434,7 +434,7 @@
   {
    "id": "equazioni-a-turni",
    "titolo": "Equazioni di primo grado a turni",
-   "descrizione": "Allenamento di classe sulle equazioni di primo grado: un gruppo alla volta risolve alla LIM, gli altri sulla scheda al posto; si chiude con due problemi.",
+   "descrizione": "Allenamento di classe sulle equazioni di primo grado: un gruppo alla volta risolve al monitor digitale, gli altri sulla scheda al posto; si chiude con due problemi.",
    "ordine": "secondaria",
    "classi": [
     "3ª"
@@ -449,7 +449,7 @@
    ],
    "durata_minuti": 30,
    "dispositivi": [
-    "LIM o monitor",
+    "Monitor digitale",
     "computer",
     "stampa"
    ],

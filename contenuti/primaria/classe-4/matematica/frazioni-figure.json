@@ -19,7 +19,7 @@
   "dispositivi": [
     "tablet",
     "computer",
-    "LIM o monitor",
+    "Monitor digitale",
     "stampa"
   ],
   "obiettivo": "Operare con le frazioni e riconoscere frazioni equivalenti.",
@@ -51,8 +51,8 @@
   "scenari": [
     {
       "uso": "B",
-      "dispositivi": "LIM + quaderno",
-      "svolgimento": "Un alunno alla LIM abbina una frazione; gli altri al posto disegnano sul quaderno la stessa frazione con un rettangolo diviso in parti uguali."
+      "dispositivi": "Monitor digitale + quaderno",
+      "svolgimento": "Un alunno al monitor digitale abbina una frazione; gli altri al posto disegnano sul quaderno la stessa frazione con un rettangolo diviso in parti uguali."
     },
     {
       "uso": "C",

@@ -1,7 +1,7 @@
 {
   "id": "come-mi-sento",
   "titolo": "Come mi sento? Le emozioni",
-  "descrizione": "La LIM racconta una piccola situazione; ogni bambino alza la carta con la faccia che mostra come si sentirebbe. Poi si parla insieme del perché.",
+  "descrizione": "Il monitor digitale racconta una piccola situazione; ogni bambino alza la carta con la faccia che mostra come si sentirebbe. Poi si parla insieme del perché.",
   "ordine": "infanzia",
   "classi": [
     "5 anni"
@@ -17,7 +17,7 @@
   ],
   "durata_minuti": 20,
   "dispositivi": [
-    "LIM o monitor",
+    "Monitor digitale",
     "stampa"
   ],
   "obiettivo": "Imparare a dare un nome alle proprie emozioni e ai propri stati d'animo e riconoscere quelli altrui.",
@@ -50,7 +50,7 @@
   "scenari": [
     {
       "uso": "B",
-      "dispositivi": "LIM o monitor + carte stampate",
+      "dispositivi": "Monitor digitale + carte stampate",
       "svolgimento": "Ogni bambino ha le 4 carte delle facce. Il docente tocca «Ascolta la domanda»; tutti alzano una carta; poi si mostra una possibile risposta e si chiede «perché?». Ogni risposta motivata va bene."
     },
     {

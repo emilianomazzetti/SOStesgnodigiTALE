@@ -19,7 +19,7 @@
   "durata_minuti": 10,
   "dispositivi": [
     "tablet",
-    "LIM o monitor",
+    "Monitor digitale",
     "computer",
     "stampa"
   ],
@@ -57,8 +57,8 @@
     },
     {
       "uso": "B",
-      "dispositivi": "LIM o monitor",
-      "svolgimento": "Un bambino alla volta va alla LIM. Gli altri contano a voce alta battendo le mani, poi mostrano con le dita il numero."
+      "dispositivi": "Monitor digitale",
+      "svolgimento": "Un bambino alla volta va al monitor digitale. Gli altri contano a voce alta battendo le mani, poi mostrano con le dita il numero."
     },
     {
       "uso": "C",

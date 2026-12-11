@@ -8,7 +8,7 @@ try {
   const mat = await catalogo();
   main.replaceChildren(
     el("h1", {}, "SOStegno digitale"),
-    el("p", { class: "intro testo" }, "Materiali didattici inclusivi per docenti di sostegno e curricolari: infanzia, primaria e secondaria di primo grado. Ogni attività si usa alla LIM, sul tablet o sul computer e si può stampare."),
+    el("p", { class: "intro testo" }, "Materiali didattici inclusivi per docenti di sostegno e curricolari: infanzia, primaria e secondaria di primo grado. Ogni attività si usa al monitor digitale, sul tablet o sul computer e si può stampare."),
     el("nav", { class: "scorciatoie", "aria-label": "Scorciatoie" },
       el("a", { class: "bottone principale", href: "ricerca.html" }, el("span", { "aria-hidden": "true" }, "🔎"), "Cerca un materiale"),
       ...ORDINI.map(([k, n]) => el("a", { class: "bottone", href: `#${k}` }, n)),
@@ -24,7 +24,6 @@ try {
           : el("p", {}, "Ancora nessun materiale."));
     }),
     el("footer", { class: "piede" },
-      el("p", {}, "I materiali segnati BOZZA sono in attesa di revisione da parte di un docente."),
       el("p", {}, "Nessun account, nessun tracciamento: il sito salva nel browser solo le preferenze di visualizzazione."),
       el("p", {}, el("a", { href: new URL("assets/CREDITI.md", RADICE).href }, "Crediti e licenze"))));
 } catch (e) {

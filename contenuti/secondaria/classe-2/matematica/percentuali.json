@@ -20,7 +20,7 @@
     "stampa",
     "computer",
     "tablet",
-    "LIM o monitor"
+    "Monitor digitale"
   ],
   "obiettivo": "Comprendere il significato di percentuale e saperla calcolare utilizzando strategie diverse.",
   "indicazioni_ref": {
@@ -49,8 +49,8 @@
   "scenari": [
     {
       "uso": "B",
-      "dispositivi": "LIM + schede stampate",
-      "svolgimento": "Il docente svolge alla LIM il primo esercizio mostrando due strategie (dividere per 100 oppure partire dal 10%); la classe prosegue sulla scheda."
+      "dispositivi": "Monitor digitale + schede stampate",
+      "svolgimento": "Il docente svolge al monitor digitale il primo esercizio mostrando due strategie (dividere per 100 oppure partire dal 10%); la classe prosegue sulla scheda."
     },
     {
       "uso": "C",
