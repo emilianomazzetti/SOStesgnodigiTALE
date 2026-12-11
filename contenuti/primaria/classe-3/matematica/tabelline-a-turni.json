@@ -1,7 +1,7 @@
 {
   "id": "tabelline-a-turni",
   "titolo": "Tabelline a turni",
-  "descrizione": "Ripasso delle tabelline con la classe: un gruppo alla volta risponde alla LIM, tutti gli altri scrivono il risultato sulla scheda al posto.",
+  "descrizione": "Ripasso delle tabelline con la classe: un gruppo alla volta risponde al monitor digitale, tutti gli altri scrivono il risultato sulla scheda al posto.",
   "ordine": "primaria",
   "classi": [
     "3ª"
@@ -17,7 +17,7 @@
   ],
   "durata_minuti": 20,
   "dispositivi": [
-    "LIM o monitor",
+    "Monitor digitale",
     "tablet",
     "stampa"
   ],
@@ -47,8 +47,8 @@
   "scenari": [
     {
       "uso": "B",
-      "dispositivi": "LIM + scheda al posto",
-      "svolgimento": "A turno un gruppo manda un alunno alla LIM a scrivere il risultato; tutti gli altri lo scrivono sulla scheda. Poi «Mostra la risposta» e ognuno controlla la propria."
+      "dispositivi": "Monitor digitale + scheda al posto",
+      "svolgimento": "A turno un gruppo manda un alunno al monitor digitale a scrivere il risultato; tutti gli altri lo scrivono sulla scheda. Poi «Mostra la risposta» e ognuno controlla la propria."
     },
     {
       "uso": "C",

@@ -19,7 +19,7 @@
     "stampa",
     "tablet",
     "computer",
-    "LIM o monitor"
+    "Monitor digitale"
   ],
   "obiettivo": "Eseguire mentalmente semplici operazioni con i numeri naturali e verbalizzare le procedure di calcolo.",
   "indicazioni_ref": {
@@ -48,8 +48,8 @@
   "scenari": [
     {
       "uso": "B",
-      "dispositivi": "LIM + schede stampate",
-      "svolgimento": "La classe lavora sulla scheda; ogni tanto un alunno va alla LIM, scrive il risultato e spiega a voce come ha calcolato. Gli altri controllano sulla propria scheda."
+      "dispositivi": "Monitor digitale + schede stampate",
+      "svolgimento": "La classe lavora sulla scheda; ogni tanto un alunno va al monitor digitale, scrive il risultato e spiega a voce come ha calcolato. Gli altri controllano sulla propria scheda."
     },
     {
       "uso": "A",

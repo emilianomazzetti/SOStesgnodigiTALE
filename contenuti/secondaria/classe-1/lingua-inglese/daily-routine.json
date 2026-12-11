@@ -19,7 +19,7 @@
   "dispositivi": [
     "tablet",
     "computer",
-    "LIM o monitor",
+    "Monitor digitale",
     "stampa"
   ],
   "obiettivo": "Descrivere persone, situazioni ed esperienze; esprimersi in modo chiaro riguardo alle condizioni di vita e studio, attività quotidiane e preferenze personali.",
@@ -50,8 +50,8 @@
   "scenari": [
     {
       "uso": "B",
-      "dispositivi": "LIM + quaderno",
-      "svolgimento": "Un alunno abbina alla LIM e ripete la frase; i compagni al posto scrivono l'ora in cui lo fanno loro («At 7 o'clock I wake up»)."
+      "dispositivi": "Monitor digitale + quaderno",
+      "svolgimento": "Un alunno abbina al monitor digitale e ripete la frase; i compagni al posto scrivono l'ora in cui lo fanno loro («At 7 o'clock I wake up»)."
     },
     {
       "uso": "C",

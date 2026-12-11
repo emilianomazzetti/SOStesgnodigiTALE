@@ -18,7 +18,7 @@ export function classi(m) {
 /** Scheda di un materiale nell'elenco. */
 export function voce(m) {
   return el("li", { class: "materiale" },
-    el("h3", {}, el("a", { href: link(m) }, m.titolo), " ", m.stato === "bozza" ? el("span", { class: "scheda-bozza" }, "BOZZA") : ""),
+    el("h3", {}, el("a", { href: link(m) }, m.titolo)),
     el("p", {}, m.descrizione),
     el("p", { class: "etichette" },
       el("span", { class: "etichetta" }, el("span", { "aria-hidden": "true" }, ICONE_TIPO[m.tipo] + " "), ETICHETTE_TIPO[m.tipo]),

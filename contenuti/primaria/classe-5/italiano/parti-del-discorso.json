@@ -1,7 +1,7 @@
 {
   "id": "parti-del-discorso",
   "titolo": "Che parola è? Le parti del discorso",
-  "descrizione": "Alla LIM compare una frase con una parola nel riquadro: la classe riconosce se è nome, articolo, aggettivo, verbo o congiunzione, alzando le carte-risposta o scrivendo sulla scheda.",
+  "descrizione": "Al monitor digitale compare una frase con una parola nel riquadro: la classe riconosce se è nome, articolo, aggettivo, verbo o congiunzione, alzando le carte-risposta o scrivendo sulla scheda.",
   "ordine": "primaria",
   "classi": [
     "5ª"
@@ -17,7 +17,7 @@
   ],
   "durata_minuti": 25,
   "dispositivi": [
-    "LIM o monitor",
+    "Monitor digitale",
     "tablet",
     "stampa"
   ],
@@ -51,8 +51,8 @@
   "scenari": [
     {
       "uso": "B",
-      "dispositivi": "LIM + carte-risposta stampate",
-      "svolgimento": "Ogni alunno ha le 5 carte. Si legge la frase, tutti alzano insieme la carta, poi un alunno del gruppo di turno spiega alla LIM perché."
+      "dispositivi": "Monitor digitale + carte-risposta stampate",
+      "svolgimento": "Ogni alunno ha le 5 carte. Si legge la frase, tutti alzano insieme la carta, poi un alunno del gruppo di turno spiega al monitor digitale perché."
     },
     {
       "uso": "C",

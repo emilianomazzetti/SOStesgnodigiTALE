@@ -62,9 +62,9 @@ export function barra(conStampa = true) {
     ));
 }
 
-/** Titolo con eventuale "bozza". */
+/** Titolo del materiale. */
 export function titolo(m) {
-  return el("h1", {}, m.titolo, " ", m.stato === "bozza" ? el("span", { class: "scheda-bozza" }, "BOZZA") : null);
+  return el("h1", {}, m.titolo);
 }
 
 /** Consegna con pittogramma e pulsante Ascolta. */

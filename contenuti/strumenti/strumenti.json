@@ -6,7 +6,7 @@
   "categoria": "quiz",
   "cosa_e": "Generatore di attività interattive online.",
   "cosa_fa": "Crea cruciverba, abbinamenti, mappe da completare e quiz da giocare a schermo.",
-  "uso_in_classe": "Il docente prepara un'attività sul lessico del tema e la proietta alla LIM per giocare insieme.",
+  "uso_in_classe": "Il docente prepara un'attività sul lessico del tema e la proietta al monitor digitale per giocare insieme.",
   "idee_inclusione": "Abbinamenti con immagini e ascolto: utili a chi legge con fatica.",
   "ordini": [
    "primaria",
@@ -103,7 +103,7 @@
   "categoria": "quiz",
   "cosa_e": "Tabellone di domande in stile gioco a quiz televisivo.",
   "cosa_fa": "Crea tabelloni a categorie e punteggi da giocare a squadre.",
-  "uso_in_classe": "Ripasso a squadre alla LIM con domande a punti crescenti.",
+  "uso_in_classe": "Ripasso a squadre al monitor digitale con domande a punti crescenti.",
   "idee_inclusione": "Squadre miste e ruoli a rotazione; evitare classifiche pubbliche.",
   "ordini": [
    "primaria",
@@ -174,7 +174,7 @@
   "categoria": "quiz",
   "cosa_e": "Quiz a gioco del sito ClassTools.",
   "cosa_fa": "Trasforma un elenco di domande in un gioco in cui le risposte giuste lanciano il docente.",
-  "uso_in_classe": "Ripasso ludico con domande preparate dal docente e proiettate alla LIM.",
+  "uso_in_classe": "Ripasso ludico con domande preparate dal docente e proiettate al monitor digitale.",
   "idee_inclusione": "Tono giocoso senza punteggi negativi; consentire tentativi ripetuti.",
   "ordini": [
    "primaria",
@@ -367,7 +367,7 @@
   "categoria": "quiz",
   "cosa_e": "Ruota a estrazione, pagina del docente-autore del progetto.",
   "cosa_fa": "Gira una ruota per estrarre domande, parole o attività.",
-  "uso_in_classe": "Estrazione di domande o turni alla LIM.",
+  "uso_in_classe": "Estrazione di domande o turni al monitor digitale.",
   "idee_inclusione": "Voce e pulsanti grandi; nessuna penalizzazione per l'estrazione.",
   "ordini": [
    "primaria",
@@ -618,7 +618,7 @@
   "categoria": "gestione-classe",
   "cosa_e": "Raccolta di strumenti per il docente: giochi, timer, ruote e generatori.",
   "cosa_fa": "Offre giochi di ripasso, timer e strumenti per la gestione della classe.",
-  "uso_in_classe": "Strumenti pronti alla LIM per momenti di ripasso e routine.",
+  "uso_in_classe": "Strumenti pronti al monitor digitale per momenti di ripasso e routine.",
   "idee_inclusione": "Timer visivi senza ansia da prestazione; evitare punteggi di classifica.",
   "ordini": [
    "primaria",
@@ -666,7 +666,7 @@
   "categoria": "coding-robotica",
   "cosa_e": "Giochi a livelli che insegnano a programmare a blocchi.",
   "cosa_fa": "Gli alunni risolvono sfide di logica componendo blocchi.",
-  "uso_in_classe": "Coding a livelli, individuale o a coppie, con la LIM per la discussione.",
+  "uso_in_classe": "Coding a livelli, individuale o a coppie, con il monitor digitale per la discussione.",
   "idee_inclusione": "Livelli graduali; ripetibile senza penalità.",
   "ordini": [
    "primaria",
@@ -757,7 +757,7 @@
   "categoria": "matematica",
   "cosa_e": "Raccolta di app di matematica del Math Learning Center.",
   "cosa_fa": "Offre manipolativi virtuali: cubetti, linee dei numeri, geoboard.",
-  "uso_in_classe": "Rappresentare numeri e operazioni con materiale virtuale alla LIM o a coppie.",
+  "uso_in_classe": "Rappresentare numeri e operazioni con materiale virtuale al monitor digitale o a coppie.",
   "idee_inclusione": "Materiale concreto sullo schermo: utile a chi ha bisogno di vedere e muovere.",
   "ordini": [
    "primaria",
@@ -803,7 +803,7 @@
   "categoria": "matematica",
   "cosa_e": "Cubetti Unifix virtuali.",
   "cosa_fa": "Permette di costruire torri di cubetti per numeri e operazioni.",
-  "uso_in_classe": "Calcolo concreto alla LIM o a coppie.",
+  "uso_in_classe": "Calcolo concreto al monitor digitale o a coppie.",
   "idee_inclusione": "Manipolazione al posto della sola scrittura.",
   "ordini": [
    "infanzia",
@@ -826,7 +826,7 @@
   "categoria": "matematica",
   "cosa_e": "Collezione di giochi e manipolativi virtuali.",
   "cosa_fa": "Offre materiali digitali di matematica e logica.",
-  "uso_in_classe": "Esercitazioni alla LIM o attività autonome.",
+  "uso_in_classe": "Esercitazioni al monitor digitale o attività autonome.",
   "idee_inclusione": "Manipolativi concreti e giochi senza limite di tempo.",
   "ordini": [
    "primaria",
@@ -1027,7 +1027,7 @@
   "categoria": "scienze-simulazioni",
   "cosa_e": "Simulazioni interattive di fisica, chimica, biologia e matematica.",
   "cosa_fa": "Gli alunni esplorano fenomeni cambiando i parametri e osservando.",
-  "uso_in_classe": "Esplorazione guidata di un fenomeno alla LIM o a coppie.",
+  "uso_in_classe": "Esplorazione guidata di un fenomeno al monitor digitale o a coppie.",
   "idee_inclusione": "Simulazioni visive; molte hanno la traduzione in italiano.",
   "ordini": [
    "secondaria"
@@ -1071,7 +1071,7 @@
   "categoria": "scienze-simulazioni",
   "cosa_e": "Simulatore dell'universo.",
   "cosa_fa": "Programma da installare per esplorare pianeti, stelle e galassie.",
-  "uso_in_classe": "Esplorazione dello spazio alla LIM, condotta dal docente.",
+  "uso_in_classe": "Esplorazione dello spazio al monitor digitale, condotta dal docente.",
   "idee_inclusione": "Immagini potenti per attirare l'attenzione. Richiede un computer capace.",
   "ordini": [
    "secondaria"
@@ -1183,7 +1183,7 @@
   "categoria": "lingue",
   "cosa_e": "Alfabetiere digitale per la primaria.",
   "cosa_fa": "Mostra lettere, immagini e suoni.",
-  "uso_in_classe": "Primi passi di lettura e scrittura alla LIM.",
+  "uso_in_classe": "Primi passi di lettura e scrittura al monitor digitale.",
   "idee_inclusione": "Immagine, suono e lettera insieme.",
   "ordini": [
    "infanzia",
@@ -1272,7 +1272,7 @@
   "categoria": "musica",
   "cosa_e": "Esperimenti musicali di Google.",
   "cosa_fa": "Gli alunni giocano con ritmo, melodie e suoni.",
-  "uso_in_classe": "Esplorazione di suoni e ritmi alla LIM o con le cuffie.",
+  "uso_in_classe": "Esplorazione di suoni e ritmi al monitor digitale o con le cuffie.",
   "idee_inclusione": "Interazione visiva e sonora, senza testo.",
   "ordini": [
    "infanzia",
@@ -1342,7 +1342,7 @@
   "categoria": "arte-disegno",
   "cosa_e": "Strumento per disegnare e annotare su immagini e PDF.",
   "cosa_fa": "Si disegna o si scrive sopra a foto, mappe o PDF.",
-  "uso_in_classe": "Annotare un testo o una mappa alla LIM.",
+  "uso_in_classe": "Annotare un testo o una mappa al monitor digitale.",
   "idee_inclusione": "Segnalare con colori e frecce.",
   "ordini": [
    "primaria",
