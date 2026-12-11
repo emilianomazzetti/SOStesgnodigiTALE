@@ -7,7 +7,7 @@ Tre tipi di risorsa:
 - `interattivo`: attività autonome su schermo
 - `classe`: attività con dispositivi, in gruppo, a coppie o singolarmente
 
-Lingua di sito e materiali: italiano (salvo le lingue straniere). Utenti: docenti non tecnici. Usano touch, LIM, tablet e computer.
+Lingua di sito e materiali: italiano (salvo le lingue straniere). Utenti: docenti non tecnici. Usano touch, monitor digitale, tablet e computer.
 
 ## 2. Priorità (in caso di conflitto vince la più alta)
 1. Sicurezza e privacy dei minori
@@ -120,7 +120,7 @@ Riferimenti: L. 4/2004 e linee guida AgID; per la leggibilità, Linee guida DSA 
 
 ## 11. Qualità tecnica
 - Solo HTML, CSS e JavaScript senza framework. Nessun server, nessun passaggio di compilazione se non necessario.
-- Funziona su Chrome, Edge, Safari e Firefox recenti; da 360px alla LIM; verticale e orizzontale.
+- Funziona su Chrome, Edge, Safari e Firefox recenti; da 360px al monitor digitale; verticale e orizzontale.
 - Percorsi relativi (GitHub Pages usa una sottocartella).
 - Pagine leggere, immagini SVG o ottimizzate.
 - Nessun errore in console.

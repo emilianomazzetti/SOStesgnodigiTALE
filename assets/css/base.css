@@ -136,14 +136,40 @@ h3.lingua { margin-top: 2rem; }
   .scheda { break-inside: avoid; border-color: #000; }
 }
 
-/* ---- 9. Menu delle sezioni con suggerimento (home) ---- */
-.menu-sezioni { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--gap); }
+/* ---- 9. Home: marchio e pulsanti delle sezioni ---- */
+.marchio { display: inline-flex; align-items: center; gap: 0.5rem; min-height: var(--touch);
+  font-weight: 700; font-size: 1.35rem; color: var(--text); text-decoration: none; }
+.marchio img { width: 3.5rem; height: 3.5rem; transition: transform .3s ease; transform-origin: 50% 90%; }
+.marchio:hover img, .marchio:focus-visible img { transform: rotate(-12deg); }
+.testata nav { flex: 1 1 100%; }
+.menu-sezioni { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.75rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); }
 .menu-sezioni li { position: relative; }
-.menu-sezioni a { display: inline-flex; align-items: center; min-height: var(--touch); padding: 0.25rem 0.75rem; font-weight: 700; }
-.tooltip { display: none; position: absolute; top: 100%; left: 0; z-index: 10; width: max-content; max-width: min(22rem, 90vw);
-  margin-top: 0.25rem; padding: 0.5rem 0.75rem; background: var(--surface); color: var(--text);
-  border: 2px solid var(--border); border-radius: var(--radius); font-weight: 400; line-height: 1.5; }
+.menu-sezioni a {
+  display: flex; align-items: center; gap: 0.6rem; min-height: var(--touch); height: 100%; line-height: 1.25;
+  padding: 0.4rem 1rem 0.4rem 0.4rem; border: 2px solid var(--accent); border-radius: 999px;
+  background: var(--surface); color: var(--accent); font-weight: 700; text-decoration: none;
+  box-shadow: 0 4px 0 var(--accent);
+  transition: transform .15s ease, box-shadow .15s ease, background-color .15s ease, color .15s ease;
+}
+.icona-sezione { flex: none; display: inline-grid; place-items: center; width: 2.4rem; height: 2.4rem; border-radius: 50%;
+  background: var(--accent-soft); font-size: 1.3rem; transition: transform .25s ease, background-color .15s ease; }
+.menu-sezioni a:hover, .menu-sezioni a:focus-visible {
+  background: var(--accent); color: var(--accent-text); transform: translateY(-3px);
+  box-shadow: 0 7px 0 var(--accent), 0 10px 18px rgb(0 0 0 / .18);
+}
+.menu-sezioni a:hover .icona-sezione, .menu-sezioni a:focus-visible .icona-sezione { background: var(--surface); transform: scale(1.12) rotate(-8deg); }
+.menu-sezioni a:active { transform: translateY(3px); box-shadow: 0 1px 0 var(--accent); }
+.tooltip { display: none; position: absolute; top: calc(100% + 0.6rem); left: 0; z-index: 10; width: max-content; max-width: min(22rem, 90vw);
+  padding: 0.6rem 0.8rem; background: var(--surface); color: var(--text);
+  border: 2px solid var(--border); border-radius: var(--radius); font-weight: 400; line-height: 1.5;
+  box-shadow: 0 8px 20px rgb(0 0 0 / .15); }
 .menu-sezioni li:hover .tooltip, .menu-sezioni li:focus-within .tooltip { display: block; }
 .menu-sezioni li.tip-chiuso .tooltip { display: none; }
 .sezione-home { min-height: 12rem; }
+@media (prefers-reduced-motion: reduce) {
+  .marchio img, .menu-sezioni a, .icona-sezione { transition: none; }
+  .marchio:hover img, .marchio:focus-visible img, .menu-sezioni a:hover, .menu-sezioni a:focus-visible,
+  .menu-sezioni a:hover .icona-sezione, .menu-sezioni a:focus-visible .icona-sezione, .menu-sezioni a:active { transform: none; }
+}
 @media print { .menu-sezioni { display: none; } }
