@@ -56,15 +56,32 @@ export function barra(conStampa = true) {
       el("span", { "aria-hidden": "true" }, "🏠"), "SOStegno digitale"),
     el("div", { class: "barra-comandi" },
       audio,
+      conStampa ? el("button", { type: "button", "aria-haspopup": "dialog", onclick: apriDocente }, el("span", { class: "icona", "aria-hidden": "true" }, "📘"), "Per il docente") : null,
       bottoneFerma(),
       el("button", { type: "button", onclick: () => pref.apri() }, el("span", { class: "icona", "aria-hidden": "true" }, "⚙"), "Preferenze"),
-      conStampa ? el("button", { type: "button", onclick: () => window.print() }, el("span", { class: "icona", "aria-hidden": "true" }, "🖨"), "Stampa") : null
+      conStampa ? el("button", { type: "button", "aria-haspopup": "dialog", onclick: apriStampa }, el("span", { class: "icona", "aria-hidden": "true" }, "🖨"), "Stampa") : null
     ));
 }
 
 /** Titolo del materiale. */
 export function titolo(m) {
-  return el("h1", {}, m.titolo);
+  const fs = document.fullscreenEnabled || document.webkitFullscreenEnabled;
+  if (!fs) return el("h1", {}, m.titolo);   // es. iPhone: niente tutto schermo, niente pulsante
+  const b = el("button", { type: "button", class: "no-stampa", "aria-pressed": "false" });
+  const attivo = () => !!(document.fullscreenElement || document.webkitFullscreenElement);
+  const aggiorna = () => {
+    b.setAttribute("aria-pressed", String(attivo()));
+    b.replaceChildren(el("span", { class: "icona", "aria-hidden": "true" }, attivo() ? "🗗" : "⛶"), attivo() ? "Esci da tutto schermo" : "A tutto schermo");
+  };
+  b.addEventListener("click", () => {
+    const r = document.documentElement;
+    if (attivo()) (document.exitFullscreen || document.webkitExitFullscreen).call(document);
+    else (r.requestFullscreen || r.webkitRequestFullscreen).call(r);
+  });
+  document.addEventListener("fullscreenchange", aggiorna);
+  document.addEventListener("webkitfullscreenchange", aggiorna);
+  aggiorna();
+  return el("div", { class: "riga-titolo" }, el("h1", {}, m.titolo), b);
 }
 
 /** Consegna con pittogramma e pulsante Ascolta. */
@@ -75,20 +92,28 @@ export function consegna(testo, lingua = "it-IT", pittogramma = "👉") {
     bottoneAscolta(testo, lingua));
 }
 
-/** Note per il docente: obiettivo, riferimento, come usarlo. */
+/** Note per il docente: obiettivo, riferimento, come usarlo.
+ *  Stanno in una finestra aperta dal pulsante "Per il docente" della barra in alto. */
+let dialogoDocente = null;
+function apriDocente() { if (dialogoDocente) dialogoDocente.showModal(); }
 export function noteDocente(m) {
   const ref = m.indicazioni_ref;
-  return el("details", { class: "docente no-stampa" },
-    el("summary", {}, "Per il docente: obiettivo e come usarlo"),
+  const d = el("dialog", { "aria-labelledby": "titolo-docente", class: "no-stampa finestra-docente" });
+  d.append(
+    el("h2", { id: "titolo-docente" }, "Per il docente: obiettivo e come usarlo"),
     el("p", {}, m.descrizione),
     el("p", {}, el("strong", {}, "Per chi: "), classiTesto(m), ". ", el("strong", {}, "Durata: "), `circa ${m.durata_minuti} minuti.`),
     el("p", {}, el("strong", {}, "Obiettivo (testo ufficiale): "), `«${m.obiettivo}»`),
     el("p", { class: "nota" }, `Fonte: Indicazioni Nazionali ${ref.documento}, ${ref.campo_o_disciplina}, ${ref.sezione}, pag. ${ref.pagina}.`),
-    el("h2", {}, "Come usarlo"),
+    el("h3", {}, "Come usarlo"),
     el("ul", {}, (m.scenari || []).map(s => el("li", {},
       el("strong", {}, `${ETICHETTE_USO[s.uso] || s.uso}`), ` (${s.dispositivi}): ${s.svolgimento}`))),
-    el("p", { class: "nota" }, el("strong", {}, "Facilitazioni: "), m.facilitazioni.join(", "), ".")
+    el("p", { class: "nota" }, el("strong", {}, "Facilitazioni: "), m.facilitazioni.join(", "), "."),
+    el("div", { class: "gruppo-bottoni" }, el("button", { type: "button", class: "principale", onclick: () => d.close() }, "Chiudi"))
   );
+  document.body.append(d);
+  dialogoDocente = d;
+  return "";
 }
 
 /** Intestazione per i fogli stampati. */
@@ -99,9 +124,17 @@ export function intestazioneStampa(m, sottotitolo = "") {
     el("span", {}, `${m.titolo}${sottotitolo ? " – " + sottotitolo : ""}`));
 }
 
-/** Scelte di stampa: ogni voce mostra o nasconde un blocco .solo-stampa */
+/** Finestra "Stampa: scegli i fogli", aperta dal pulsante Stampa della barra in alto. */
+let dialogoStampa = null;
+function apriStampa() {
+  if (dialogoStampa) dialogoStampa.showModal();
+  else window.print();   // pagina senza scelte: stampa diretta
+}
+
+/** Scelte di stampa: ogni voce mostra o nasconde un blocco .solo-stampa.
+ *  Le scelte vanno nella finestra del pulsante Stampa in alto; nella pagina non resta nulla. */
 export function sceltaStampa(voci) {
-  const fs = el("fieldset", { class: "no-stampa" }, el("legend", {}, "Cosa stampare"));
+  const fs = el("fieldset", {}, el("legend", {}, "Cosa stampare"));
   const box = el("div", { class: "scelte" });
   for (const v of voci) {
     const c = el("input", { type: "checkbox" });
@@ -112,10 +145,16 @@ export function sceltaStampa(voci) {
     box.append(el("label", {}, c, v.etichetta));
   }
   queueMicrotask(segnaPrimoFoglio);
-  fs.append(box, el("div", { class: "gruppo-bottoni" },
-    el("button", { type: "button", class: "principale", onclick: () => window.print() },
-      el("span", { class: "icona", "aria-hidden": "true" }, "🖨"), "Stampa")));
-  return el("details", { class: "docente no-stampa" }, el("summary", {}, "Stampa: scegli i fogli"), fs);
+  const d = el("dialog", { "aria-labelledby": "titolo-stampa", class: "no-stampa" });
+  fs.append(box);
+  d.append(el("h2", { id: "titolo-stampa" }, "Stampa: scegli i fogli"), fs,
+    el("div", { class: "gruppo-bottoni" },
+      el("button", { type: "button", class: "principale", onclick: () => { d.close(); window.print(); } },
+        el("span", { class: "icona", "aria-hidden": "true" }, "🖨"), "Stampa"),
+      el("button", { type: "button", onclick: () => d.close() }, "Chiudi")));
+  document.body.append(d);
+  dialogoStampa = d;
+  return "";
 }
 
 /** Il primo foglio stampato non deve iniziare con una pagina bianca. */
