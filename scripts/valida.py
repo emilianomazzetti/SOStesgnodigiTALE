@@ -15,7 +15,7 @@ TIPI = {"stampa", "interattivo", "classe"}
 MODALITA = {"individuale", "coppia", "gruppo", "classe"}
 USO = {"A", "B", "C", "D"}
 STATI = {"bozza", "approvato"}
-MODELLI = {"abbinamento", "classe-turni", "scheda"}
+MODELLI = {"abbinamento", "classe-turni", "scheda", "risposta-a-voce"}
 
 # Tabella CLAUDE.md §5: quale documento usare. Chiave: (ordine, classe) -> {anno scolastico: documento}
 def documento_atteso(ordine, classe, anno, disciplina):
@@ -115,6 +115,12 @@ def valida(f, anno, ids):
     if m["modello"] == "abbinamento" and not c.get("schermate"): err.append("contenuto.schermate mancante")
     if m["modello"] == "classe-turni" and not c.get("carte"): err.append("contenuto.carte mancante")
     if m["modello"] == "scheda" and not c.get("livelli"): err.append("contenuto.livelli mancante")
+    if m["modello"] == "risposta-a-voce":
+        if not c.get("livelli"): err.append("contenuto.livelli mancante")
+        for l in c.get("livelli", []):
+            for d in l.get("domande", []):
+                if not d.get("stimoli") or not isinstance(d.get("risposta"), int) or not 0 <= d["risposta"] <= 10:
+                    err.append(f"domanda non valida in «{l.get('nome')}»: servono stimoli e una risposta intera da 0 a 10")
     return err
 
 def main():
