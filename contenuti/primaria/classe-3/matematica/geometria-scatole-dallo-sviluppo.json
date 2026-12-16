@@ -82,35 +82,55 @@
                 "soluzione": "6",
                 "accetta": [
                   "sei"
-                ]
+                ],
+                "figura": {
+                  "disegno": "cubo",
+                  "alt": "un cubo"
+                }
               },
               {
                 "testo": "Quanti spigoli ha un cubo?",
                 "soluzione": "12",
                 "accetta": [
                   "dodici"
-                ]
+                ],
+                "figura": {
+                  "disegno": "cubo",
+                  "alt": "un cubo"
+                }
               },
               {
                 "testo": "Quanti vertici ha un cubo?",
                 "soluzione": "8",
                 "accetta": [
                   "otto"
-                ]
+                ],
+                "figura": {
+                  "disegno": "cubo",
+                  "alt": "un cubo"
+                }
               },
               {
                 "testo": "Da quanti quadrati è formato lo sviluppo di un cubo?",
                 "soluzione": "6",
                 "accetta": [
                   "sei"
-                ]
+                ],
+                "figura": {
+                  "disegno": "sviluppo-cubo",
+                  "alt": "lo sviluppo di un cubo: sei quadrati a forma di croce"
+                }
               },
               {
                 "testo": "Quante facce ha un parallelepipedo?",
                 "soluzione": "6",
                 "accetta": [
                   "sei"
-                ]
+                ],
+                "figura": {
+                  "disegno": "parallelepipedo",
+                  "alt": "un parallelepipedo"
+                }
               }
             ],
             "tastiera_numerica": true
@@ -126,7 +146,11 @@
                   "cerchi",
                   "triangoli"
                 ],
-                "soluzione": "rettangoli"
+                "soluzione": "rettangoli",
+                "figura": {
+                  "disegno": "parallelepipedo",
+                  "alt": "un parallelepipedo"
+                }
               },
               {
                 "testo": "Gli angoli di un quadrato sono…",
@@ -158,7 +182,14 @@
                 "accetta": [
                   "24cm",
                   "24 cm"
-                ]
+                ],
+                "figura": {
+                  "disegno": "quadrato-quote",
+                  "alt": "un quadrato con il lato di 6 cm",
+                  "quote": [
+                    "6 cm"
+                  ]
+                }
               }
             ],
             "tastiera_numerica": true
@@ -177,14 +208,22 @@
                 "soluzione": "6",
                 "accetta": [
                   "sei"
-                ]
+                ],
+                "figura": {
+                  "disegno": "cubo",
+                  "alt": "un cubo"
+                }
               },
               {
                 "testo": "Quanti quadrati ci sono nello sviluppo del cubo?",
                 "soluzione": "6",
                 "accetta": [
                   "sei"
-                ]
+                ],
+                "figura": {
+                  "disegno": "sviluppo-cubo",
+                  "alt": "lo sviluppo di un cubo: sei quadrati a forma di croce"
+                }
               }
             ],
             "tastiera_numerica": true

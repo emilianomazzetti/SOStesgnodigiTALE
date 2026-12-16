@@ -131,7 +131,11 @@
                   "di fronte",
                   "di lato"
                 ],
-                "soluzione": "dall'alto"
+                "soluzione": "dall'alto",
+                "figura": {
+                  "disegno": "pianta-aula",
+                  "alt": "la pianta di un'aula vista dall'alto, con banchi, cattedra, porta e finestra"
+                }
               },
               {
                 "testo": "Se raddoppio i lati di un cubo, il volume diventa…",
@@ -140,7 +144,11 @@
                   "4 volte più grande",
                   "8 volte più grande"
                 ],
-                "soluzione": "8 volte più grande"
+                "soluzione": "8 volte più grande",
+                "figura": {
+                  "disegno": "cubo",
+                  "alt": "un cubo"
+                }
               }
             ]
           }
@@ -185,7 +193,11 @@
                   "dall'alto",
                   "di lato"
                 ],
-                "soluzione": "dall'alto"
+                "soluzione": "dall'alto",
+                "figura": {
+                  "disegno": "pianta-aula",
+                  "alt": "la pianta di un'aula vista dall'alto, con banchi, cattedra, porta e finestra"
+                }
               }
             ]
           }

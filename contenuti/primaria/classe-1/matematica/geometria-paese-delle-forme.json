@@ -83,7 +83,11 @@
                   "quadrato",
                   "triangolo"
                 ],
-                "soluzione": "cerchio"
+                "soluzione": "cerchio",
+                "figura": {
+                  "disegno": "cerchio",
+                  "alt": "un cerchio"
+                }
               },
               {
                 "testo": "Il tetto della casa ha 3 lati e 3 punte. Che forma ha?",
@@ -92,7 +96,11 @@
                   "triangolo",
                   "cerchio"
                 ],
-                "soluzione": "triangolo"
+                "soluzione": "triangolo",
+                "figura": {
+                  "disegno": "triangolo",
+                  "alt": "un triangolo"
+                }
               },
               {
                 "testo": "La finestra ha 4 lati tutti uguali. Che forma ha?",
@@ -101,7 +109,11 @@
                   "quadrato",
                   "cerchio"
                 ],
-                "soluzione": "quadrato"
+                "soluzione": "quadrato",
+                "figura": {
+                  "disegno": "quadrato",
+                  "alt": "un quadrato"
+                }
               },
               {
                 "testo": "La porta ha 4 lati: 2 lunghi e 2 corti. Che forma ha?",
@@ -110,7 +122,11 @@
                   "triangolo",
                   "quadrato"
                 ],
-                "soluzione": "rettangolo"
+                "soluzione": "rettangolo",
+                "figura": {
+                  "disegno": "rettangolo",
+                  "alt": "un rettangolo"
+                }
               }
             ]
           },
@@ -123,21 +139,33 @@
                 "soluzione": "3",
                 "accetta": [
                   "tre"
-                ]
+                ],
+                "figura": {
+                  "disegno": "triangolo",
+                  "alt": "un triangolo"
+                }
               },
               {
                 "testo": "Quanti lati ha un quadrato?",
                 "soluzione": "4",
                 "accetta": [
                   "quattro"
-                ]
+                ],
+                "figura": {
+                  "disegno": "quadrato",
+                  "alt": "un quadrato"
+                }
               },
               {
                 "testo": "Quanti lati ha un rettangolo?",
                 "soluzione": "4",
                 "accetta": [
                   "quattro"
-                ]
+                ],
+                "figura": {
+                  "disegno": "rettangolo",
+                  "alt": "un rettangolo"
+                }
               }
             ],
             "tastiera_numerica": true
@@ -152,7 +180,11 @@
                   "sopra",
                   "sotto"
                 ],
-                "soluzione": "sopra"
+                "soluzione": "sopra",
+                "figura": {
+                  "disegno": "casa",
+                  "alt": "una casa fatta con un quadrato e un triangolo"
+                }
               },
               {
                 "testo": "Il prato è … gli alberi.",
@@ -179,7 +211,11 @@
                   "cerchio",
                   "quadrato"
                 ],
-                "soluzione": "cerchio"
+                "soluzione": "cerchio",
+                "figura": {
+                  "disegno": "cerchio",
+                  "alt": "un cerchio"
+                }
               },
               {
                 "testo": "Il tetto ha 3 punte: è un…",
@@ -187,7 +223,11 @@
                   "triangolo",
                   "cerchio"
                 ],
-                "soluzione": "triangolo"
+                "soluzione": "triangolo",
+                "figura": {
+                  "disegno": "triangolo",
+                  "alt": "un triangolo"
+                }
               },
               {
                 "testo": "La finestra ha 4 lati uguali: è un…",
@@ -195,7 +235,11 @@
                   "quadrato",
                   "triangolo"
                 ],
-                "soluzione": "quadrato"
+                "soluzione": "quadrato",
+                "figura": {
+                  "disegno": "quadrato",
+                  "alt": "un quadrato"
+                }
               }
             ]
           }

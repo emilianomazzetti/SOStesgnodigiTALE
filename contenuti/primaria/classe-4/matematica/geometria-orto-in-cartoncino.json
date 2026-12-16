@@ -81,7 +81,15 @@
                 "soluzione": "24",
                 "accetta": [
                   "24m"
-                ]
+                ],
+                "figura": {
+                  "disegno": "rettangolo-quote",
+                  "alt": "un rettangolo di 8 m per 4 m",
+                  "quote": [
+                    "8 m",
+                    "4 m"
+                  ]
+                }
               },
               {
                 "testo": "Orto rettangolare di 8 m × 4 m: area in metri quadrati?",
@@ -96,7 +104,14 @@
                 "soluzione": "24",
                 "accetta": [
                   "24m"
-                ]
+                ],
+                "figura": {
+                  "disegno": "quadrato-quote",
+                  "alt": "un quadrato con il lato di 6 m",
+                  "quote": [
+                    "6 m"
+                  ]
+                }
               },
               {
                 "testo": "Orto quadrato con lato di 6 m: area in metri quadrati?",
@@ -112,7 +127,15 @@
                 "accetta": [
                   "11m²",
                   "11m2"
-                ]
+                ],
+                "figura": {
+                  "disegno": "rettangolo-quote",
+                  "alt": "un rettangolo di 11 m per 1 m",
+                  "quote": [
+                    "11 m",
+                    "1 m"
+                  ]
+                }
               }
             ],
             "tastiera_numerica": true
@@ -145,7 +168,12 @@
                   "acuto",
                   "ottuso"
                 ],
-                "soluzione": "retto"
+                "soluzione": "retto",
+                "figura": {
+                  "disegno": "angolo",
+                  "gradi": 90,
+                  "alt": "un angolo di 90 gradi"
+                }
               },
               {
                 "testo": "Un angolo di 45° è…",
@@ -154,7 +182,12 @@
                   "acuto",
                   "ottuso"
                 ],
-                "soluzione": "acuto"
+                "soluzione": "acuto",
+                "figura": {
+                  "disegno": "angolo",
+                  "gradi": 45,
+                  "alt": "un angolo di 45 gradi"
+                }
               },
               {
                 "testo": "Un angolo di 120° è…",
@@ -163,7 +196,12 @@
                   "acuto",
                   "ottuso"
                 ],
-                "soluzione": "ottuso"
+                "soluzione": "ottuso",
+                "figura": {
+                  "disegno": "angolo",
+                  "gradi": 120,
+                  "alt": "un angolo di 120 gradi"
+                }
               }
             ]
           }
@@ -188,7 +226,15 @@
                 "soluzione": "12",
                 "accetta": [
                   "12m"
-                ]
+                ],
+                "figura": {
+                  "disegno": "rettangolo-quote",
+                  "alt": "un rettangolo di 4 m per 2 m",
+                  "quote": [
+                    "4 m",
+                    "2 m"
+                  ]
+                }
               }
             ],
             "tastiera_numerica": true

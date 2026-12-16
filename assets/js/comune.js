@@ -1,5 +1,6 @@
 // Parti comuni a tutti i modelli: caricamento del materiale, barra, note per il docente, figure, stampa.
 import { el } from "./dom.js";
+import { disegno } from "./disegni.js";
 import { leggi, imposta, impostaMaiuscoloAuto, pannello } from "./preferenze-attivita.js";
 import { bottoneAscolta, bottoneFerma } from "./voce.js";
 
@@ -228,11 +229,12 @@ function frazione([n, d], forma = "cerchio") {
  */
 export function figura(s) {
   const alt = s.alt || s.testo || "";
-  const box = el("span", { class: "figura", role: s.testo && !s.emoji && !s.punti && !s.faccia && !s.frazione ? null : "img", "aria-label": alt || null });
+  const box = el("span", { class: "figura", role: s.testo && !s.emoji && !s.punti && !s.faccia && !s.frazione && !s.disegno ? null : "img", "aria-label": alt || null });
   if (s.emoji) box.append(el("span", { class: "emoji", "aria-hidden": "true" }, Array(s.ripeti || 1).fill(s.emoji).join(" ")));
   if (s.punti) box.append(punti(s.punti));
   if (s.faccia) box.append(faccia(s.faccia));
   if (s.frazione) box.append(frazione(s.frazione, s.forma));
+  if (s.disegno) box.append(disegno(s.disegno, s.quote, s.gradi) || "");
   if (s.testo) box.append(el("span", { class: "testo-figura" + (s.lingua ? " lingua-straniera" : ""), lang: s.lingua || null, "aria-hidden": box.getAttribute("role") === "img" ? "true" : null }, s.testo));
   return box;
 }

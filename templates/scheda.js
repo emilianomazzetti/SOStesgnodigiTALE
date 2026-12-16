@@ -1,11 +1,13 @@
 // Modello: scheda da stampare (A4), compilabile anche a schermo.
-// Dati: contenuto.livelli[] = { nome, esercizi: [{ consegna, tipo: "risposta"|"scelta", items: [{ testo, soluzione, opzioni?, accetta? }] }] }
+// Dati: contenuto.livelli[] = { nome, esercizi: [{ consegna, tipo: "risposta"|"scelta", items: [{ testo, soluzione, opzioni?, accetta?, figura? }] }] }
+// figura: uno stimolo (vedi comune.js figura), ad esempio { disegno: "cubo", alt: "un cubo" }.
 import { el, normalizza } from "../assets/js/dom.js";
-import { caricaMateriale, preparaPagina, titolo, consegna, noteDocente, intestazioneStampa, sceltaStampa, mostraErrore } from "../assets/js/comune.js";
+import { caricaMateriale, preparaPagina, titolo, consegna, noteDocente, intestazioneStampa, sceltaStampa, mostraErrore, figura } from "../assets/js/comune.js";
 import { bottoneAscolta } from "../assets/js/voce.js";
 import { segnala } from "../assets/js/suoni.js";
 
 const main = document.querySelector("main");
+const disegnoItem = (it) => it.figura ? el("div", { class: "figura-item" }, figura(it.figura)) : null;
 
 
 const giusta = (it, v) => [it.soluzione, ...(it.accetta || [])].map(x => normalizza(x).replace(/\s/g, "").replace(",", "."))
@@ -47,11 +49,11 @@ function avvia(m) {
             return el("label", {}, r, o);
           }));
           campi.push({ it, valore: () => gruppo.querySelector("input:checked")?.value || "", nodo: gruppo });
-          return el("li", { class: "item" }, el("p", {}, it.testo), gruppo, el("span", { class: "esito" }));
+          return el("li", { class: "item" }, disegnoItem(it), el("p", {}, it.testo), gruppo, el("span", { class: "esito" }));
         }
         const input = el("input", { type: "text", id: idc, autocomplete: "off", inputmode: es.tastiera_numerica ? "decimal" : null, size: 8, spellcheck: "false" });
         campi.push({ it, valore: () => input.value, nodo: input });
-        return el("li", { class: "item" }, el("label", { for: idc }, it.testo, " "), input, el("span", { class: "esito" }));
+        return el("li", { class: "item" }, disegnoItem(it), el("label", { for: idc }, it.testo, " "), input, el("span", { class: "esito" }));
       }));
       const controlla = () => {
         let ok = 0, vuoti = 0;
@@ -86,7 +88,7 @@ function foglio(m, l) {
     intestazioneStampa(m, m.contenuto.livelli.length > 1 ? `livello ${l.nome.toLowerCase()}` : ""),
     l.esercizi.map((es, ne) => el("div", { class: "esercizio" },
       el("h2", {}, `${ne + 1}. ${es.consegna}`),
-      el("ol", {}, es.items.map(it => el("li", { class: "riga-stampa" },
+      el("ol", {}, es.items.map(it => el("li", { class: "riga-stampa" }, disegnoItem(it),
         es.tipo === "scelta"
           ? [el("p", {}, it.testo), el("p", {}, it.opzioni.map(o => `○ ${o}`).join("     "))]
           : [it.testo, " ", el("span", { class: "spazio-risposta" })])))))));
