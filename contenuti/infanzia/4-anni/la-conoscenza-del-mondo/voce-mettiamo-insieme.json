@@ -1,0 +1,375 @@
+{
+  "id": "voce-mettiamo-insieme",
+  "titolo": "Mettiamo insieme: quanti in tutto?",
+  "descrizione": "Compaiono due gruppi di oggetti con il segno più: il bambino li mette insieme, li conta tutti e dice quanti sono in tutto.",
+  "ordine": "infanzia",
+  "classi": [
+    "4 anni",
+    "5 anni"
+  ],
+  "disciplina": "La conoscenza del mondo",
+  "argomento": "Unire due quantità (prime addizioni)",
+  "tipo": "interattivo",
+  "modello": "risposta-a-voce",
+  "modalita": [
+    "individuale",
+    "gruppo",
+    "classe"
+  ],
+  "durata_minuti": 10,
+  "dispositivi": [
+    "tablet",
+    "Monitor digitale",
+    "computer"
+  ],
+  "obiettivo": "Raggruppare, contare, ordinare, misurare e quantificare oggetti di vario genere, confrontandoli e classificandoli secondo differenti criteri condivisi.",
+  "indicazioni_ref": {
+    "documento": "2025",
+    "file": "indicazioni/md/2025/infanzia/campo-la-conoscenza-del-mondo.md",
+    "pagina": 33,
+    "campo_o_disciplina": "La conoscenza del mondo",
+    "sezione": "Obiettivi specifici"
+  },
+  "facilitazioni": [
+    "sintesi vocale",
+    "immagini",
+    "tutto maiuscolo",
+    "risposta a voce",
+    "conferma del docente",
+    "nessun limite di tempo"
+  ],
+  "parole_chiave": [
+    "addizione",
+    "più",
+    "unire",
+    "quantità",
+    "contare",
+    "voce",
+    "matematica"
+  ],
+  "data": "2026-12-16",
+  "stato": "bozza",
+  "fonte_idea": "Idea originale del progetto (nessun materiale esterno copiato).",
+  "scenari": [
+    {
+      "uso": "A",
+      "dispositivi": "tablet o computer con microfono",
+      "svolgimento": "Docente e bambino insieme: il docente accende il microfono, il bambino conta i due gruppi insieme e dice quanti sono in tutto e la stella arriva da sola. Se il microfono non capisce, il docente tocca «Giusto!»."
+    },
+    {
+      "uso": "B",
+      "dispositivi": "Monitor digitale",
+      "svolgimento": "Un bambino alla volta va al monitor e conta i due gruppi insieme e dice quanti sono in tutto; gli altri mostrano il numero con le dita. Con tanto rumore conviene spegnere il microfono e usare «Giusto!»."
+    },
+    {
+      "uso": "C",
+      "dispositivi": "tablet",
+      "svolgimento": "In piccolo gruppo i bambini si passano il tablet: chi lo tiene risponde, gli altri controllano contando insieme."
+    }
+  ],
+  "contenuto": {
+    "consegna": "Metti insieme i due gruppi: quanti sono in tutto? Dillo!",
+    "pittogramma": "➕",
+    "livelli": [
+      {
+        "nome": "4 anni (fino a 5)",
+        "domande": [
+          {
+            "stimoli": [
+              {
+                "emoji": "🍎",
+                "ripeti": 1,
+                "alt": "1 mela"
+              },
+              {
+                "emoji": "🍎",
+                "ripeti": 1,
+                "alt": "1 mela"
+              }
+            ],
+            "operazione": "+",
+            "risposta": 2
+          },
+          {
+            "stimoli": [
+              {
+                "emoji": "🔵",
+                "ripeti": 2,
+                "alt": "2 palline"
+              },
+              {
+                "emoji": "🔵",
+                "ripeti": 1,
+                "alt": "1 pallina"
+              }
+            ],
+            "operazione": "+",
+            "risposta": 3
+          },
+          {
+            "stimoli": [
+              {
+                "emoji": "🐞",
+                "ripeti": 1,
+                "alt": "1 coccinella"
+              },
+              {
+                "emoji": "🐞",
+                "ripeti": 3,
+                "alt": "3 coccinelle"
+              }
+            ],
+            "operazione": "+",
+            "risposta": 4
+          },
+          {
+            "stimoli": [
+              {
+                "emoji": "🌼",
+                "ripeti": 2,
+                "alt": "2 fiori"
+              },
+              {
+                "emoji": "🌼",
+                "ripeti": 2,
+                "alt": "2 fiori"
+              }
+            ],
+            "operazione": "+",
+            "risposta": 4
+          },
+          {
+            "stimoli": [
+              {
+                "emoji": "🐟",
+                "ripeti": 3,
+                "alt": "3 pesci"
+              },
+              {
+                "emoji": "🐟",
+                "ripeti": 2,
+                "alt": "2 pesci"
+              }
+            ],
+            "operazione": "+",
+            "risposta": 5
+          },
+          {
+            "stimoli": [
+              {
+                "emoji": "🍎",
+                "ripeti": 1,
+                "alt": "1 mela"
+              },
+              {
+                "emoji": "🍎",
+                "ripeti": 2,
+                "alt": "2 mele"
+              }
+            ],
+            "operazione": "+",
+            "risposta": 3
+          },
+          {
+            "stimoli": [
+              {
+                "emoji": "🔵",
+                "ripeti": 4,
+                "alt": "4 palline"
+              },
+              {
+                "emoji": "🔵",
+                "ripeti": 1,
+                "alt": "1 pallina"
+              }
+            ],
+            "operazione": "+",
+            "risposta": 5
+          },
+          {
+            "stimoli": [
+              {
+                "emoji": "🐞",
+                "ripeti": 2,
+                "alt": "2 coccinelle"
+              },
+              {
+                "emoji": "🐞",
+                "ripeti": 3,
+                "alt": "3 coccinelle"
+              }
+            ],
+            "operazione": "+",
+            "risposta": 5
+          }
+        ]
+      },
+      {
+        "nome": "5 anni (fino a 10)",
+        "domande": [
+          {
+            "stimoli": [
+              {
+                "emoji": "🍎",
+                "ripeti": 2,
+                "alt": "2 mele"
+              },
+              {
+                "emoji": "🍎",
+                "ripeti": 3,
+                "alt": "3 mele"
+              }
+            ],
+            "operazione": "+",
+            "risposta": 5
+          },
+          {
+            "stimoli": [
+              {
+                "emoji": "🔵",
+                "ripeti": 4,
+                "alt": "4 palline"
+              },
+              {
+                "emoji": "🔵",
+                "ripeti": 2,
+                "alt": "2 palline"
+              }
+            ],
+            "operazione": "+",
+            "risposta": 6
+          },
+          {
+            "stimoli": [
+              {
+                "emoji": "🐞",
+                "ripeti": 5,
+                "alt": "5 coccinelle"
+              },
+              {
+                "emoji": "🐞",
+                "ripeti": 1,
+                "alt": "1 coccinella"
+              }
+            ],
+            "operazione": "+",
+            "risposta": 6
+          },
+          {
+            "stimoli": [
+              {
+                "emoji": "🌼",
+                "ripeti": 3,
+                "alt": "3 fiori"
+              },
+              {
+                "emoji": "🌼",
+                "ripeti": 4,
+                "alt": "4 fiori"
+              }
+            ],
+            "operazione": "+",
+            "risposta": 7
+          },
+          {
+            "stimoli": [
+              {
+                "emoji": "🐟",
+                "ripeti": 6,
+                "alt": "6 pesci"
+              },
+              {
+                "emoji": "🐟",
+                "ripeti": 2,
+                "alt": "2 pesci"
+              }
+            ],
+            "operazione": "+",
+            "risposta": 8
+          },
+          {
+            "stimoli": [
+              {
+                "emoji": "🍎",
+                "ripeti": 4,
+                "alt": "4 mele"
+              },
+              {
+                "emoji": "🍎",
+                "ripeti": 4,
+                "alt": "4 mele"
+              }
+            ],
+            "operazione": "+",
+            "risposta": 8
+          },
+          {
+            "stimoli": [
+              {
+                "emoji": "🔵",
+                "ripeti": 5,
+                "alt": "5 palline"
+              },
+              {
+                "emoji": "🔵",
+                "ripeti": 3,
+                "alt": "3 palline"
+              }
+            ],
+            "operazione": "+",
+            "risposta": 8
+          },
+          {
+            "stimoli": [
+              {
+                "emoji": "🐞",
+                "ripeti": 2,
+                "alt": "2 coccinelle"
+              },
+              {
+                "emoji": "🐞",
+                "ripeti": 7,
+                "alt": "7 coccinelle"
+              }
+            ],
+            "operazione": "+",
+            "risposta": 9
+          },
+          {
+            "stimoli": [
+              {
+                "emoji": "🌼",
+                "ripeti": 5,
+                "alt": "5 fiori"
+              },
+              {
+                "emoji": "🌼",
+                "ripeti": 5,
+                "alt": "5 fiori"
+              }
+            ],
+            "operazione": "+",
+            "risposta": 10
+          },
+          {
+            "stimoli": [
+              {
+                "emoji": "🐟",
+                "ripeti": 3,
+                "alt": "3 pesci"
+              },
+              {
+                "emoji": "🐟",
+                "ripeti": 6,
+                "alt": "6 pesci"
+              }
+            ],
+            "operazione": "+",
+            "risposta": 9
+          }
+        ]
+      }
+    ],
+    "messaggio_fine": "Bravissimo! Hai vinto tutte le stelle!"
+  }
+}

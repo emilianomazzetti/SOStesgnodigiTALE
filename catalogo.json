@@ -1,6 +1,207 @@
 {
  "materiali": [
   {
+   "id": "voce-che-numero-e",
+   "titolo": "Che numero è? Dillo a voce",
+   "descrizione": "Sullo schermo compare una cifra: il bambino dice il suo nome ad alta voce e, quando la pagina lo riconosce, vince una stella.",
+   "ordine": "infanzia",
+   "classi": [
+    "4 anni",
+    "5 anni"
+   ],
+   "disciplina": "La conoscenza del mondo",
+   "argomento": "Riconoscere e nominare le cifre",
+   "tipo": "interattivo",
+   "modalita": [
+    "individuale",
+    "gruppo",
+    "classe"
+   ],
+   "durata_minuti": 10,
+   "dispositivi": [
+    "tablet",
+    "Monitor digitale",
+    "computer"
+   ],
+   "facilitazioni": [
+    "sintesi vocale",
+    "immagini",
+    "tutto maiuscolo",
+    "risposta a voce",
+    "conferma del docente",
+    "nessun limite di tempo"
+   ],
+   "parole_chiave": [
+    "numeri",
+    "cifre",
+    "voce",
+    "parlare",
+    "stelle",
+    "matematica"
+   ],
+   "stato": "bozza",
+   "modello": "risposta-a-voce",
+   "data": "2026-12-16",
+   "uso": [
+    "A",
+    "B",
+    "C"
+   ],
+   "stampabile": true,
+   "percorso": "contenuti/infanzia/4-anni/la-conoscenza-del-mondo/voce-che-numero-e.json"
+  },
+  {
+   "id": "voce-il-dado",
+   "titolo": "Il dado: quanti pallini?",
+   "descrizione": "Compare la faccia di un dado: il bambino riconosce a colpo d'occhio quanti pallini ci sono e lo dice ad alta voce.",
+   "ordine": "infanzia",
+   "classi": [
+    "4 anni",
+    "5 anni"
+   ],
+   "disciplina": "La conoscenza del mondo",
+   "argomento": "Riconoscere piccole quantità a colpo d'occhio",
+   "tipo": "interattivo",
+   "modalita": [
+    "individuale",
+    "gruppo",
+    "classe"
+   ],
+   "durata_minuti": 10,
+   "dispositivi": [
+    "tablet",
+    "Monitor digitale",
+    "computer"
+   ],
+   "facilitazioni": [
+    "sintesi vocale",
+    "immagini",
+    "tutto maiuscolo",
+    "risposta a voce",
+    "conferma del docente",
+    "nessun limite di tempo"
+   ],
+   "parole_chiave": [
+    "dado",
+    "pallini",
+    "quantità",
+    "contare",
+    "voce",
+    "matematica"
+   ],
+   "stato": "bozza",
+   "modello": "risposta-a-voce",
+   "data": "2026-12-16",
+   "uso": [
+    "A",
+    "B",
+    "C"
+   ],
+   "stampabile": true,
+   "percorso": "contenuti/infanzia/4-anni/la-conoscenza-del-mondo/voce-il-dado.json"
+  },
+  {
+   "id": "voce-mettiamo-insieme",
+   "titolo": "Mettiamo insieme: quanti in tutto?",
+   "descrizione": "Compaiono due gruppi di oggetti con il segno più: il bambino li mette insieme, li conta tutti e dice quanti sono in tutto.",
+   "ordine": "infanzia",
+   "classi": [
+    "4 anni",
+    "5 anni"
+   ],
+   "disciplina": "La conoscenza del mondo",
+   "argomento": "Unire due quantità (prime addizioni)",
+   "tipo": "interattivo",
+   "modalita": [
+    "individuale",
+    "gruppo",
+    "classe"
+   ],
+   "durata_minuti": 10,
+   "dispositivi": [
+    "tablet",
+    "Monitor digitale",
+    "computer"
+   ],
+   "facilitazioni": [
+    "sintesi vocale",
+    "immagini",
+    "tutto maiuscolo",
+    "risposta a voce",
+    "conferma del docente",
+    "nessun limite di tempo"
+   ],
+   "parole_chiave": [
+    "addizione",
+    "più",
+    "unire",
+    "quantità",
+    "contare",
+    "voce",
+    "matematica"
+   ],
+   "stato": "bozza",
+   "modello": "risposta-a-voce",
+   "data": "2026-12-16",
+   "uso": [
+    "A",
+    "B",
+    "C"
+   ],
+   "stampabile": true,
+   "percorso": "contenuti/infanzia/4-anni/la-conoscenza-del-mondo/voce-mettiamo-insieme.json"
+  },
+  {
+   "id": "voce-quanti-sono",
+   "titolo": "Quanti sono? Conta e dillo",
+   "descrizione": "Compare un gruppo di oggetti (mele, palline, coccinelle…): il bambino li conta e dice quanti sono. Se il numero è giusto arriva una stella.",
+   "ordine": "infanzia",
+   "classi": [
+    "4 anni",
+    "5 anni"
+   ],
+   "disciplina": "La conoscenza del mondo",
+   "argomento": "Contare quantità e nominare il numero",
+   "tipo": "interattivo",
+   "modalita": [
+    "individuale",
+    "gruppo",
+    "classe"
+   ],
+   "durata_minuti": 10,
+   "dispositivi": [
+    "tablet",
+    "Monitor digitale",
+    "computer"
+   ],
+   "facilitazioni": [
+    "sintesi vocale",
+    "immagini",
+    "tutto maiuscolo",
+    "risposta a voce",
+    "conferma del docente",
+    "nessun limite di tempo"
+   ],
+   "parole_chiave": [
+    "contare",
+    "quantità",
+    "numeri",
+    "voce",
+    "stelle",
+    "matematica"
+   ],
+   "stato": "bozza",
+   "modello": "risposta-a-voce",
+   "data": "2026-12-16",
+   "uso": [
+    "A",
+    "B",
+    "C"
+   ],
+   "stampabile": true,
+   "percorso": "contenuti/infanzia/4-anni/la-conoscenza-del-mondo/voce-quanti-sono.json"
+  },
+  {
    "id": "quanti-sono-1-5",
    "titolo": "Quanti sono? Contare fino a 5",
    "descrizione": "Il bambino conta piccoli gruppi di oggetti (da 1 a 5) e li abbina alla carta con lo stesso numero di pallini e la cifra.",
