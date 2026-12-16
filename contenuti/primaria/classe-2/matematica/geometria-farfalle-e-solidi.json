@@ -1,0 +1,257 @@
+{
+  "id": "geometria-farfalle-e-solidi",
+  "titolo": "La farfalla e la città dei solidi",
+  "descrizione": "Scheda di verifica del laboratorio in cui la classe fa farfalle simmetriche e costruisce una città con scatole e barattoli. L'alunno riconosce i solidi negli oggetti, le loro impronte e la simmetria.",
+  "ordine": "primaria",
+  "classi": [
+    "2ª"
+  ],
+  "disciplina": "Matematica",
+  "argomento": "Solidi di uso comune e simmetria",
+  "tipo": "stampa",
+  "modello": "scheda",
+  "modalita": [
+    "individuale",
+    "gruppo",
+    "classe"
+  ],
+  "durata_minuti": 30,
+  "dispositivi": [
+    "stampa",
+    "Monitor digitale",
+    "tablet",
+    "computer"
+  ],
+  "obiettivo": "Riconoscere, denominare e descrivere figure geometriche.",
+  "indicazioni_ref": {
+    "documento": "2012",
+    "file": "indicazioni/md/2012/primo-ciclo/matematica/primaria.md",
+    "pagina": 61,
+    "campo_o_disciplina": "Matematica",
+    "sezione": "Obiettivi di apprendimento al termine della classe terza della scuola primaria – Spazio e figure"
+  },
+  "facilitazioni": [
+    "livello semplificato",
+    "sintesi vocale",
+    "nessun limite di tempo",
+    "stampabile"
+  ],
+  "parole_chiave": [
+    "solidi",
+    "cubo",
+    "sfera",
+    "cilindro",
+    "cono",
+    "parallelepipedo",
+    "simmetria",
+    "geometria",
+    "costruire"
+  ],
+  "data": "2026-12-16",
+  "stato": "bozza",
+  "fonte_idea": "Idea originale del progetto (nessun materiale esterno copiato).",
+  "scenari": [
+    {
+      "uso": "B",
+      "dispositivi": "materiali da costruzione + schede stampate",
+      "svolgimento": "Laboratorio in 3 incontri da 1 ora: farfalle allo specchio (tempera su metà foglio piegato, controllo con uno specchietto sull'asse), smistamento degli oggetti raccolti in «rotolano / non rotolano», impronte delle facce con la tempera, costruzione di una città di scatole e barattoli simmetrica rispetto a una via centrale, percorsi con indicazioni a voce. Poi la scheda."
+    },
+    {
+      "uso": "C",
+      "dispositivi": "schede stampate",
+      "svolgimento": "In piccolo gruppo gli alunni rifanno la scheda insieme, controllando sugli oggetti costruiti nel laboratorio."
+    },
+    {
+      "uso": "D",
+      "dispositivi": "tablet o computer",
+      "svolgimento": "L'alunno compila la scheda a schermo e vede subito se la risposta è giusta; chi ha bisogno usa il livello semplificato."
+    }
+  ],
+  "contenuto": {
+    "consegna": "Rispondi alle domande sul laboratorio che hai fatto.",
+    "livelli": [
+      {
+        "nome": "Base",
+        "esercizi": [
+          {
+            "consegna": "Che forma ha? Scegli il solido.",
+            "tipo": "scelta",
+            "items": [
+              {
+                "testo": "Una scatola da scarpe ha la forma di un…",
+                "opzioni": [
+                  "parallelepipedo",
+                  "cilindro",
+                  "cono"
+                ],
+                "soluzione": "parallelepipedo",
+                "figura": {
+                  "disegno": "parallelepipedo",
+                  "alt": "un parallelepipedo"
+                }
+              },
+              {
+                "testo": "Un pallone ha la forma di una…",
+                "opzioni": [
+                  "sfera",
+                  "piramide",
+                  "cubo"
+                ],
+                "soluzione": "sfera",
+                "figura": {
+                  "disegno": "sfera",
+                  "alt": "una sfera"
+                }
+              },
+              {
+                "testo": "Un barattolo ha la forma di un…",
+                "opzioni": [
+                  "cubo",
+                  "cilindro",
+                  "cono"
+                ],
+                "soluzione": "cilindro",
+                "figura": {
+                  "disegno": "cilindro",
+                  "alt": "un cilindro"
+                }
+              },
+              {
+                "testo": "Un dado da gioco ha la forma di un…",
+                "opzioni": [
+                  "cubo",
+                  "sfera",
+                  "cilindro"
+                ],
+                "soluzione": "cubo",
+                "figura": {
+                  "disegno": "cubo",
+                  "alt": "un cubo"
+                }
+              },
+              {
+                "testo": "Il cono del gelato ha la forma di un…",
+                "opzioni": [
+                  "cono",
+                  "cubo",
+                  "parallelepipedo"
+                ],
+                "soluzione": "cono",
+                "figura": {
+                  "disegno": "cono",
+                  "alt": "un cono"
+                }
+              }
+            ]
+          },
+          {
+            "consegna": "Pensa e scegli.",
+            "tipo": "scelta",
+            "items": [
+              {
+                "testo": "Quale solido rotola?",
+                "opzioni": [
+                  "cubo",
+                  "sfera",
+                  "piramide"
+                ],
+                "soluzione": "sfera"
+              },
+              {
+                "testo": "Se stampo con la tempera una faccia del cubo, che impronta lascia?",
+                "opzioni": [
+                  "un quadrato",
+                  "un cerchio",
+                  "un triangolo"
+                ],
+                "soluzione": "un quadrato"
+              },
+              {
+                "testo": "Se stampo la base di un barattolo, che impronta lascia?",
+                "opzioni": [
+                  "un quadrato",
+                  "un cerchio",
+                  "un rettangolo"
+                ],
+                "soluzione": "un cerchio"
+              },
+              {
+                "testo": "Una figura è simmetrica se, piegata lungo l'asse, le due metà…",
+                "opzioni": [
+                  "combaciano",
+                  "sono diverse"
+                ],
+                "soluzione": "combaciano",
+                "figura": {
+                  "disegno": "farfalla",
+                  "alt": "una farfalla con l'asse di simmetria tratteggiato al centro"
+                }
+              }
+            ]
+          },
+          {
+            "consegna": "Scrivi il numero.",
+            "tipo": "risposta",
+            "items": [
+              {
+                "testo": "Quante facce ha un cubo?",
+                "soluzione": "6",
+                "accetta": [
+                  "sei"
+                ],
+                "figura": {
+                  "disegno": "cubo",
+                  "alt": "un cubo"
+                }
+              }
+            ],
+            "tastiera_numerica": true
+          }
+        ]
+      },
+      {
+        "nome": "Semplificato",
+        "esercizi": [
+          {
+            "consegna": "Scegli il solido.",
+            "tipo": "scelta",
+            "items": [
+              {
+                "testo": "Un pallone è una…",
+                "opzioni": [
+                  "sfera",
+                  "scatola"
+                ],
+                "soluzione": "sfera",
+                "figura": {
+                  "disegno": "sfera",
+                  "alt": "una sfera"
+                }
+              },
+              {
+                "testo": "Un dado è un…",
+                "opzioni": [
+                  "cubo",
+                  "cilindro"
+                ],
+                "soluzione": "cubo",
+                "figura": {
+                  "disegno": "cubo",
+                  "alt": "un cubo"
+                }
+              },
+              {
+                "testo": "Quale rotola?",
+                "opzioni": [
+                  "la sfera",
+                  "il cubo"
+                ],
+                "soluzione": "la sfera"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

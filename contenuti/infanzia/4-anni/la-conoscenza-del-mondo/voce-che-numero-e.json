@@ -1,0 +1,248 @@
+{
+  "id": "voce-che-numero-e",
+  "titolo": "Che numero è? Dillo a voce",
+  "descrizione": "Sullo schermo compare una cifra: il bambino dice il suo nome ad alta voce e, quando la pagina lo riconosce, vince una stella.",
+  "ordine": "infanzia",
+  "classi": [
+    "4 anni",
+    "5 anni"
+  ],
+  "disciplina": "La conoscenza del mondo",
+  "argomento": "Riconoscere e nominare le cifre",
+  "tipo": "interattivo",
+  "modello": "risposta-a-voce",
+  "modalita": [
+    "individuale",
+    "gruppo",
+    "classe"
+  ],
+  "durata_minuti": 10,
+  "dispositivi": [
+    "tablet",
+    "Monitor digitale",
+    "computer"
+  ],
+  "obiettivo": "Raggruppare, contare, ordinare, misurare e quantificare oggetti di vario genere, confrontandoli e classificandoli secondo differenti criteri condivisi.",
+  "indicazioni_ref": {
+    "documento": "2025",
+    "file": "indicazioni/md/2025/infanzia/campo-la-conoscenza-del-mondo.md",
+    "pagina": 33,
+    "campo_o_disciplina": "La conoscenza del mondo",
+    "sezione": "Obiettivi specifici"
+  },
+  "facilitazioni": [
+    "sintesi vocale",
+    "immagini",
+    "tutto maiuscolo",
+    "risposta a voce",
+    "conferma del docente",
+    "nessun limite di tempo"
+  ],
+  "parole_chiave": [
+    "numeri",
+    "cifre",
+    "voce",
+    "parlare",
+    "stelle",
+    "matematica"
+  ],
+  "data": "2026-12-16",
+  "stato": "bozza",
+  "fonte_idea": "Idea originale del progetto (nessun materiale esterno copiato).",
+  "scenari": [
+    {
+      "uso": "A",
+      "dispositivi": "tablet o computer con microfono",
+      "svolgimento": "Docente e bambino insieme: il docente accende il microfono, il bambino dice il nome della cifra e la stella arriva da sola. Se il microfono non capisce, il docente tocca «Giusto!»."
+    },
+    {
+      "uso": "B",
+      "dispositivi": "Monitor digitale",
+      "svolgimento": "Un bambino alla volta va al monitor e dice il nome della cifra; gli altri mostrano il numero con le dita. Con tanto rumore conviene spegnere il microfono e usare «Giusto!»."
+    },
+    {
+      "uso": "C",
+      "dispositivi": "tablet",
+      "svolgimento": "In piccolo gruppo i bambini si passano il tablet: chi lo tiene risponde, gli altri controllano contando insieme."
+    }
+  ],
+  "contenuto": {
+    "consegna": "Guarda il numero e dillo ad alta voce!",
+    "pittogramma": "🔢",
+    "livelli": [
+      {
+        "nome": "4 anni (fino a 5)",
+        "domande": [
+          {
+            "stimoli": [
+              {
+                "testo": "3",
+                "alt": "il numero 3"
+              }
+            ],
+            "risposta": 3
+          },
+          {
+            "stimoli": [
+              {
+                "testo": "1",
+                "alt": "il numero 1"
+              }
+            ],
+            "risposta": 1
+          },
+          {
+            "stimoli": [
+              {
+                "testo": "4",
+                "alt": "il numero 4"
+              }
+            ],
+            "risposta": 4
+          },
+          {
+            "stimoli": [
+              {
+                "testo": "2",
+                "alt": "il numero 2"
+              }
+            ],
+            "risposta": 2
+          },
+          {
+            "stimoli": [
+              {
+                "testo": "5",
+                "alt": "il numero 5"
+              }
+            ],
+            "risposta": 5
+          },
+          {
+            "stimoli": [
+              {
+                "testo": "1",
+                "alt": "il numero 1"
+              }
+            ],
+            "risposta": 1
+          },
+          {
+            "stimoli": [
+              {
+                "testo": "3",
+                "alt": "il numero 3"
+              }
+            ],
+            "risposta": 3
+          },
+          {
+            "stimoli": [
+              {
+                "testo": "5",
+                "alt": "il numero 5"
+              }
+            ],
+            "risposta": 5
+          }
+        ]
+      },
+      {
+        "nome": "5 anni (fino a 10)",
+        "domande": [
+          {
+            "stimoli": [
+              {
+                "testo": "6",
+                "alt": "il numero 6"
+              }
+            ],
+            "risposta": 6
+          },
+          {
+            "stimoli": [
+              {
+                "testo": "2",
+                "alt": "il numero 2"
+              }
+            ],
+            "risposta": 2
+          },
+          {
+            "stimoli": [
+              {
+                "testo": "9",
+                "alt": "il numero 9"
+              }
+            ],
+            "risposta": 9
+          },
+          {
+            "stimoli": [
+              {
+                "testo": "4",
+                "alt": "il numero 4"
+              }
+            ],
+            "risposta": 4
+          },
+          {
+            "stimoli": [
+              {
+                "testo": "7",
+                "alt": "il numero 7"
+              }
+            ],
+            "risposta": 7
+          },
+          {
+            "stimoli": [
+              {
+                "testo": "1",
+                "alt": "il numero 1"
+              }
+            ],
+            "risposta": 1
+          },
+          {
+            "stimoli": [
+              {
+                "testo": "10",
+                "alt": "il numero 10"
+              }
+            ],
+            "risposta": 10
+          },
+          {
+            "stimoli": [
+              {
+                "testo": "3",
+                "alt": "il numero 3"
+              }
+            ],
+            "risposta": 3
+          },
+          {
+            "stimoli": [
+              {
+                "testo": "8",
+                "alt": "il numero 8"
+              }
+            ],
+            "risposta": 8
+          },
+          {
+            "stimoli": [
+              {
+                "testo": "5",
+                "alt": "il numero 5"
+              }
+            ],
+            "risposta": 5
+          }
+        ]
+      }
+    ],
+    "messaggio_fine": "Bravissimo! Hai vinto tutte le stelle!"
+  }
+}

@@ -1,0 +1,260 @@
+{
+  "id": "geometria-orto-in-cartoncino",
+  "titolo": "L'orto della classe in cartoncino",
+  "descrizione": "Scheda di verifica del laboratorio in cui ogni gruppo progetta, con 24 m di recinzione, l'orto più grande possibile e ne costruisce il modellino. L'alunno calcola perimetri e aree e riconosce gli angoli.",
+  "ordine": "primaria",
+  "classi": [
+    "4ª"
+  ],
+  "disciplina": "Matematica",
+  "argomento": "Perimetro e area dei rettangoli; angoli",
+  "tipo": "stampa",
+  "modello": "scheda",
+  "modalita": [
+    "individuale",
+    "gruppo",
+    "classe"
+  ],
+  "durata_minuti": 30,
+  "dispositivi": [
+    "stampa",
+    "Monitor digitale",
+    "tablet",
+    "computer"
+  ],
+  "obiettivo": "Determinare l’area di rettangoli e triangoli e di altre figure per scomposizione o utilizzando le più comuni formule.",
+  "indicazioni_ref": {
+    "documento": "2012",
+    "file": "indicazioni/md/2012/primo-ciclo/matematica/primaria.md",
+    "pagina": 62,
+    "campo_o_disciplina": "Matematica",
+    "sezione": "Obiettivi di apprendimento al termine della classe quinta della scuola primaria – Spazio e figure"
+  },
+  "facilitazioni": [
+    "livello semplificato",
+    "sintesi vocale",
+    "nessun limite di tempo",
+    "stampabile"
+  ],
+  "parole_chiave": [
+    "perimetro",
+    "area",
+    "rettangolo",
+    "quadrato",
+    "angoli",
+    "orto",
+    "modellino",
+    "costruire"
+  ],
+  "data": "2026-12-16",
+  "stato": "bozza",
+  "fonte_idea": "Idea originale del progetto (nessun materiale esterno copiato).",
+  "scenari": [
+    {
+      "uso": "B",
+      "dispositivi": "materiali da costruzione + schede stampate",
+      "svolgimento": "Laboratorio in 4-5 incontri da 1 ora: con uno spago da 24 cm su carta quadrettata (1 quadretto = 1 m) si provano rettangoli diversi e si fa la tabella base, altezza, perimetro, area (11 × 1 = 11 m², 8 × 4 = 32 m², 6 × 6 = 36 m²); si progetta l'orto con aiuole e vialetti; si misurano gli angoli del cancello con il goniometro; si costruisce il modellino su cartoncino con stuzzicadenti e lana. Poi la scheda."
+    },
+    {
+      "uso": "C",
+      "dispositivi": "schede stampate",
+      "svolgimento": "In piccolo gruppo gli alunni rifanno la scheda insieme, controllando sugli oggetti costruiti nel laboratorio."
+    },
+    {
+      "uso": "D",
+      "dispositivi": "tablet o computer",
+      "svolgimento": "L'alunno compila la scheda a schermo e vede subito se la risposta è giusta; chi ha bisogno usa il livello semplificato."
+    }
+  ],
+  "contenuto": {
+    "consegna": "Rispondi alle domande sul laboratorio che hai fatto.",
+    "livelli": [
+      {
+        "nome": "Base",
+        "esercizi": [
+          {
+            "consegna": "Calcola. Scrivi solo il numero.",
+            "tipo": "risposta",
+            "items": [
+              {
+                "testo": "Orto rettangolare di 8 m × 4 m: perimetro in metri?",
+                "soluzione": "24",
+                "accetta": [
+                  "24m"
+                ],
+                "figura": {
+                  "disegno": "rettangolo-quote",
+                  "alt": "un rettangolo di 8 m per 4 m",
+                  "quote": [
+                    "8 m",
+                    "4 m"
+                  ]
+                }
+              },
+              {
+                "testo": "Orto rettangolare di 8 m × 4 m: area in metri quadrati?",
+                "soluzione": "32",
+                "accetta": [
+                  "32m²",
+                  "32m2"
+                ]
+              },
+              {
+                "testo": "Orto quadrato con lato di 6 m: perimetro in metri?",
+                "soluzione": "24",
+                "accetta": [
+                  "24m"
+                ],
+                "figura": {
+                  "disegno": "quadrato-quote",
+                  "alt": "un quadrato con il lato di 6 m",
+                  "quote": [
+                    "6 m"
+                  ]
+                }
+              },
+              {
+                "testo": "Orto quadrato con lato di 6 m: area in metri quadrati?",
+                "soluzione": "36",
+                "accetta": [
+                  "36m²",
+                  "36m2"
+                ]
+              },
+              {
+                "testo": "Orto rettangolare di 11 m × 1 m: area in metri quadrati?",
+                "soluzione": "11",
+                "accetta": [
+                  "11m²",
+                  "11m2"
+                ],
+                "figura": {
+                  "disegno": "rettangolo-quote",
+                  "alt": "un rettangolo di 11 m per 1 m",
+                  "quote": [
+                    "11 m",
+                    "1 m"
+                  ]
+                }
+              }
+            ],
+            "tastiera_numerica": true
+          },
+          {
+            "consegna": "Scegli la risposta giusta.",
+            "tipo": "scelta",
+            "items": [
+              {
+                "testo": "Con 24 m di rete, quale orto rettangolare ha l'area più grande?",
+                "opzioni": [
+                  "11 m × 1 m",
+                  "8 m × 4 m",
+                  "6 m × 6 m"
+                ],
+                "soluzione": "6 m × 6 m"
+              },
+              {
+                "testo": "Due orti hanno lo stesso perimetro. Hanno sempre la stessa area?",
+                "opzioni": [
+                  "sì",
+                  "no"
+                ],
+                "soluzione": "no"
+              },
+              {
+                "testo": "Un angolo di 90° è…",
+                "opzioni": [
+                  "retto",
+                  "acuto",
+                  "ottuso"
+                ],
+                "soluzione": "retto",
+                "figura": {
+                  "disegno": "angolo",
+                  "gradi": 90,
+                  "alt": "un angolo di 90 gradi"
+                }
+              },
+              {
+                "testo": "Un angolo di 45° è…",
+                "opzioni": [
+                  "retto",
+                  "acuto",
+                  "ottuso"
+                ],
+                "soluzione": "acuto",
+                "figura": {
+                  "disegno": "angolo",
+                  "gradi": 45,
+                  "alt": "un angolo di 45 gradi"
+                }
+              },
+              {
+                "testo": "Un angolo di 120° è…",
+                "opzioni": [
+                  "retto",
+                  "acuto",
+                  "ottuso"
+                ],
+                "soluzione": "ottuso",
+                "figura": {
+                  "disegno": "angolo",
+                  "gradi": 120,
+                  "alt": "un angolo di 120 gradi"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "nome": "Semplificato",
+        "esercizi": [
+          {
+            "consegna": "Conta e calcola.",
+            "tipo": "risposta",
+            "items": [
+              {
+                "testo": "Un'aiuola è lunga 3 quadretti e larga 2 quadretti. Quanti quadretti copre?",
+                "soluzione": "6",
+                "accetta": [
+                  "sei"
+                ]
+              },
+              {
+                "testo": "Un rettangolo ha i lati di 4 m e 2 m. Quanto misura il perimetro (4 + 2 + 4 + 2)?",
+                "soluzione": "12",
+                "accetta": [
+                  "12m"
+                ],
+                "figura": {
+                  "disegno": "rettangolo-quote",
+                  "alt": "un rettangolo di 4 m per 2 m",
+                  "quote": [
+                    "4 m",
+                    "2 m"
+                  ]
+                }
+              }
+            ],
+            "tastiera_numerica": true
+          },
+          {
+            "consegna": "Scegli.",
+            "tipo": "scelta",
+            "items": [
+              {
+                "testo": "L'angolo di un foglio è…",
+                "opzioni": [
+                  "retto",
+                  "ottuso"
+                ],
+                "soluzione": "retto"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,249 @@
+{
+  "id": "geometria-scatole-dallo-sviluppo",
+  "titolo": "Scatole regalo dallo sviluppo",
+  "descrizione": "Scheda di verifica del laboratorio in cui ogni alunno disegna con righello e squadra lo sviluppo di un cubo e di un parallelepipedo e lo monta in una scatola. L'alunno conta facce, spigoli e vertici e ragiona sullo sviluppo.",
+  "ordine": "primaria",
+  "classi": [
+    "3ª"
+  ],
+  "disciplina": "Matematica",
+  "argomento": "Sviluppo del cubo e del parallelepipedo",
+  "tipo": "stampa",
+  "modello": "scheda",
+  "modalita": [
+    "individuale",
+    "gruppo",
+    "classe"
+  ],
+  "durata_minuti": 30,
+  "dispositivi": [
+    "stampa",
+    "Monitor digitale",
+    "tablet",
+    "computer"
+  ],
+  "obiettivo": "Disegnare figure geometriche e costruire modelli materiali anche nello spazio.",
+  "indicazioni_ref": {
+    "documento": "2012",
+    "file": "indicazioni/md/2012/primo-ciclo/matematica/primaria.md",
+    "pagina": 61,
+    "campo_o_disciplina": "Matematica",
+    "sezione": "Obiettivi di apprendimento al termine della classe terza della scuola primaria – Spazio e figure"
+  },
+  "facilitazioni": [
+    "livello semplificato",
+    "sintesi vocale",
+    "nessun limite di tempo",
+    "stampabile"
+  ],
+  "parole_chiave": [
+    "sviluppo",
+    "cubo",
+    "parallelepipedo",
+    "facce",
+    "spigoli",
+    "vertici",
+    "righello",
+    "scatola",
+    "costruire"
+  ],
+  "data": "2026-12-16",
+  "stato": "bozza",
+  "fonte_idea": "Idea originale del progetto (nessun materiale esterno copiato).",
+  "scenari": [
+    {
+      "uso": "B",
+      "dispositivi": "materiali da costruzione + schede stampate",
+      "svolgimento": "Laboratorio in 4 incontri da 1 ora: si smonta una scatola vera e si scopre lo sviluppo; su un cubo di cartone si segnano vertici (8), spigoli (12) e facce (6); su carta quadrettata si provano sviluppi di 6 quadrati (gli sviluppi del cubo sono 11); si costruisce la scatola cubo con quadrati di 6 cm e alette di 1 cm, poi una scatola parallelepipedo 8 × 5 × 4 cm. Poi la scheda."
+    },
+    {
+      "uso": "C",
+      "dispositivi": "schede stampate",
+      "svolgimento": "In piccolo gruppo gli alunni rifanno la scheda insieme, controllando sugli oggetti costruiti nel laboratorio."
+    },
+    {
+      "uso": "D",
+      "dispositivi": "tablet o computer",
+      "svolgimento": "L'alunno compila la scheda a schermo e vede subito se la risposta è giusta; chi ha bisogno usa il livello semplificato."
+    }
+  ],
+  "contenuto": {
+    "consegna": "Rispondi alle domande sul laboratorio che hai fatto.",
+    "livelli": [
+      {
+        "nome": "Base",
+        "esercizi": [
+          {
+            "consegna": "Conta e scrivi il numero.",
+            "tipo": "risposta",
+            "items": [
+              {
+                "testo": "Quante facce ha un cubo?",
+                "soluzione": "6",
+                "accetta": [
+                  "sei"
+                ],
+                "figura": {
+                  "disegno": "cubo",
+                  "alt": "un cubo"
+                }
+              },
+              {
+                "testo": "Quanti spigoli ha un cubo?",
+                "soluzione": "12",
+                "accetta": [
+                  "dodici"
+                ],
+                "figura": {
+                  "disegno": "cubo",
+                  "alt": "un cubo"
+                }
+              },
+              {
+                "testo": "Quanti vertici ha un cubo?",
+                "soluzione": "8",
+                "accetta": [
+                  "otto"
+                ],
+                "figura": {
+                  "disegno": "cubo",
+                  "alt": "un cubo"
+                }
+              },
+              {
+                "testo": "Da quanti quadrati è formato lo sviluppo di un cubo?",
+                "soluzione": "6",
+                "accetta": [
+                  "sei"
+                ],
+                "figura": {
+                  "disegno": "sviluppo-cubo",
+                  "alt": "lo sviluppo di un cubo: sei quadrati a forma di croce"
+                }
+              },
+              {
+                "testo": "Quante facce ha un parallelepipedo?",
+                "soluzione": "6",
+                "accetta": [
+                  "sei"
+                ],
+                "figura": {
+                  "disegno": "parallelepipedo",
+                  "alt": "un parallelepipedo"
+                }
+              }
+            ],
+            "tastiera_numerica": true
+          },
+          {
+            "consegna": "Scegli la risposta giusta.",
+            "tipo": "scelta",
+            "items": [
+              {
+                "testo": "Le facce di una scatola di biscotti (parallelepipedo) sono…",
+                "opzioni": [
+                  "rettangoli",
+                  "cerchi",
+                  "triangoli"
+                ],
+                "soluzione": "rettangoli",
+                "figura": {
+                  "disegno": "parallelepipedo",
+                  "alt": "un parallelepipedo"
+                }
+              },
+              {
+                "testo": "Gli angoli di un quadrato sono…",
+                "opzioni": [
+                  "retti",
+                  "tutti diversi",
+                  "tondi"
+                ],
+                "soluzione": "retti"
+              },
+              {
+                "testo": "Per controllare che un angolo sia retto uso…",
+                "opzioni": [
+                  "la squadra",
+                  "la colla",
+                  "le forbici"
+                ],
+                "soluzione": "la squadra"
+              }
+            ]
+          },
+          {
+            "consegna": "Misura e calcola.",
+            "tipo": "risposta",
+            "items": [
+              {
+                "testo": "Il lato di un quadrato dello sviluppo è 6 cm. Quanto misura il contorno del quadrato?",
+                "soluzione": "24",
+                "accetta": [
+                  "24cm",
+                  "24 cm"
+                ],
+                "figura": {
+                  "disegno": "quadrato-quote",
+                  "alt": "un quadrato con il lato di 6 cm",
+                  "quote": [
+                    "6 cm"
+                  ]
+                }
+              }
+            ],
+            "tastiera_numerica": true
+          }
+        ]
+      },
+      {
+        "nome": "Semplificato",
+        "esercizi": [
+          {
+            "consegna": "Conta e scrivi il numero.",
+            "tipo": "risposta",
+            "items": [
+              {
+                "testo": "Quante facce ha un cubo?",
+                "soluzione": "6",
+                "accetta": [
+                  "sei"
+                ],
+                "figura": {
+                  "disegno": "cubo",
+                  "alt": "un cubo"
+                }
+              },
+              {
+                "testo": "Quanti quadrati ci sono nello sviluppo del cubo?",
+                "soluzione": "6",
+                "accetta": [
+                  "sei"
+                ],
+                "figura": {
+                  "disegno": "sviluppo-cubo",
+                  "alt": "lo sviluppo di un cubo: sei quadrati a forma di croce"
+                }
+              }
+            ],
+            "tastiera_numerica": true
+          },
+          {
+            "consegna": "Scegli.",
+            "tipo": "scelta",
+            "items": [
+              {
+                "testo": "Le facce del cubo sono…",
+                "opzioni": [
+                  "quadrati",
+                  "cerchi"
+                ],
+                "soluzione": "quadrati"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

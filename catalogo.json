@@ -1,6 +1,207 @@
 {
  "materiali": [
   {
+   "id": "voce-che-numero-e",
+   "titolo": "Che numero è? Dillo a voce",
+   "descrizione": "Sullo schermo compare una cifra: il bambino dice il suo nome ad alta voce e, quando la pagina lo riconosce, vince una stella.",
+   "ordine": "infanzia",
+   "classi": [
+    "4 anni",
+    "5 anni"
+   ],
+   "disciplina": "La conoscenza del mondo",
+   "argomento": "Riconoscere e nominare le cifre",
+   "tipo": "interattivo",
+   "modalita": [
+    "individuale",
+    "gruppo",
+    "classe"
+   ],
+   "durata_minuti": 10,
+   "dispositivi": [
+    "tablet",
+    "Monitor digitale",
+    "computer"
+   ],
+   "facilitazioni": [
+    "sintesi vocale",
+    "immagini",
+    "tutto maiuscolo",
+    "risposta a voce",
+    "conferma del docente",
+    "nessun limite di tempo"
+   ],
+   "parole_chiave": [
+    "numeri",
+    "cifre",
+    "voce",
+    "parlare",
+    "stelle",
+    "matematica"
+   ],
+   "stato": "bozza",
+   "modello": "risposta-a-voce",
+   "data": "2026-12-16",
+   "uso": [
+    "A",
+    "B",
+    "C"
+   ],
+   "stampabile": true,
+   "percorso": "contenuti/infanzia/4-anni/la-conoscenza-del-mondo/voce-che-numero-e.json"
+  },
+  {
+   "id": "voce-il-dado",
+   "titolo": "Il dado: quanti pallini?",
+   "descrizione": "Compare la faccia di un dado: il bambino riconosce a colpo d'occhio quanti pallini ci sono e lo dice ad alta voce.",
+   "ordine": "infanzia",
+   "classi": [
+    "4 anni",
+    "5 anni"
+   ],
+   "disciplina": "La conoscenza del mondo",
+   "argomento": "Riconoscere piccole quantità a colpo d'occhio",
+   "tipo": "interattivo",
+   "modalita": [
+    "individuale",
+    "gruppo",
+    "classe"
+   ],
+   "durata_minuti": 10,
+   "dispositivi": [
+    "tablet",
+    "Monitor digitale",
+    "computer"
+   ],
+   "facilitazioni": [
+    "sintesi vocale",
+    "immagini",
+    "tutto maiuscolo",
+    "risposta a voce",
+    "conferma del docente",
+    "nessun limite di tempo"
+   ],
+   "parole_chiave": [
+    "dado",
+    "pallini",
+    "quantità",
+    "contare",
+    "voce",
+    "matematica"
+   ],
+   "stato": "bozza",
+   "modello": "risposta-a-voce",
+   "data": "2026-12-16",
+   "uso": [
+    "A",
+    "B",
+    "C"
+   ],
+   "stampabile": true,
+   "percorso": "contenuti/infanzia/4-anni/la-conoscenza-del-mondo/voce-il-dado.json"
+  },
+  {
+   "id": "voce-mettiamo-insieme",
+   "titolo": "Mettiamo insieme: quanti in tutto?",
+   "descrizione": "Compaiono due gruppi di oggetti con il segno più: il bambino li mette insieme, li conta tutti e dice quanti sono in tutto.",
+   "ordine": "infanzia",
+   "classi": [
+    "4 anni",
+    "5 anni"
+   ],
+   "disciplina": "La conoscenza del mondo",
+   "argomento": "Unire due quantità (prime addizioni)",
+   "tipo": "interattivo",
+   "modalita": [
+    "individuale",
+    "gruppo",
+    "classe"
+   ],
+   "durata_minuti": 10,
+   "dispositivi": [
+    "tablet",
+    "Monitor digitale",
+    "computer"
+   ],
+   "facilitazioni": [
+    "sintesi vocale",
+    "immagini",
+    "tutto maiuscolo",
+    "risposta a voce",
+    "conferma del docente",
+    "nessun limite di tempo"
+   ],
+   "parole_chiave": [
+    "addizione",
+    "più",
+    "unire",
+    "quantità",
+    "contare",
+    "voce",
+    "matematica"
+   ],
+   "stato": "bozza",
+   "modello": "risposta-a-voce",
+   "data": "2026-12-16",
+   "uso": [
+    "A",
+    "B",
+    "C"
+   ],
+   "stampabile": true,
+   "percorso": "contenuti/infanzia/4-anni/la-conoscenza-del-mondo/voce-mettiamo-insieme.json"
+  },
+  {
+   "id": "voce-quanti-sono",
+   "titolo": "Quanti sono? Conta e dillo",
+   "descrizione": "Compare un gruppo di oggetti (mele, palline, coccinelle…): il bambino li conta e dice quanti sono. Se il numero è giusto arriva una stella.",
+   "ordine": "infanzia",
+   "classi": [
+    "4 anni",
+    "5 anni"
+   ],
+   "disciplina": "La conoscenza del mondo",
+   "argomento": "Contare quantità e nominare il numero",
+   "tipo": "interattivo",
+   "modalita": [
+    "individuale",
+    "gruppo",
+    "classe"
+   ],
+   "durata_minuti": 10,
+   "dispositivi": [
+    "tablet",
+    "Monitor digitale",
+    "computer"
+   ],
+   "facilitazioni": [
+    "sintesi vocale",
+    "immagini",
+    "tutto maiuscolo",
+    "risposta a voce",
+    "conferma del docente",
+    "nessun limite di tempo"
+   ],
+   "parole_chiave": [
+    "contare",
+    "quantità",
+    "numeri",
+    "voce",
+    "stelle",
+    "matematica"
+   ],
+   "stato": "bozza",
+   "modello": "risposta-a-voce",
+   "data": "2026-12-16",
+   "uso": [
+    "A",
+    "B",
+    "C"
+   ],
+   "stampabile": true,
+   "percorso": "contenuti/infanzia/4-anni/la-conoscenza-del-mondo/voce-quanti-sono.json"
+  },
+  {
    "id": "quanti-sono-1-5",
    "titolo": "Quanti sono? Contare fino a 5",
    "descrizione": "Il bambino conta piccoli gruppi di oggetti (da 1 a 5) e li abbina alla carta con lo stesso numero di pallini e la cifra.",
@@ -148,6 +349,56 @@
    "percorso": "contenuti/primaria/classe-1/italiano/parole-e-figure.json"
   },
   {
+   "id": "geometria-paese-delle-forme",
+   "titolo": "Il paese delle forme",
+   "descrizione": "Scheda di verifica del laboratorio in cui la classe costruisce un paese su un cartellone usando quadrati, rettangoli, triangoli e cerchi. Il bambino riconosce le forme, conta i lati e usa sopra e sotto.",
+   "ordine": "primaria",
+   "classi": [
+    "1ª"
+   ],
+   "disciplina": "Matematica",
+   "argomento": "Figure piane: quadrato, rettangolo, triangolo, cerchio",
+   "tipo": "stampa",
+   "modalita": [
+    "individuale",
+    "gruppo",
+    "classe"
+   ],
+   "durata_minuti": 30,
+   "dispositivi": [
+    "stampa",
+    "Monitor digitale",
+    "tablet",
+    "computer"
+   ],
+   "facilitazioni": [
+    "livello semplificato",
+    "sintesi vocale",
+    "nessun limite di tempo",
+    "stampabile"
+   ],
+   "parole_chiave": [
+    "forme",
+    "figure piane",
+    "quadrato",
+    "triangolo",
+    "cerchio",
+    "rettangolo",
+    "geometria",
+    "costruire"
+   ],
+   "stato": "bozza",
+   "modello": "scheda",
+   "data": "2026-12-16",
+   "uso": [
+    "B",
+    "C",
+    "D"
+   ],
+   "stampabile": true,
+   "percorso": "contenuti/primaria/classe-1/matematica/geometria-paese-delle-forme.json"
+  },
+  {
    "id": "calcoli-entro-100",
    "titolo": "Addizioni e sottrazioni entro 100",
    "descrizione": "Scheda di calcolo mentale con addizioni e sottrazioni senza cambio, in due livelli (entro 100 e entro 20). Si stampa o si compila a schermo.",
@@ -194,6 +445,108 @@
    "percorso": "contenuti/primaria/classe-2/matematica/calcoli-entro-100.json"
   },
   {
+   "id": "geometria-farfalle-e-solidi",
+   "titolo": "La farfalla e la città dei solidi",
+   "descrizione": "Scheda di verifica del laboratorio in cui la classe fa farfalle simmetriche e costruisce una città con scatole e barattoli. L'alunno riconosce i solidi negli oggetti, le loro impronte e la simmetria.",
+   "ordine": "primaria",
+   "classi": [
+    "2ª"
+   ],
+   "disciplina": "Matematica",
+   "argomento": "Solidi di uso comune e simmetria",
+   "tipo": "stampa",
+   "modalita": [
+    "individuale",
+    "gruppo",
+    "classe"
+   ],
+   "durata_minuti": 30,
+   "dispositivi": [
+    "stampa",
+    "Monitor digitale",
+    "tablet",
+    "computer"
+   ],
+   "facilitazioni": [
+    "livello semplificato",
+    "sintesi vocale",
+    "nessun limite di tempo",
+    "stampabile"
+   ],
+   "parole_chiave": [
+    "solidi",
+    "cubo",
+    "sfera",
+    "cilindro",
+    "cono",
+    "parallelepipedo",
+    "simmetria",
+    "geometria",
+    "costruire"
+   ],
+   "stato": "bozza",
+   "modello": "scheda",
+   "data": "2026-12-16",
+   "uso": [
+    "B",
+    "C",
+    "D"
+   ],
+   "stampabile": true,
+   "percorso": "contenuti/primaria/classe-2/matematica/geometria-farfalle-e-solidi.json"
+  },
+  {
+   "id": "geometria-scatole-dallo-sviluppo",
+   "titolo": "Scatole regalo dallo sviluppo",
+   "descrizione": "Scheda di verifica del laboratorio in cui ogni alunno disegna con righello e squadra lo sviluppo di un cubo e di un parallelepipedo e lo monta in una scatola. L'alunno conta facce, spigoli e vertici e ragiona sullo sviluppo.",
+   "ordine": "primaria",
+   "classi": [
+    "3ª"
+   ],
+   "disciplina": "Matematica",
+   "argomento": "Sviluppo del cubo e del parallelepipedo",
+   "tipo": "stampa",
+   "modalita": [
+    "individuale",
+    "gruppo",
+    "classe"
+   ],
+   "durata_minuti": 30,
+   "dispositivi": [
+    "stampa",
+    "Monitor digitale",
+    "tablet",
+    "computer"
+   ],
+   "facilitazioni": [
+    "livello semplificato",
+    "sintesi vocale",
+    "nessun limite di tempo",
+    "stampabile"
+   ],
+   "parole_chiave": [
+    "sviluppo",
+    "cubo",
+    "parallelepipedo",
+    "facce",
+    "spigoli",
+    "vertici",
+    "righello",
+    "scatola",
+    "costruire"
+   ],
+   "stato": "bozza",
+   "modello": "scheda",
+   "data": "2026-12-16",
+   "uso": [
+    "B",
+    "C",
+    "D"
+   ],
+   "stampabile": true,
+   "percorso": "contenuti/primaria/classe-3/matematica/geometria-scatole-dallo-sviluppo.json"
+  },
+  {
    "id": "tabelline-a-turni",
    "titolo": "Tabelline a turni",
    "descrizione": "Ripasso delle tabelline con la classe: un gruppo alla volta risponde al monitor digitale, tutti gli altri scrivono il risultato sulla scheda al posto.",
@@ -237,6 +590,56 @@
    ],
    "stampabile": true,
    "percorso": "contenuti/primaria/classe-3/matematica/tabelline-a-turni.json"
+  },
+  {
+   "id": "geometria-orto-in-cartoncino",
+   "titolo": "L'orto della classe in cartoncino",
+   "descrizione": "Scheda di verifica del laboratorio in cui ogni gruppo progetta, con 24 m di recinzione, l'orto più grande possibile e ne costruisce il modellino. L'alunno calcola perimetri e aree e riconosce gli angoli.",
+   "ordine": "primaria",
+   "classi": [
+    "4ª"
+   ],
+   "disciplina": "Matematica",
+   "argomento": "Perimetro e area dei rettangoli; angoli",
+   "tipo": "stampa",
+   "modalita": [
+    "individuale",
+    "gruppo",
+    "classe"
+   ],
+   "durata_minuti": 30,
+   "dispositivi": [
+    "stampa",
+    "Monitor digitale",
+    "tablet",
+    "computer"
+   ],
+   "facilitazioni": [
+    "livello semplificato",
+    "sintesi vocale",
+    "nessun limite di tempo",
+    "stampabile"
+   ],
+   "parole_chiave": [
+    "perimetro",
+    "area",
+    "rettangolo",
+    "quadrato",
+    "angoli",
+    "orto",
+    "modellino",
+    "costruire"
+   ],
+   "stato": "bozza",
+   "modello": "scheda",
+   "data": "2026-12-16",
+   "uso": [
+    "B",
+    "C",
+    "D"
+   ],
+   "stampabile": true,
+   "percorso": "contenuti/primaria/classe-4/matematica/geometria-orto-in-cartoncino.json"
   },
   {
    "id": "frazioni-figure",
@@ -335,6 +738,56 @@
    ],
    "stampabile": true,
    "percorso": "contenuti/primaria/classe-5/italiano/parti-del-discorso.json"
+  },
+  {
+   "id": "geometria-plastico-in-scala",
+   "titolo": "Il plastico in scala della nostra aula",
+   "descrizione": "Scheda di verifica del laboratorio in cui la classe misura l'aula e la riproduce in scala 1:20 con il cartoncino. L'alunno riduce in scala, calcola volumi e riconosce la pianta.",
+   "ordine": "primaria",
+   "classi": [
+    "5ª"
+   ],
+   "disciplina": "Matematica",
+   "argomento": "Riduzioni in scala, pianta e volume",
+   "tipo": "stampa",
+   "modalita": [
+    "individuale",
+    "gruppo",
+    "classe"
+   ],
+   "durata_minuti": 30,
+   "dispositivi": [
+    "stampa",
+    "Monitor digitale",
+    "tablet",
+    "computer"
+   ],
+   "facilitazioni": [
+    "livello semplificato",
+    "sintesi vocale",
+    "nessun limite di tempo",
+    "stampabile"
+   ],
+   "parole_chiave": [
+    "scala",
+    "riduzione",
+    "plastico",
+    "pianta",
+    "volume",
+    "misura",
+    "aula",
+    "costruire"
+   ],
+   "stato": "bozza",
+   "modello": "scheda",
+   "data": "2026-12-16",
+   "uso": [
+    "B",
+    "C",
+    "D"
+   ],
+   "stampabile": true,
+   "percorso": "contenuti/primaria/classe-5/matematica/geometria-plastico-in-scala.json"
   },
   {
    "id": "daily-routine",
