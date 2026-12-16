@@ -115,6 +115,13 @@ def valida(f, anno, ids):
     if m["modello"] == "abbinamento" and not c.get("schermate"): err.append("contenuto.schermate mancante")
     if m["modello"] == "classe-turni" and not c.get("carte"): err.append("contenuto.carte mancante")
     if m["modello"] == "scheda" and not c.get("livelli"): err.append("contenuto.livelli mancante")
+    nomi_disegni = set(re.findall(r'^  "?([a-z-]+)"?: \(', (R / "assets/js/disegni.js").read_text(encoding="utf-8"), re.M))
+    for l in c.get("livelli", []):
+        for e in l.get("esercizi", []):
+            for it in e.get("items", []):
+                f = it.get("figura")
+                if f and f.get("disegno") not in nomi_disegni: err.append(f"disegno inesistente: {f.get('disegno')}")
+                if f and not f.get("alt"): err.append("figura senza testo alternativo (alt)")
     if m["modello"] == "risposta-a-voce":
         if not c.get("livelli"): err.append("contenuto.livelli mancante")
         for l in c.get("livelli", []):

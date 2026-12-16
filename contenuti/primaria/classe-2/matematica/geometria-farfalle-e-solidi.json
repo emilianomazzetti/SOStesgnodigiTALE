@@ -84,7 +84,11 @@
                   "cilindro",
                   "cono"
                 ],
-                "soluzione": "parallelepipedo"
+                "soluzione": "parallelepipedo",
+                "figura": {
+                  "disegno": "parallelepipedo",
+                  "alt": "un parallelepipedo"
+                }
               },
               {
                 "testo": "Un pallone ha la forma di una…",
@@ -93,7 +97,11 @@
                   "piramide",
                   "cubo"
                 ],
-                "soluzione": "sfera"
+                "soluzione": "sfera",
+                "figura": {
+                  "disegno": "sfera",
+                  "alt": "una sfera"
+                }
               },
               {
                 "testo": "Un barattolo ha la forma di un…",
@@ -102,7 +110,11 @@
                   "cilindro",
                   "cono"
                 ],
-                "soluzione": "cilindro"
+                "soluzione": "cilindro",
+                "figura": {
+                  "disegno": "cilindro",
+                  "alt": "un cilindro"
+                }
               },
               {
                 "testo": "Un dado da gioco ha la forma di un…",
@@ -111,7 +123,11 @@
                   "sfera",
                   "cilindro"
                 ],
-                "soluzione": "cubo"
+                "soluzione": "cubo",
+                "figura": {
+                  "disegno": "cubo",
+                  "alt": "un cubo"
+                }
               },
               {
                 "testo": "Il cono del gelato ha la forma di un…",
@@ -120,7 +136,11 @@
                   "cubo",
                   "parallelepipedo"
                 ],
-                "soluzione": "cono"
+                "soluzione": "cono",
+                "figura": {
+                  "disegno": "cono",
+                  "alt": "un cono"
+                }
               }
             ]
           },
@@ -161,7 +181,11 @@
                   "combaciano",
                   "sono diverse"
                 ],
-                "soluzione": "combaciano"
+                "soluzione": "combaciano",
+                "figura": {
+                  "disegno": "farfalla",
+                  "alt": "una farfalla con l'asse di simmetria tratteggiato al centro"
+                }
               }
             ]
           },
@@ -174,7 +198,11 @@
                 "soluzione": "6",
                 "accetta": [
                   "sei"
-                ]
+                ],
+                "figura": {
+                  "disegno": "cubo",
+                  "alt": "un cubo"
+                }
               }
             ],
             "tastiera_numerica": true
@@ -194,7 +222,11 @@
                   "sfera",
                   "scatola"
                 ],
-                "soluzione": "sfera"
+                "soluzione": "sfera",
+                "figura": {
+                  "disegno": "sfera",
+                  "alt": "una sfera"
+                }
               },
               {
                 "testo": "Un dado è un…",
@@ -202,7 +234,11 @@
                   "cubo",
                   "cilindro"
                 ],
-                "soluzione": "cubo"
+                "soluzione": "cubo",
+                "figura": {
+                  "disegno": "cubo",
+                  "alt": "un cubo"
+                }
               },
               {
                 "testo": "Quale rotola?",
