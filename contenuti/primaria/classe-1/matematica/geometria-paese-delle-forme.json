@@ -1,0 +1,206 @@
+{
+  "id": "geometria-paese-delle-forme",
+  "titolo": "Il paese delle forme",
+  "descrizione": "Scheda di verifica del laboratorio in cui la classe costruisce un paese su un cartellone usando quadrati, rettangoli, triangoli e cerchi. Il bambino riconosce le forme, conta i lati e usa sopra e sotto.",
+  "ordine": "primaria",
+  "classi": [
+    "1ª"
+  ],
+  "disciplina": "Matematica",
+  "argomento": "Figure piane: quadrato, rettangolo, triangolo, cerchio",
+  "tipo": "stampa",
+  "modello": "scheda",
+  "modalita": [
+    "individuale",
+    "gruppo",
+    "classe"
+  ],
+  "durata_minuti": 30,
+  "dispositivi": [
+    "stampa",
+    "Monitor digitale",
+    "tablet",
+    "computer"
+  ],
+  "obiettivo": "Riconoscere, denominare e descrivere le principali figure geometriche secondo determinate caratteristiche (ad esempio numero di lati, ampiezza degli angoli, simmetrie…).",
+  "indicazioni_ref": {
+    "documento": "2025",
+    "file": "indicazioni/md/2025/primo-ciclo/matematica/primaria.md",
+    "pagina": 70,
+    "campo_o_disciplina": "Matematica",
+    "sezione": "Obiettivi specifici di apprendimento al termine della classe terza – Spazio e figure"
+  },
+  "facilitazioni": [
+    "livello semplificato",
+    "sintesi vocale",
+    "nessun limite di tempo",
+    "stampabile"
+  ],
+  "parole_chiave": [
+    "forme",
+    "figure piane",
+    "quadrato",
+    "triangolo",
+    "cerchio",
+    "rettangolo",
+    "geometria",
+    "costruire"
+  ],
+  "data": "2026-12-16",
+  "stato": "bozza",
+  "fonte_idea": "Idea originale del progetto (nessun materiale esterno copiato).",
+  "scenari": [
+    {
+      "uso": "B",
+      "dispositivi": "materiali da costruzione + schede stampate",
+      "svolgimento": "Laboratorio in 3 incontri da 1 ora: il sacchetto misterioso (si tocca una forma senza guardarla e la si descrive), caccia alle forme nell'aula, progetto e collage del paese su un cartellone 70×100 cm con forme di cartoncino, indicazioni di posizione («la casa a destra dell'albero») e conteggio delle forme usate. Poi la scheda."
+    },
+    {
+      "uso": "C",
+      "dispositivi": "schede stampate",
+      "svolgimento": "In piccolo gruppo gli alunni rifanno la scheda insieme, controllando sugli oggetti costruiti nel laboratorio."
+    },
+    {
+      "uso": "D",
+      "dispositivi": "tablet o computer",
+      "svolgimento": "L'alunno compila la scheda a schermo e vede subito se la risposta è giusta; chi ha bisogno usa il livello semplificato."
+    }
+  ],
+  "contenuto": {
+    "consegna": "Rispondi alle domande sul laboratorio che hai fatto.",
+    "livelli": [
+      {
+        "nome": "Base",
+        "esercizi": [
+          {
+            "consegna": "Leggi e scegli la forma giusta.",
+            "tipo": "scelta",
+            "items": [
+              {
+                "testo": "Il sole è tondo. Che forma ha?",
+                "opzioni": [
+                  "cerchio",
+                  "quadrato",
+                  "triangolo"
+                ],
+                "soluzione": "cerchio"
+              },
+              {
+                "testo": "Il tetto della casa ha 3 lati e 3 punte. Che forma ha?",
+                "opzioni": [
+                  "quadrato",
+                  "triangolo",
+                  "cerchio"
+                ],
+                "soluzione": "triangolo"
+              },
+              {
+                "testo": "La finestra ha 4 lati tutti uguali. Che forma ha?",
+                "opzioni": [
+                  "rettangolo",
+                  "quadrato",
+                  "cerchio"
+                ],
+                "soluzione": "quadrato"
+              },
+              {
+                "testo": "La porta ha 4 lati: 2 lunghi e 2 corti. Che forma ha?",
+                "opzioni": [
+                  "rettangolo",
+                  "triangolo",
+                  "quadrato"
+                ],
+                "soluzione": "rettangolo"
+              }
+            ]
+          },
+          {
+            "consegna": "Conta i lati e scrivi il numero.",
+            "tipo": "risposta",
+            "items": [
+              {
+                "testo": "Quanti lati ha un triangolo?",
+                "soluzione": "3",
+                "accetta": [
+                  "tre"
+                ]
+              },
+              {
+                "testo": "Quanti lati ha un quadrato?",
+                "soluzione": "4",
+                "accetta": [
+                  "quattro"
+                ]
+              },
+              {
+                "testo": "Quanti lati ha un rettangolo?",
+                "soluzione": "4",
+                "accetta": [
+                  "quattro"
+                ]
+              }
+            ],
+            "tastiera_numerica": true
+          },
+          {
+            "consegna": "Dove si trova? Scegli la parola giusta.",
+            "tipo": "scelta",
+            "items": [
+              {
+                "testo": "Il sole è nel cielo, la casa è sul prato. Il sole è … la casa.",
+                "opzioni": [
+                  "sopra",
+                  "sotto"
+                ],
+                "soluzione": "sopra"
+              },
+              {
+                "testo": "Il prato è … gli alberi.",
+                "opzioni": [
+                  "sopra",
+                  "sotto"
+                ],
+                "soluzione": "sotto"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "nome": "Semplificato",
+        "esercizi": [
+          {
+            "consegna": "Scegli la forma giusta.",
+            "tipo": "scelta",
+            "items": [
+              {
+                "testo": "Il sole è tondo: è un…",
+                "opzioni": [
+                  "cerchio",
+                  "quadrato"
+                ],
+                "soluzione": "cerchio"
+              },
+              {
+                "testo": "Il tetto ha 3 punte: è un…",
+                "opzioni": [
+                  "triangolo",
+                  "cerchio"
+                ],
+                "soluzione": "triangolo"
+              },
+              {
+                "testo": "La finestra ha 4 lati uguali: è un…",
+                "opzioni": [
+                  "quadrato",
+                  "triangolo"
+                ],
+                "soluzione": "quadrato"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

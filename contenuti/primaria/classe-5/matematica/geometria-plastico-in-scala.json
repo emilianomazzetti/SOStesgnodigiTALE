@@ -1,0 +1,196 @@
+{
+  "id": "geometria-plastico-in-scala",
+  "titolo": "Il plastico in scala della nostra aula",
+  "descrizione": "Scheda di verifica del laboratorio in cui la classe misura l'aula e la riproduce in scala 1:20 con il cartoncino. L'alunno riduce in scala, calcola volumi e riconosce la pianta.",
+  "ordine": "primaria",
+  "classi": [
+    "5ª"
+  ],
+  "disciplina": "Matematica",
+  "argomento": "Riduzioni in scala, pianta e volume",
+  "tipo": "stampa",
+  "modello": "scheda",
+  "modalita": [
+    "individuale",
+    "gruppo",
+    "classe"
+  ],
+  "durata_minuti": 30,
+  "dispositivi": [
+    "stampa",
+    "Monitor digitale",
+    "tablet",
+    "computer"
+  ],
+  "obiettivo": "Riprodurre in scala una figura assegnata (utilizzando, ad esempio, la carta a quadretti).",
+  "indicazioni_ref": {
+    "documento": "2012",
+    "file": "indicazioni/md/2012/primo-ciclo/matematica/primaria.md",
+    "pagina": 62,
+    "campo_o_disciplina": "Matematica",
+    "sezione": "Obiettivi di apprendimento al termine della classe quinta della scuola primaria – Spazio e figure"
+  },
+  "facilitazioni": [
+    "livello semplificato",
+    "sintesi vocale",
+    "nessun limite di tempo",
+    "stampabile"
+  ],
+  "parole_chiave": [
+    "scala",
+    "riduzione",
+    "plastico",
+    "pianta",
+    "volume",
+    "misura",
+    "aula",
+    "costruire"
+  ],
+  "data": "2026-12-16",
+  "stato": "bozza",
+  "fonte_idea": "Idea originale del progetto (nessun materiale esterno copiato).",
+  "scenari": [
+    {
+      "uso": "B",
+      "dispositivi": "materiali da costruzione + schede stampate",
+      "svolgimento": "Laboratorio in 6 incontri da 1 ora: squadre di rilievo misurano aula e arredi (ogni misura presa da due alunni); si spiega la scala 1:20 (1 cm = 20 cm) e si fa la tabella delle riduzioni; si disegna la pianta; si costruisce il plastico con pareti di cartoncino e arredi come parallelepipedi; si confrontano i volumi (aula 8 × 6 × 3 = 144 m³, plastico 40 × 30 × 15 = 18.000 cm³: 8.000 volte più piccolo); si provano nuove disposizioni dei banchi. Poi la scheda."
+    },
+    {
+      "uso": "C",
+      "dispositivi": "schede stampate",
+      "svolgimento": "In piccolo gruppo gli alunni rifanno la scheda insieme, controllando sugli oggetti costruiti nel laboratorio."
+    },
+    {
+      "uso": "D",
+      "dispositivi": "tablet o computer",
+      "svolgimento": "L'alunno compila la scheda a schermo e vede subito se la risposta è giusta; chi ha bisogno usa il livello semplificato."
+    }
+  ],
+  "contenuto": {
+    "consegna": "Rispondi alle domande sul laboratorio che hai fatto.",
+    "livelli": [
+      {
+        "nome": "Base",
+        "esercizi": [
+          {
+            "consegna": "Calcola. Scrivi solo il numero.",
+            "tipo": "risposta",
+            "items": [
+              {
+                "testo": "In scala 1:20, 1 cm sul plastico vale quanti cm nella realtà?",
+                "soluzione": "20"
+              },
+              {
+                "testo": "L'aula è lunga 8 m (800 cm). Quanti cm sarà lunga sul plastico in scala 1:20?",
+                "soluzione": "40",
+                "accetta": [
+                  "40cm"
+                ]
+              },
+              {
+                "testo": "Un banco è largo 70 cm. Quanti cm sarà largo sul plastico in scala 1:20?",
+                "soluzione": "3,5",
+                "accetta": [
+                  "3.5",
+                  "3,5cm"
+                ]
+              },
+              {
+                "testo": "Sul plastico in scala 1:20 la parete è lunga 30 cm. Quanti metri è lunga la parete vera?",
+                "soluzione": "6",
+                "accetta": [
+                  "6m"
+                ]
+              },
+              {
+                "testo": "Volume di un'aula di 8 m × 6 m × 3 m, in metri cubi?",
+                "soluzione": "144",
+                "accetta": [
+                  "144m³",
+                  "144m3"
+                ]
+              },
+              {
+                "testo": "Quanti litri ci sono in 1 metro cubo?",
+                "soluzione": "1000",
+                "accetta": [
+                  "1.000"
+                ]
+              }
+            ],
+            "tastiera_numerica": true
+          },
+          {
+            "consegna": "Scegli la risposta giusta.",
+            "tipo": "scelta",
+            "items": [
+              {
+                "testo": "La pianta dell'aula mostra la stanza vista…",
+                "opzioni": [
+                  "dall'alto",
+                  "di fronte",
+                  "di lato"
+                ],
+                "soluzione": "dall'alto"
+              },
+              {
+                "testo": "Se raddoppio i lati di un cubo, il volume diventa…",
+                "opzioni": [
+                  "2 volte più grande",
+                  "4 volte più grande",
+                  "8 volte più grande"
+                ],
+                "soluzione": "8 volte più grande"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "nome": "Semplificato",
+        "esercizi": [
+          {
+            "consegna": "Calcola. Scrivi solo il numero.",
+            "tipo": "risposta",
+            "items": [
+              {
+                "testo": "In scala 1:10, 1 cm sul disegno vale quanti cm veri?",
+                "soluzione": "10"
+              },
+              {
+                "testo": "Un tavolo è lungo 80 cm. Quanti cm sarà lungo in scala 1:10?",
+                "soluzione": "8",
+                "accetta": [
+                  "8cm"
+                ]
+              },
+              {
+                "testo": "Volume di una scatola di 2 cm × 3 cm × 4 cm, in centimetri cubi?",
+                "soluzione": "24",
+                "accetta": [
+                  "24cm³",
+                  "24cm3"
+                ]
+              }
+            ],
+            "tastiera_numerica": true
+          },
+          {
+            "consegna": "Scegli.",
+            "tipo": "scelta",
+            "items": [
+              {
+                "testo": "La pianta è un disegno visto…",
+                "opzioni": [
+                  "dall'alto",
+                  "di lato"
+                ],
+                "soluzione": "dall'alto"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
