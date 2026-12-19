@@ -1,12 +1,33 @@
 {
- "aggiornato": "2026-12-18T10:32:06Z",
+ "aggiornato": "2026-12-19T10:00:32Z",
  "articoli": [
+  {
+   "titolo": "ChatGPT per insegnanti: guida 2026 con 30 prompt pronti per la scuola primaria e secondaria",
+   "link": "https://www.maestroalberto.it/2026/12/18/chatgpt-insegnanti-prompt-scuola-primaria/",
+   "data": "2026-12-18T13:52:01Z",
+   "blog": "Maestro Alberto",
+   "lingua": "it"
+  },
+  {
+   "titolo": "Canva Scuola gratis per insegnanti: come attivarlo e usarlo in classe (guida 2026 per la scuola primaria e secondaria)",
+   "link": "https://www.maestroalberto.it/2026/12/18/canva-scuola-gratis-insegnanti-scuola-primaria/",
+   "data": "2026-12-18T13:13:01Z",
+   "blog": "Maestro Alberto",
+   "lingua": "it"
+  },
   {
    "titolo": "AI Act a scuola: quando dire che un’immagine o un testo è fatto con l’IA (guida 2026 per la scuola primaria e secondaria, con etichette da stampare)",
    "link": "https://www.maestroalberto.it/2026/12/17/ai-act-scuola-primaria-contenuti-ia/",
    "data": "2026-12-17T10:44:16Z",
    "blog": "Maestro Alberto",
    "lingua": "it"
+  },
+  {
+   "titolo": "Teacher Workload 2026: Still Unsustainable?",
+   "link": "https://www.teachertoolkit.co.uk/2026/12/17/teacher-workload-2026/",
+   "data": "2026-12-17T00:00:00Z",
+   "blog": "TeacherToolkit (Ross Morrison McGill)",
+   "lingua": "en"
   },
   {
    "titolo": "Die Lernschleife: Vom interaktiven Arbeitsblatt zum individuellen Feedback",
@@ -23,18 +44,18 @@
    "lingua": "en"
   },
   {
-   "titolo": "Ricerche Maestre 2026: il motore di ricerca sicuro per bambini, con un motore per ogni disciplina della scuola primaria",
-   "link": "https://www.maestroalberto.it/2026/12/09/ricerche-maestre-motore-ricerca-bambini-scuola-primaria/",
-   "data": "2026-12-09T21:36:53Z",
-   "blog": "Maestro Alberto",
-   "lingua": "it"
+   "titolo": "Ofsted and Poverty: Different Framework, Same Problem?",
+   "link": "https://www.teachertoolkit.co.uk/2026/12/15/ofsted-poverty/",
+   "data": "2026-12-15T00:00:00Z",
+   "blog": "TeacherToolkit (Ross Morrison McGill)",
+   "lingua": "en"
   },
   {
-   "titolo": "Giudizi alla scuola primaria: come funzionano e 90 frasi pronte per disciplina, comportamento e giudizio globale",
-   "link": "https://www.maestroalberto.it/2026/12/09/giudizi-sintetici-scuola-primaria/",
-   "data": "2026-12-09T14:50:54Z",
-   "blog": "Maestro Alberto",
-   "lingua": "it"
+   "titolo": "Social Media Ban: Why It’s About Time!",
+   "link": "https://www.teachertoolkit.co.uk/2026/12/14/social-media-ban-why-its-about-time/",
+   "data": "2026-12-14T00:00:00Z",
+   "blog": "TeacherToolkit (Ross Morrison McGill)",
+   "lingua": "en"
   },
   {
    "titolo": "Four Stealth Moves for Better Classroom Management",
@@ -56,6 +77,34 @@
    "data": "2026-12-01T14:56:33Z",
    "blog": "Control Alt Achieve (Eric Curts)",
    "lingua": "en"
+  },
+  {
+   "titolo": "InterSub : des sous-titres bilingues pour transformer vos vidéos en leçons de langue",
+   "link": "https://outilstice.com/intersub-sous-titres-bilingues-youtube/",
+   "data": "2026-11-26T18:05:32Z",
+   "blog": "Outils Tice (Fidel Navamuel)",
+   "lingua": "fr"
+  },
+  {
+   "titolo": "Caludi : 17 outils gratuits pour la classe, sans inscription ni compte élève",
+   "link": "https://outilstice.com/caludi-outils-gratuits-classe-sans-inscription/",
+   "data": "2026-11-22T16:51:22Z",
+   "blog": "Outils Tice (Fidel Navamuel)",
+   "lingua": "fr"
+  },
+  {
+   "titolo": "KOMMENTAR: Abitur 2027 – warum „Sprache in politisch-gesellschaftlichen Verwendungszusammenhängen“ in jede Oberstufe gehört",
+   "link": "https://bobblume.de/2026/11/22/kommentar-abitur-2027-sprache-politisch-gesellschaftliche-verwendungszusammenhaenge/",
+   "data": "2026-11-22T15:06:01Z",
+   "blog": "Bob Blume - Unterricht digital",
+   "lingua": "de"
+  },
+  {
+   "titolo": "Trier, réduire, réemployer : des ressources gratuites de Citeo pour les cycles 2, 3 et 4",
+   "link": "https://outilstice.com/ressources-pedagogiques-tri-recyclage-citeo/",
+   "data": "2026-11-21T16:38:09Z",
+   "blog": "Outils Tice (Fidel Navamuel)",
+   "lingua": "fr"
   },
   {
    "titolo": "Spielarten der Provokation",
@@ -149,46 +198,18 @@
    "lingua": "fr"
   },
   {
+   "titolo": "PERSÖNLICH: Zum neuen Newsletter auf Substack",
+   "link": "https://bobblume.de/2026/08/19/persoenlich-zum-neuen-newsletter-auf-substack/",
+   "data": "2026-08-19T08:12:37Z",
+   "blog": "Bob Blume - Unterricht digital",
+   "lingua": "de"
+  },
+  {
    "titolo": "NO SON LOS NIÑOS QUIENES TIENEN QUE APRENDER A MIRAR COMO NOSOTROS; SOMOS NOSOTROS QUIENES NECESITAMOS VOLVER A MIRAR COMO NIÑOS",
    "link": "https://www.elblogdemanuvelasco.com/2026/08/no-son-los-ninos-quienes-tienen-que.html",
    "data": "2026-08-10T13:15:31Z",
    "blog": "El Blog de Manu Velasco",
    "lingua": "es"
-  },
-  {
-   "titolo": "ENTREVISTA A MANU VELASCO | UNA MIRADA AL ALUMNO | EDUCACIÓN EN CRUDO",
-   "link": "https://www.elblogdemanuvelasco.com/2026/06/entrevista-manu-velasco-una-mirada-al.html",
-   "data": "2026-06-02T20:32:11Z",
-   "blog": "El Blog de Manu Velasco",
-   "lingua": "es"
-  },
-  {
-   "titolo": "Teacher on an AI journey – 5 tips for developing teaching",
-   "link": "https://blog.hamk.fi/digi-hamk/teacher-on-an-ai-journey-5-tips-for-developing-teaching/?utm_source=rss&utm_medium=rss&utm_campaign=teacher-on-an-ai-journey-5-tips-for-developing-teaching",
-   "data": "2026-05-25T13:43:31Z",
-   "blog": "Digi-HAMK Blog",
-   "lingua": "fi"
-  },
-  {
-   "titolo": "【小学校】生成AIの使用した授業の活用事例と各教科プロンプト集｜国語・算数・理科等全教科対応",
-   "link": "https://fight-teacher.com/ai_7role",
-   "data": "2026-04-03T15:19:51Z",
-   "blog": "Fight Teacher (現役教員の実践ブログ)",
-   "lingua": "ja"
-  },
-  {
-   "titolo": "【教員必読】学校での生成AI授業・活用ポリシー策定マニュアル 理念と利用ポリシーを徹底解説",
-   "link": "https://fight-teacher.com/school_ai_policy",
-   "data": "2026-04-02T23:24:13Z",
-   "blog": "Fight Teacher (現役教員の実践ブログ)",
-   "lingua": "ja"
-  },
-  {
-   "titolo": "深い学びへと繋げる「パフォーマンス課題」とは？問題例や作り方・ルーブリックについて徹底解説",
-   "link": "https://fight-teacher.com/performance1",
-   "data": "2025-05-28T15:46:15Z",
-   "blog": "Fight Teacher (現役教員の実践ブログ)",
-   "lingua": "ja"
   }
  ]
 }
