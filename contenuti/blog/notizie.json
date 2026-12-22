@@ -1,10 +1,24 @@
 {
- "aggiornato": "2026-12-21T11:46:51Z",
+ "aggiornato": "2026-12-22T11:32:27Z",
  "articoli": [
   {
-   "titolo": "Testi facilitati con l’IA per DSA e BES: prompt per tre livelli e regole di alta leggibilità (scuola primaria)",
-   "link": "https://www.maestroalberto.it/2026/12/21/testi-facilitati-ia-dsa-bes-scuola-primaria/",
-   "data": "2026-12-21T09:23:36Z",
+   "titolo": "Gemini Storybook a scuola: creare libri illustrati con l’IA (guida 2026 con 10 prompt per la scuola primaria)",
+   "link": "https://www.maestroalberto.it/2026/12/21/gemini-storybook-libri-illustrati-scuola-primaria/",
+   "data": "2026-12-21T14:23:06Z",
+   "blog": "Maestro Alberto",
+   "lingua": "it"
+  },
+  {
+   "titolo": "Microsoft Copilot per insegnanti: guida 2026 con 15 prompt pronti per la scuola primaria e secondaria",
+   "link": "https://www.maestroalberto.it/2026/12/21/microsoft-copilot-insegnanti-scuola-primaria/",
+   "data": "2026-12-21T13:32:36Z",
+   "blog": "Maestro Alberto",
+   "lingua": "it"
+  },
+  {
+   "titolo": "Spiegare l’intelligenza artificiale ai bambini: 5 attività unplugged per la scuola primaria (con cartoncini da stampare)",
+   "link": "https://www.maestroalberto.it/2026/12/21/spiegare-intelligenza-artificiale-bambini-scuola-primaria/",
+   "data": "2026-12-21T12:47:55Z",
    "blog": "Maestro Alberto",
    "lingua": "it"
   },
@@ -14,20 +28,6 @@
    "data": "2026-12-21T08:38:40Z",
    "blog": "Bob Blume - Unterricht digital",
    "lingua": "de"
-  },
-  {
-   "titolo": "Come scrivere un prompt a scuola: il metodo in 5 passi e 10 prompt sbagliati riscritti (scuola primaria e secondaria)",
-   "link": "https://www.maestroalberto.it/2026/12/20/come-scrivere-prompt-scuola-primaria/",
-   "data": "2026-12-20T17:21:31Z",
-   "blog": "Maestro Alberto",
-   "lingua": "it"
-  },
-  {
-   "titolo": "ChatGPT per insegnanti: guida 2026 con 30 prompt pronti per la scuola primaria e secondaria",
-   "link": "https://www.maestroalberto.it/2026/12/18/chatgpt-insegnanti-prompt-scuola-primaria/",
-   "data": "2026-12-18T13:52:01Z",
-   "blog": "Maestro Alberto",
-   "lingua": "it"
   },
   {
    "titolo": "Teacher Workload 2026: Still Unsustainable?",
