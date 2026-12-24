@@ -1,6 +1,13 @@
 {
- "aggiornato": "2026-12-23T11:27:16Z",
+ "aggiornato": "2026-12-24T11:27:29Z",
  "articoli": [
+  {
+   "titolo": "Iscrizioni online 2027/28: date, SPID e guida passo passo per la scuola primaria e secondaria (con checklist PDF)",
+   "link": "https://www.maestroalberto.it/2026/12/23/iscrizioni-online-2027-2028-scuola-primaria-secondaria/",
+   "data": "2026-12-23T13:54:57Z",
+   "blog": "Maestro Alberto",
+   "lingua": "it"
+  },
   {
    "titolo": "Gemini Storybook a scuola: creare libri illustrati con l’IA (guida 2026 con 10 prompt per la scuola primaria)",
    "link": "https://www.maestroalberto.it/2026/12/21/gemini-storybook-libri-illustrati-scuola-primaria/",
@@ -16,27 +23,6 @@
    "lingua": "it"
   },
   {
-   "titolo": "Spiegare l’intelligenza artificiale ai bambini: 5 attività unplugged per la scuola primaria (con cartoncini da stampare)",
-   "link": "https://www.maestroalberto.it/2026/12/21/spiegare-intelligenza-artificiale-bambini-scuola-primaria/",
-   "data": "2026-12-21T12:47:55Z",
-   "blog": "Maestro Alberto",
-   "lingua": "it"
-  },
-  {
-   "titolo": "KOMMENTAR: Abitur 2028 bis 2030 – Die Politik schreibt, wie sie spricht. Warum es bei „Sprache und Kommunikation in analogen und digitalen Medien“ um eine Verschiebung geht",
-   "link": "https://bobblume.de/2026/12/21/kommentar-abitur-2028-bis-2030-die-politik-schreibt-wie-sie-spricht-warum-es-bei-sprache-und-kommunikation-in-analogen-und-digitalen-medien-um-eine-verschiebung-geht/",
-   "data": "2026-12-21T08:38:40Z",
-   "blog": "Bob Blume - Unterricht digital",
-   "lingua": "de"
-  },
-  {
-   "titolo": "Teacher Workload 2026: Still Unsustainable?",
-   "link": "https://www.teachertoolkit.co.uk/2026/12/17/teacher-workload-2026/",
-   "data": "2026-12-17T00:00:00Z",
-   "blog": "TeacherToolkit (Ross Morrison McGill)",
-   "lingua": "en"
-  },
-  {
    "titolo": "Die Lernschleife: Vom interaktiven Arbeitsblatt zum individuellen Feedback",
    "link": "https://joschafalck.de/lernschleife/",
    "data": "2026-12-16T08:59:00Z",
@@ -48,20 +34,6 @@
    "link": "https://www.controlaltachieve.com/2026/12/custom-chatbots.html",
    "data": "2026-12-15T03:17:48Z",
    "blog": "Control Alt Achieve (Eric Curts)",
-   "lingua": "en"
-  },
-  {
-   "titolo": "Ofsted and Poverty: Different Framework, Same Problem?",
-   "link": "https://www.teachertoolkit.co.uk/2026/12/15/ofsted-poverty/",
-   "data": "2026-12-15T00:00:00Z",
-   "blog": "TeacherToolkit (Ross Morrison McGill)",
-   "lingua": "en"
-  },
-  {
-   "titolo": "Social Media Ban: Why It’s About Time!",
-   "link": "https://www.teachertoolkit.co.uk/2026/12/14/social-media-ban-why-its-about-time/",
-   "data": "2026-12-14T00:00:00Z",
-   "blog": "TeacherToolkit (Ross Morrison McGill)",
    "lingua": "en"
   },
   {
@@ -86,34 +58,6 @@
    "lingua": "en"
   },
   {
-   "titolo": "InterSub : des sous-titres bilingues pour transformer vos vidéos en leçons de langue",
-   "link": "https://outilstice.com/intersub-sous-titres-bilingues-youtube/",
-   "data": "2026-11-26T18:05:32Z",
-   "blog": "Outils Tice (Fidel Navamuel)",
-   "lingua": "fr"
-  },
-  {
-   "titolo": "Caludi : 17 outils gratuits pour la classe, sans inscription ni compte élève",
-   "link": "https://outilstice.com/caludi-outils-gratuits-classe-sans-inscription/",
-   "data": "2026-11-22T16:51:22Z",
-   "blog": "Outils Tice (Fidel Navamuel)",
-   "lingua": "fr"
-  },
-  {
-   "titolo": "KOMMENTAR: Abitur 2027 – warum „Sprache in politisch-gesellschaftlichen Verwendungszusammenhängen“ in jede Oberstufe gehört",
-   "link": "https://bobblume.de/2026/11/22/kommentar-abitur-2027-sprache-politisch-gesellschaftliche-verwendungszusammenhaenge/",
-   "data": "2026-11-22T15:06:01Z",
-   "blog": "Bob Blume - Unterricht digital",
-   "lingua": "de"
-  },
-  {
-   "titolo": "Trier, réduire, réemployer : des ressources gratuites de Citeo pour les cycles 2, 3 et 4",
-   "link": "https://outilstice.com/ressources-pedagogiques-tri-recyclage-citeo/",
-   "data": "2026-11-21T16:38:09Z",
-   "blog": "Outils Tice (Fidel Navamuel)",
-   "lingua": "fr"
-  },
-  {
    "titolo": "Spielarten der Provokation",
    "link": "https://joschafalck.de/spielarten-der-provokation/",
    "data": "2026-11-17T14:09:41Z",
@@ -121,31 +65,10 @@
    "lingua": "de"
   },
   {
-   "titolo": "50 AI tools for teachers, educators and classrooms (free and paid)",
-   "link": "https://ditchthattextbook.com/ai-tools/?utm_source=rss&utm_medium=rss&utm_campaign=ai-tools",
-   "data": "2026-11-15T23:49:54Z",
-   "blog": "Ditch That Textbook (Matt Miller)",
-   "lingua": "en"
-  },
-  {
    "titolo": "Bringing Whole Books Back to the Classroom",
    "link": "https://www.cultofpedagogy.com/whole-books/",
    "data": "2026-11-08T13:54:38Z",
    "blog": "Cult of Pedagogy (Jennifer Gonzalez)",
-   "lingua": "en"
-  },
-  {
-   "titolo": "10 powerful ways to use custom chatbots in the classroom",
-   "link": "https://ditchthattextbook.com/custom-chatbots/?utm_source=rss&utm_medium=rss&utm_campaign=custom-chatbots",
-   "data": "2026-11-05T22:22:41Z",
-   "blog": "Ditch That Textbook (Matt Miller)",
-   "lingua": "en"
-  },
-  {
-   "titolo": "Flint vs MagicSchool vs. SchoolAI vs. Brisk",
-   "link": "https://ditchthattextbook.com/flint-vs-magicschool-vs-schoolai-vs-brisk/?utm_source=rss&utm_medium=rss&utm_campaign=flint-vs-magicschool-vs-schoolai-vs-brisk",
-   "data": "2026-11-04T14:52:41Z",
-   "blog": "Ditch That Textbook (Matt Miller)",
    "lingua": "en"
   },
   {
@@ -205,11 +128,46 @@
    "lingua": "fr"
   },
   {
-   "titolo": "PERSÖNLICH: Zum neuen Newsletter auf Substack",
-   "link": "https://bobblume.de/2026/08/19/persoenlich-zum-neuen-newsletter-auf-substack/",
-   "data": "2026-08-19T08:12:37Z",
-   "blog": "Bob Blume - Unterricht digital",
-   "lingua": "de"
+   "titolo": "NO SON LOS NIÑOS QUIENES TIENEN QUE APRENDER A MIRAR COMO NOSOTROS; SOMOS NOSOTROS QUIENES NECESITAMOS VOLVER A MIRAR COMO NIÑOS",
+   "link": "https://www.elblogdemanuvelasco.com/2026/08/no-son-los-ninos-quienes-tienen-que.html",
+   "data": "2026-08-10T13:15:31Z",
+   "blog": "El Blog de Manu Velasco",
+   "lingua": "es"
+  },
+  {
+   "titolo": "ENTREVISTA A MANU VELASCO | UNA MIRADA AL ALUMNO | EDUCACIÓN EN CRUDO",
+   "link": "https://www.elblogdemanuvelasco.com/2026/06/entrevista-manu-velasco-una-mirada-al.html",
+   "data": "2026-06-02T20:32:11Z",
+   "blog": "El Blog de Manu Velasco",
+   "lingua": "es"
+  },
+  {
+   "titolo": "Teacher on an AI journey – 5 tips for developing teaching",
+   "link": "https://blog.hamk.fi/digi-hamk/teacher-on-an-ai-journey-5-tips-for-developing-teaching/?utm_source=rss&utm_medium=rss&utm_campaign=teacher-on-an-ai-journey-5-tips-for-developing-teaching",
+   "data": "2026-05-25T13:43:31Z",
+   "blog": "Digi-HAMK Blog",
+   "lingua": "fi"
+  },
+  {
+   "titolo": "【小学校】生成AIの使用した授業の活用事例と各教科プロンプト集｜国語・算数・理科等全教科対応",
+   "link": "https://fight-teacher.com/ai_7role",
+   "data": "2026-04-03T15:19:51Z",
+   "blog": "Fight Teacher (現役教員の実践ブログ)",
+   "lingua": "ja"
+  },
+  {
+   "titolo": "【教員必読】学校での生成AI授業・活用ポリシー策定マニュアル 理念と利用ポリシーを徹底解説",
+   "link": "https://fight-teacher.com/school_ai_policy",
+   "data": "2026-04-02T23:24:13Z",
+   "blog": "Fight Teacher (現役教員の実践ブログ)",
+   "lingua": "ja"
+  },
+  {
+   "titolo": "深い学びへと繋げる「パフォーマンス課題」とは？問題例や作り方・ルーブリックについて徹底解説",
+   "link": "https://fight-teacher.com/performance1",
+   "data": "2025-05-28T15:46:15Z",
+   "blog": "Fight Teacher (現役教員の実践ブログ)",
+   "lingua": "ja"
   }
  ]
 }
