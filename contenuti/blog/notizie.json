@@ -1,6 +1,13 @@
 {
- "aggiornato": "2026-12-30T11:51:33Z",
+ "aggiornato": "2026-12-31T12:17:37Z",
  "articoli": [
+  {
+   "titolo": "【小学校】生成AI活用の授業事例｜4年国語『ごんぎつね』討論とプロンプト",
+   "link": "https://fight-teacher.com/ai-role1-gijinka",
+   "data": "2026-12-31T01:19:25Z",
+   "blog": "Fight Teacher (現役教員の実践ブログ)",
+   "lingua": "ja"
+  },
   {
    "titolo": "PISA Rankings 2025: Can We Trust the League Tables?",
    "link": "https://www.teachertoolkit.co.uk/2026/12/30/pisa-rankings-2025/",
@@ -203,13 +210,6 @@
    "data": "2026-08-28T13:45:30Z",
    "blog": "Charivari à l'école",
    "lingua": "fr"
-  },
-  {
-   "titolo": "PERSÖNLICH: Zum neuen Newsletter auf Substack",
-   "link": "https://bobblume.de/2026/08/19/persoenlich-zum-neuen-newsletter-auf-substack/",
-   "data": "2026-08-19T08:12:37Z",
-   "blog": "Bob Blume - Unterricht digital",
-   "lingua": "de"
   }
  ]
 }
